@@ -1,0 +1,239 @@
+{
+  "versi": 1,
+  "pendaftar": {
+    "tanggal": "19 Desember 2026 pukul 12.30 WIB",
+    "sumber": "BKN",
+    "url": "https://sscasn.bkn.go.id/",
+    "items": [
+      {
+        "instansi": "Kementerian Kehutanan",
+        "kuota": 70000,
+        "pelamar": 394015,
+        "submit": 264523
+      },
+      {
+        "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+        "kuota": 10629,
+        "pelamar": 329504,
+        "submit": 221529
+      },
+      {
+        "instansi": "Kementerian Hukum",
+        "kuota": 1297,
+        "pelamar": 231293,
+        "submit": 163699
+      },
+      {
+        "instansi": "Badan Pusat Statistik",
+        "kuota": 7285,
+        "pelamar": 231666,
+        "submit": 165962
+      },
+      {
+        "instansi": "Kementerian Hak Asasi Manusia",
+        "kuota": 1000,
+        "pelamar": 166232,
+        "submit": 115044
+      },
+      {
+        "instansi": "Kementerian Pertanian",
+        "kuota": 2364,
+        "pelamar": 152017,
+        "submit": 106164
+      },
+      {
+        "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+        "kuota": 3187,
+        "pelamar": 118945,
+        "submit": 73090
+      },
+      {
+        "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+        "kuota": 10456,
+        "pelamar": 112074,
+        "submit": 76250
+      },
+      {
+        "instansi": "Badan Pengawasan Keuangan dan Pembangunan",
+        "kuota": 2007,
+        "pelamar": 103308,
+        "submit": 71349
+      },
+      {
+        "instansi": "Badan Gizi Nasional",
+        "kuota": 1618,
+        "pelamar": 101889,
+        "submit": 63719
+      },
+      {
+        "instansi": "Mahkamah Agung RI",
+        "kuota": 4430,
+        "pelamar": 95058,
+        "submit": 53948
+      },
+      {
+        "instansi": "Kementerian Koperasi",
+        "kuota": 986,
+        "pelamar": 76692,
+        "submit": 52714
+      },
+      {
+        "instansi": "Kementerian Kelautan dan Perikanan",
+        "kuota": 2132,
+        "pelamar": 75920,
+        "submit": 53150
+      },
+      {
+        "instansi": "Kementerian Kesehatan",
+        "kuota": 12612,
+        "pelamar": 63070,
+        "submit": 42907
+      },
+      {
+        "instansi": "Badan Pemeriksa Keuangan",
+        "kuota": 952,
+        "pelamar": 60530,
+        "submit": 37613
+      },
+      {
+        "instansi": "Kementerian Keuangan",
+        "kuota": 1915,
+        "pelamar": 57457,
+        "submit": 39033
+      },
+      {
+        "instansi": "Kementerian Agama",
+        "kuota": 5840,
+        "pelamar": 43523,
+        "submit": 32840
+      },
+      {
+        "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional",
+        "kuota": 1049,
+        "pelamar": 32252,
+        "submit": 22031
+      },
+      {
+        "instansi": "Badan Siber dan Sandi Negara",
+        "kuota": 200,
+        "pelamar": 23968,
+        "submit": 7641
+      },
+      {
+        "instansi": "Kepolisian Negara Republik Indonesia",
+        "kuota": 750,
+        "pelamar": 20804,
+        "submit": 11995
+      },
+      {
+        "instansi": "Kejaksaan Republik Indonesia",
+        "kuota": 1660,
+        "pelamar": 13124,
+        "submit": 8096
+      },
+      {
+        "instansi": "Kementerian Luar Negeri",
+        "kuota": 285,
+        "pelamar": 10119,
+        "submit": 5699
+      },
+      {
+        "instansi": "Badan Intelijen Negara",
+        "kuota": 300,
+        "pelamar": 7787,
+        "submit": 2801
+      }
+    ]
+  },
+  "timeline": {
+    "sumber": "Surat BKN No. 7758/B-KS.04.01/SD/K/2026",
+    "items": [
+      {
+        "nama": "Pengumuman Seleksi",
+        "mulai": "2026-11-25",
+        "selesai": "2026-12-09",
+        "catatan": "",
+        "fokus": false
+      },
+      {
+        "nama": "Pendaftaran",
+        "mulai": "2026-11-27",
+        "selesai": "2026-12-21",
+        "catatan": "",
+        "fokus": false
+      },
+      {
+        "nama": "Seleksi Administrasi",
+        "mulai": "2026-11-27",
+        "selesai": "2027-01-04",
+        "catatan": "",
+        "fokus": false
+      },
+      {
+        "nama": "Pengumuman Administrasi",
+        "mulai": "2027-01-05",
+        "selesai": "2027-01-08",
+        "catatan": "Masa sanggah 9–16 Jan 2027",
+        "fokus": false
+      },
+      {
+        "nama": "Pelaksanaan SKD",
+        "mulai": "2027-02-02",
+        "selesai": "2027-02-21",
+        "catatan": "Jadwal & lokasi diumumkan 27 Jan–1 Feb 2027",
+        "fokus": true
+      },
+      {
+        "nama": "Pengumuman Hasil SKD",
+        "mulai": "2027-03-01",
+        "selesai": "2027-03-07",
+        "catatan": "",
+        "fokus": false
+      },
+      {
+        "nama": "Pelaksanaan SKB",
+        "mulai": "2027-03-30",
+        "selesai": "2027-04-12",
+        "catatan": "CAT + non-CAT",
+        "fokus": false
+      },
+      {
+        "nama": "Pengumuman Hasil Akhir",
+        "mulai": "2027-04-15",
+        "selesai": "2027-04-20",
+        "catatan": "",
+        "fokus": false
+      },
+      {
+        "nama": "Pengisian DRH & Usul NIP",
+        "mulai": "2027-05-03",
+        "selesai": "2027-05-22",
+        "catatan": "",
+        "fokus": false
+      }
+    ]
+  },
+  "kiat": [
+    {
+      "waktu": "H-7",
+      "isi": "Cek jadwal & lokasi tes (27 Jan–1 Feb 2027), survei rute dan waktu tempuh."
+    },
+    {
+      "waktu": "H-3",
+      "isi": "Kurangi begadang, ulangi materi yang paling sering salah."
+    },
+    {
+      "waktu": "H-1",
+      "isi": "Siapkan KTP & kartu peserta, pakaian rapi, tidur cukup."
+    },
+    {
+      "waktu": "HARI H",
+      "isi": "Datang 90 menit lebih awal. Kerjakan yang mudah dulu, tandai yang ragu."
+    },
+    {
+      "waktu": "DI RUANG TES",
+      "isi": "Atur waktu: TWK ±25, TIU ±40, TKP ±35 menit. Jangan kosongkan TKP."
+    }
+  ],
+  "tryout": []
+}
