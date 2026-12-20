@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases",
-  "catatan": "GoASN 0.2.0-beta"
+  "versionCode": 4,
+  "versionName": "0.4.0-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.4.0-beta/goasn-0.4.0-beta.apk",
+  "catatan": "GoASN 0.4.0-beta: lisensi online, content pack Paket 4, cek update, dan perbaikan riwayat setelah logout."
 }
