@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6.0-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.0-beta/goasn-0.6.0-beta.apk",
-  "catatan": "GoASN 0.6.0-beta: pola kunci Try Out diacak ulang, progres Try Out tersimpan otomatis, content pack dan update terverifikasi tanda tangan, dan teks mode gelap diperbaiki.",
+  "versionCode": 7,
+  "versionName": "0.6.1-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.1-beta/goasn-0.6.1-beta.apk",
+  "catatan": "GoASN 0.6.1-beta: perbaikan cek update dan pembaruan data agar langsung memakai alamat resmi minaverse.tech.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "KLBJkI+NPbcl/5MZ6zCmSjQaiqAbHLgreMxflkeGN7uDUj4caLpRpW/8m7oOnBYwIhu7W3NYu3V84c1HvBUCDg=="
+    "sig": "PAJb5zQiCOj4MLlSkNsviQwLBwRgIKEwdvePbQ0hUSKlYV4dPxHjR5d26f4QQDHGbCYYslIV+XN9K3xyvKsgDQ=="
   }
 }
