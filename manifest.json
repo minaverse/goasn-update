@@ -1,9 +1,9 @@
 {
-  "versi": 12,
+  "versi": 13,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
-    "tryout1": 5
+    "tryout1": 6
   },
   "pendaftar": {
     "tanggal": "21 Desember 2026 pukul 08.00 WIB",
@@ -3889,7 +3889,7 @@
       "nomor": 1,
       "judul": "Try Out SKD #1",
       "gratis": true,
-      "versi_paket": 5,
+      "versi_paket": 6,
       "soal": [
         {
           "subtes": "TWK",
@@ -4533,7 +4533,7 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Semua anggota tim audit adalah pegawai terlatih. Tidak ada pegawai terlatih yang bekerja tanpa mengikuti standar keselamatan. Sebagian pegawai terlatih bekerja pada proyek mandiri. Simpulan yang pasti adalah...",
+          "pertanyaan": "(1) Semua anggota tim audit adalah pegawai terlatih.\n(2) Tidak ada pegawai terlatih yang bekerja tanpa mengikuti standar keselamatan.\n(3) Sebagian pegawai terlatih bekerja pada proyek mandiri.\nSimpulan yang pasti adalah...",
           "pilihan": [
             "Semua pekerja proyek mandiri merupakan auditor.",
             "Semua pegawai terlatih merupakan anggota tim audit.",
@@ -6607,19 +6607,19 @@
     {
       "nomor": 2,
       "judul": "Try Out SKD #2",
-      "versi_paket": 5,
+      "versi_paket": 6,
       "jumlah_soal": 110
     },
     {
       "nomor": 3,
       "judul": "Try Out SKD #3",
-      "versi_paket": 5,
+      "versi_paket": 6,
       "jumlah_soal": 110
     },
     {
       "nomor": 4,
       "judul": "Try Out SKD #4",
-      "versi_paket": 5,
+      "versi_paket": 6,
       "jumlah_soal": 110
     }
   ],
@@ -6627,6 +6627,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "VfQbHKjV0mMVrox4WBDVm3VL49QU7XwaHP7WfxDByCwGqMF47fyn8lkeeXMs6H2i/MrKFs6VbMiXsFcgceMiAg=="
+    "sig": "qWkLJNR7iUh/L2mpD4d4rdcfKzoNcD8fgK2m613wfFQNaO+j9HtA3f4z5cEBp+q03dj599uuSzPdF8AHinJ1CQ=="
   }
 }
