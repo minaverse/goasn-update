@@ -1,9 +1,9 @@
 {
-  "versi": 10,
+  "versi": 12,
   "konten_versi": {
-    "materi": 3,
+    "materi": 4,
     "latihan": 2,
-    "tryout1": 4
+    "tryout1": 5
   },
   "pendaftar": {
     "tanggal": "21 Desember 2026 pukul 08.00 WIB",
@@ -293,7 +293,7 @@
       "subtes": "TIU",
       "judul": "Numerik: Perbandingan, Kecukupan Data & Soal Cerita",
       "ringkas": "Menyelesaikan rasio dan perbandingan operasi, menilai cukup tidaknya data, serta menerjemahkan soal cerita menjadi persamaan.",
-      "isi": "KONSEP INTI\nPerbandingan menyatakan hubungan dua besaran atau lebih. Perbandingan senilai berarti kedua besaran naik atau turun bersama, sedangkan perbandingan berbalik nilai berarti kenaikan satu besaran menurunkan besaran lain. Perbandingan operasi menggabungkan beberapa hubungan, misalnya A banding B dan B banding C, atau pekerjaan bersama dengan laju yang berbeda. Kecukupan data tidak selalu meminta nilai akhir; tugasnya menilai apakah informasi yang diberikan cukup untuk menjawab pertanyaan secara tunggal. Soal cerita menuntut penerjemahan kalimat menjadi variabel, persamaan, dan satuan yang konsisten.\n\nRUMUS/ATURAN\n1. Jika a banding b sama dengan p banding q, maka a sama dengan p kali k dan b sama dengan q kali k.\n2. Untuk menggabungkan A banding B sama dengan 2 banding 3 dan B banding C sama dengan 4 banding 5, samakan nilai B menjadi 12. Hasilnya A banding B banding C sama dengan 8 banding 12 banding 15.\n3. Perbandingan senilai: x1 dibagi x2 sama dengan y1 dibagi y2.\n4. Perbandingan berbalik nilai: x1 kali y1 sama dengan x2 kali y2, misalnya jumlah pekerja dan waktu untuk pekerjaan yang sama.\n5. Laju kerja sama dengan 1 dibagi waktu menyelesaikan pekerjaan. Laju bersama adalah jumlah laju masing-masing.\n6. Jarak sama dengan kecepatan kali waktu. Kecepatan rata-rata total sama dengan jarak total dibagi waktu total, bukan rata-rata kecepatan biasa.\n7. Harga setelah diskon sama dengan harga awal kali 1 kurang persen diskon. Diskon bertingkat dikalikan, bukan dijumlahkan.\n8. Bunga sederhana sama dengan modal kali suku bunga kali waktu.\n9. Kecukupan data: uji pernyataan 1 sendiri, pernyataan 2 sendiri, lalu keduanya bersama. Data cukup jika menghasilkan satu jawaban yang pasti.\n10. Pada perbandingan operasi, ubah semua hubungan ke variabel yang sama sebelum menjumlah, mengurangi, atau mengalikan.\n\nCONTOH SOAL\n1. Perbandingan uang A, B, dan C adalah 2 banding 3 banding 5. Jumlah uang mereka Rp500.000. Selisih uang C dan A adalah...\nA. Rp50.000\nB. Rp100.000\nC. Rp150.000\nD. Rp200.000\nE. Rp250.000\n\n2. Delapan pekerja menyelesaikan proyek dalam 15 hari. Jika proyek harus selesai dalam 10 hari dengan kemampuan sama, pekerja yang dibutuhkan adalah...\nA. 10 orang\nB. 11 orang\nC. 12 orang\nD. 13 orang\nE. 14 orang\n\n3. A dapat menyelesaikan pekerjaan dalam 6 jam dan B dalam 3 jam. Jika bekerja bersama, waktu yang dibutuhkan adalah...\nA. 1 jam\nB. 1,5 jam\nC. 2 jam\nD. 2,5 jam\nE. 4,5 jam\n\n4. Berapakah nilai x? Pernyataan 1: x tambah y sama dengan 10. Pernyataan 2: y sama dengan 4. Pilihan kecukupan yang tepat adalah...\nA. Pernyataan 1 saja cukup\nB. Pernyataan 2 saja cukup\nC. Keduanya bersama cukup, tetapi masing-masing sendiri tidak cukup\nD. Masing-masing sendiri cukup\nE. Keduanya bersama tidak cukup\n\nPEMBAHASAN\nSoal 1 jawab C. Total bagian 2 tambah 3 tambah 5 sama dengan 10. Satu bagian bernilai Rp500.000 dibagi 10 sama dengan Rp50.000. Selisih C dan A adalah 3 bagian, yaitu Rp150.000.\nSoal 2 jawab C. Ini perbandingan berbalik nilai. Total kerja 8 kali 15 sama dengan 120 hari-orang. Untuk 10 hari dibutuhkan 120 dibagi 10 sama dengan 12 orang.\nSoal 3 jawab C. Laju A adalah 1/6 pekerjaan per jam dan laju B adalah 1/3. Jumlahnya 1/6 tambah 2/6 sama dengan 3/6 atau 1/2 pekerjaan per jam. Waktu bersama 1 dibagi 1/2 sama dengan 2 jam.\nSoal 4 jawab C. Pernyataan 1 saja memberi banyak pasangan x dan y. Pernyataan 2 saja hanya memberi y. Bersama-sama, x sama dengan 10 kurang 4 sama dengan 6, sehingga cukup.\n\nJEBAKAN\nJebakan terbesar adalah menukar perbandingan senilai dan berbalik nilai. Pekerja lebih banyak membuat waktu lebih singkat, jadi hubungannya berbalik. Pada perbandingan bertingkat, jangan langsung menggabungkan angka B yang berbeda. Pada diskon bertingkat 20 persen lalu 10 persen, total diskon bukan 30 persen melainkan 28 persen karena harga setelah diskon pertama adalah 80 persen, lalu 90 persen dari 80 persen sama dengan 72 persen. Pada kecukupan data, jangan memakai informasi dari pernyataan lain saat menguji satu pernyataan.\n\nSTRATEGI\nTulis satuan di samping angka dan tentukan apakah hubungan naik bersama atau berlawanan. Gunakan nilai satu bagian k untuk rasio, total kerja untuk pekerja, dan laju untuk kerja bersama. Pada soal cerita, definisikan variabel, buat persamaan, selesaikan, lalu periksa kewajaran jawaban. Pada kecukupan data, berhenti menghitung begitu kepastian jawaban terlihat, tetapi pastikan tidak ada dua nilai berbeda yang sama-sama memenuhi data.\n\nRINGKASAN\nSamakan variabel penghubung pada perbandingan operasi, bedakan senilai dan berbalik nilai, dan gunakan laju untuk pekerjaan bersama. Kecukupan data dinilai dari kepastian jawaban, bukan dari banyaknya angka yang tersedia."
+      "isi": "KONSEP INTI\nPerbandingan menyatakan hubungan dua besaran atau lebih. Perbandingan senilai berarti kedua besaran naik atau turun bersama, sedangkan perbandingan berbalik nilai berarti kenaikan satu besaran menurunkan besaran lain. Perbandingan operasi menggabungkan beberapa hubungan, misalnya A banding B dan B banding C, atau pekerjaan bersama dengan laju yang berbeda. Kecukupan data tidak selalu meminta nilai akhir; tugasnya menilai apakah informasi yang diberikan cukup untuk menjawab pertanyaan secara tunggal. Soal cerita menuntut penerjemahan kalimat menjadi variabel, persamaan, dan satuan yang konsisten.\n\nRUMUS/ATURAN\n1. Jika a banding b sama dengan p banding q, maka a sama dengan p kali k dan b sama dengan q kali k.\n2. Untuk menggabungkan A banding B sama dengan 2 banding 3 dan B banding C sama dengan 4 banding 5, samakan nilai B menjadi 12. Hasilnya A banding B banding C sama dengan 8 banding 12 banding 15.\n3. Perbandingan senilai: x1 dibagi x2 sama dengan y1 dibagi y2.\n4. Perbandingan berbalik nilai: x1 kali y1 sama dengan x2 kali y2, misalnya jumlah pekerja dan waktu untuk pekerjaan yang sama.\n5. Laju kerja sama dengan 1 dibagi waktu menyelesaikan pekerjaan. Laju bersama adalah jumlah laju masing-masing.\n6. Jarak sama dengan kecepatan kali waktu. Kecepatan rata-rata total sama dengan jarak total dibagi waktu total, bukan rata-rata kecepatan biasa.\n7. Harga setelah diskon sama dengan harga awal kali 1 kurang persen diskon. Diskon bertingkat dikalikan, bukan dijumlahkan.\n8. Bunga sederhana sama dengan modal kali suku bunga kali waktu.\n9. Kecukupan data: uji pernyataan 1 sendiri, pernyataan 2 sendiri, lalu keduanya bersama. Data cukup jika menghasilkan satu jawaban yang pasti.\n10. Pada perbandingan operasi, ubah semua hubungan ke variabel yang sama sebelum menjumlah, mengurangi, atau mengalikan.\n\nCONTOH SOAL\n1. Perbandingan uang A, B, dan C adalah 2 banding 3 banding 5. Jumlah uang mereka Rp500.000. Selisih uang C dan A adalah...\nA. Rp50.000\nB. Rp100.000\nC. Rp150.000\nD. Rp200.000\nE. Rp250.000\n\n2. Delapan pekerja menyelesaikan proyek dalam 15 hari. Jika proyek harus selesai dalam 10 hari dengan kemampuan sama, pekerja yang dibutuhkan adalah...\nA. 10 orang\nB. 11 orang\nC. 12 orang\nD. 13 orang\nE. 14 orang\n\n3. A dapat menyelesaikan pekerjaan dalam 6 jam dan B dalam 3 jam. Jika bekerja bersama, waktu yang dibutuhkan adalah...\nA. 1 jam\nB. 1,5 jam\nC. 2 jam\nD. 2,5 jam\nE. 4,5 jam\n\n4. Berapakah nilai x?\nPernyataan 1: x tambah y sama dengan 10.\nPernyataan 2: y sama dengan 4.\nPilihan kecukupan yang tepat adalah...\nA. Pernyataan 1 saja cukup\nB. Pernyataan 2 saja cukup\nC. Keduanya bersama cukup, tetapi masing-masing sendiri tidak cukup\nD. Masing-masing sendiri cukup\nE. Keduanya bersama tidak cukup\n\nPEMBAHASAN\nSoal 1 jawab C. Total bagian 2 tambah 3 tambah 5 sama dengan 10. Satu bagian bernilai Rp500.000 dibagi 10 sama dengan Rp50.000. Selisih C dan A adalah 3 bagian, yaitu Rp150.000.\nSoal 2 jawab C. Ini perbandingan berbalik nilai. Total kerja 8 kali 15 sama dengan 120 hari-orang. Untuk 10 hari dibutuhkan 120 dibagi 10 sama dengan 12 orang.\nSoal 3 jawab C. Laju A adalah 1/6 pekerjaan per jam dan laju B adalah 1/3. Jumlahnya 1/6 tambah 2/6 sama dengan 3/6 atau 1/2 pekerjaan per jam. Waktu bersama 1 dibagi 1/2 sama dengan 2 jam.\nSoal 4 jawab C. Pernyataan 1 saja memberi banyak pasangan x dan y. Pernyataan 2 saja hanya memberi y. Bersama-sama, x sama dengan 10 kurang 4 sama dengan 6, sehingga cukup.\n\nJEBAKAN\nJebakan terbesar adalah menukar perbandingan senilai dan berbalik nilai. Pekerja lebih banyak membuat waktu lebih singkat, jadi hubungannya berbalik. Pada perbandingan bertingkat, jangan langsung menggabungkan angka B yang berbeda. Pada diskon bertingkat 20 persen lalu 10 persen, total diskon bukan 30 persen melainkan 28 persen karena harga setelah diskon pertama adalah 80 persen, lalu 90 persen dari 80 persen sama dengan 72 persen. Pada kecukupan data, jangan memakai informasi dari pernyataan lain saat menguji satu pernyataan.\n\nSTRATEGI\nTulis satuan di samping angka dan tentukan apakah hubungan naik bersama atau berlawanan. Gunakan nilai satu bagian k untuk rasio, total kerja untuk pekerja, dan laju untuk kerja bersama. Pada soal cerita, definisikan variabel, buat persamaan, selesaikan, lalu periksa kewajaran jawaban. Pada kecukupan data, berhenti menghitung begitu kepastian jawaban terlihat, tetapi pastikan tidak ada dua nilai berbeda yang sama-sama memenuhi data.\n\nRINGKASAN\nSamakan variabel penghubung pada perbandingan operasi, bedakan senilai dan berbalik nilai, dan gunakan laju untuk pekerjaan bersama. Kecukupan data dinilai dari kepastian jawaban, bukan dari banyaknya angka yang tersedia."
     },
     {
       "subtes": "TIU",
@@ -3889,7 +3889,7 @@
       "nomor": 1,
       "judul": "Try Out SKD #1",
       "gratis": true,
-      "versi_paket": 4,
+      "versi_paket": 5,
       "soal": [
         {
           "subtes": "TWK",
@@ -4413,7 +4413,7 @@
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Perhatikan kalimat berikut. (1) Produksi pangan lokal perlu diperkuat untuk mengurangi ketergantungan pasokan dari luar daerah. (2) Petani memerlukan akses benih yang baik. (3) Infrastruktur penyimpanan juga membantu mengurangi kehilangan hasil. (4) Jalur distribusi yang efisien mempercepat penjualan. Kalimat utama terdapat pada...",
+          "pertanyaan": "Perhatikan kalimat berikut.\n(1) Produksi pangan lokal perlu diperkuat untuk mengurangi ketergantungan pasokan dari luar daerah.\n(2) Petani memerlukan akses benih yang baik.\n(3) Infrastruktur penyimpanan juga membantu mengurangi kehilangan hasil.\n(4) Jalur distribusi yang efisien mempercepat penjualan.\nKalimat utama terdapat pada...",
           "pilihan": [
             "Kalimat (2) dan (4)",
             "Kalimat (3)",
@@ -4828,7 +4828,7 @@
             5,
             0
           ],
-          "pembahasan": "(1) y = 4 sehingga x − y = 3. (2) Kurangi persamaan awal dari 2x + y = 18, diperoleh x = 7 dan y = 4. Masing-masing cukup."
+          "pembahasan": "(1) y = 4 sehingga x − y = 3.\n(2) Kurangi persamaan awal dari 2x + y = 18, diperoleh x = 7 dan y = 4. Masing-masing cukup."
         },
         {
           "subtes": "TIU",
@@ -4848,7 +4848,7 @@
             0,
             0
           ],
-          "pembahasan": "(1) hanya penggandaan persamaan awal. (2) memberi 3x = 12, x = 4; x + y = 7. Hanya (2) cukup."
+          "pembahasan": "(1) hanya penggandaan persamaan awal.\n(2) memberi 3x = 12, x = 4; x + y = 7. Hanya (2) cukup."
         },
         {
           "subtes": "TIU",
@@ -4868,7 +4868,7 @@
             0,
             0
           ],
-          "pembahasan": "(1) 40 − 15 = 25; cukup. (2) tidak membedakan dua jenis kendaraan."
+          "pembahasan": "(1) 40 − 15 = 25; cukup.\n(2) tidak membedakan dua jenis kendaraan."
         },
         {
           "subtes": "TIU",
@@ -4888,7 +4888,7 @@
             0,
             0
           ],
-          "pembahasan": "(1) jumlah belum memastikan laju; (2) laju sama tanpa jumlah Tim B tidak cukup. Bersama: 6 × 12 ÷ 8 = 9 hari; cukup."
+          "pembahasan": "(1) jumlah belum memastikan laju;\n(2) laju sama tanpa jumlah Tim B tidak cukup. Bersama: 6 × 12 ÷ 8 = 9 hari; cukup."
         },
         {
           "subtes": "TIU",
@@ -4908,7 +4908,7 @@
             0,
             0
           ],
-          "pembahasan": "(1) jumlah pompa saja tidak cukup; (2) laju saja juga tidak. Bersama: 4 × 15 × 20 = 1.200 liter."
+          "pembahasan": "(1) jumlah pompa saja tidak cukup;\n(2) laju saja juga tidak. Bersama: 4 × 15 × 20 = 1.200 liter."
         },
         {
           "subtes": "TIU",
@@ -4928,7 +4928,7 @@
             0,
             0
           ],
-          "pembahasan": "(1) hanya anggaran publikasi. (2) publikasi = 2.400.000 × 3/4 = 1.800.000; total = Rp4.200.000. Hanya (2) cukup.",
+          "pembahasan": "(1) hanya anggaran publikasi.\n(2) publikasi = 2.400.000 × 3/4 = 1.800.000; total = Rp4.200.000. Hanya (2) cukup.",
           "tabel": [
             [
               "Kegiatan",
@@ -4962,7 +4962,7 @@
             5,
             0
           ],
-          "pembahasan": "(1) dibagi 2 menghasilkan a + b = 8. (2) dibagi 3 juga menghasilkan 8. Masing-masing cukup."
+          "pembahasan": "(1) dibagi 2 menghasilkan a + b = 8.\n(2) dibagi 3 juga menghasilkan 8. Masing-masing cukup."
         },
         {
           "subtes": "TIU",
@@ -6607,19 +6607,19 @@
     {
       "nomor": 2,
       "judul": "Try Out SKD #2",
-      "versi_paket": 4,
+      "versi_paket": 5,
       "jumlah_soal": 110
     },
     {
       "nomor": 3,
       "judul": "Try Out SKD #3",
-      "versi_paket": 4,
+      "versi_paket": 5,
       "jumlah_soal": 110
     },
     {
       "nomor": 4,
       "judul": "Try Out SKD #4",
-      "versi_paket": 4,
+      "versi_paket": 5,
       "jumlah_soal": 110
     }
   ],
@@ -6627,6 +6627,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "4WwcDQlDxnbn7/kitCPAwLdajqoTqI/91Ma9SmGijM1BeI/qDN/Zg/cGnfqz31t2XVSdEDr3k6k1TowC2UBABA=="
+    "sig": "VfQbHKjV0mMVrox4WBDVm3VL49QU7XwaHP7WfxDByCwGqMF47fyn8lkeeXMs6H2i/MrKFs6VbMiXsFcgceMiAg=="
   }
 }
