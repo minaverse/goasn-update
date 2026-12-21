@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.1-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.1-beta/goasn-0.6.1-beta.apk",
-  "catatan": "GoASN 0.6.1-beta: perbaikan cek update dan pembaruan data agar langsung memakai alamat resmi minaverse.tech.",
+  "versionCode": 9,
+  "versionName": "0.6.3-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.3-beta/goasn-0.6.3-beta.apk",
+  "catatan": "GoASN 0.6.3-beta: navigasi nomor Try Out strip auto-center dengan grid semua soal, perbaikan figural, dan logo mengikuti warna aksen.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "PAJb5zQiCOj4MLlSkNsviQwLBwRgIKEwdvePbQ0hUSKlYV4dPxHjR5d26f4QQDHGbCYYslIV+XN9K3xyvKsgDQ=="
+    "sig": "TPwPmUN8bsFWqbogmKG/hy1WankZyvR8tmO03RFziD1Nw/HuvFTx+9/RaejM9T41G4RB4b/3Fpe03XXmPk+CCA=="
   }
 }
