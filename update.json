@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "0.6.7-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.7-beta/goasn-0.6.7-beta.apk",
-  "catatan": "GoASN 0.6.7-beta: grid Semua Soal lebih besar dan bisa di-scroll, tabel soal tampil sebagai tabel.",
+  "versionCode": 14,
+  "versionName": "0.6.8-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.8-beta/goasn-0.6.8-beta.apk",
+  "catatan": "GoASN 0.6.8-beta: pecahan tampil bertumpuk seperti di buku, Try Out Paket 4 diperbarui.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "acJuHbYSc51LrNFBc0GIh7A7JIZwBSEw7GqIevM63iqClqWXzIklFUzkk0gz+ds6/aJqZMbV18AEDlQAxdA4Dw=="
+    "sig": "E3PZKXJXgB9osR8Jx/qdWiQSmoIFMZfjVtwk531Lre/6JhQyVbDqGgeIk9Kx68jNHlP0seHpYmUoUYP701CcBw=="
   }
 }
