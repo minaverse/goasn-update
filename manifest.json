@@ -1,5 +1,5 @@
 {
-  "versi": 9,
+  "versi": 10,
   "konten_versi": {
     "materi": 3,
     "latihan": 2,
@@ -6619,7 +6619,7 @@
     {
       "nomor": 4,
       "judul": "Try Out SKD #4",
-      "versi_paket": 3,
+      "versi_paket": 4,
       "jumlah_soal": 110
     }
   ],
@@ -6627,6 +6627,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "hn0nrU6MDFW1PNkwtVgNRMU835uq2RRdMz/VTzjXF9lEPPYpyY0dg5+ejZZDx7DczuSgxs3naQNmwQffsFLeCQ=="
+    "sig": "4WwcDQlDxnbn7/kitCPAwLdajqoTqI/91Ma9SmGijM1BeI/qDN/Zg/cGnfqz31t2XVSdEDr3k6k1TowC2UBABA=="
   }
 }
