@@ -1,12 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "0.6.4-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.4-beta/goasn-0.6.4-beta.apk",
-  "catatan": "GoASN 0.6.4-beta: splash lebih mulus, materi SKD lebih lengkap, pilihan SKD/SKB di Materi, Latihan, dan Try Out, serta konten yang bisa diperbarui tanpa update aplikasi.",
+  "versionCode": 11,
+  "versionName": "0.6.5-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.5-beta/goasn-0.6.5-beta.apk",
+  "catatan": "GoASN 0.6.5-beta: paket Try Out SKD 1-3 diperbarui, gambar figural baru tampil penuh di aplikasi.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "1Xg9Kt1u9s0mdnXnPG/V9inPGhnUc/kC4KjyGWWWqWY49hrXwMiGRp5JHPNYDWgbKpDDilFIU2jGo+ANt0fkBA=="
+    "sig": "WBVq7sqKZu4vURzQjr0pMKcLZVIk9N8gIUP5m57LUuDyEY95lpGfqRnqFiLVuW/SfvTwteCIyS38qJASr5VjCQ=="
   }
 }
