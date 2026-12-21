@@ -1,9 +1,9 @@
 {
-  "versi": 6,
+  "versi": 7,
   "konten_versi": {
     "materi": 3,
     "latihan": 1,
-    "tryout1": 1
+    "tryout1": 2
   },
   "pendaftar": {
     "tanggal": "21 Desember 2026 pukul 08.00 WIB",
@@ -3770,57 +3770,37 @@
       "nomor": 1,
       "judul": "Try Out SKD #1",
       "gratis": true,
-      "versi_paket": 1,
+      "versi_paket": 2,
       "soal": [
         {
           "subtes": "TWK",
-          "pertanyaan": "Seorang mahasiswa Indonesia yang sedang belajar di luar negeri diminta memperkenalkan negaranya. Sikap yang paling mencerminkan nasionalisme adalah …",
+          "pertanyaan": "Sebuah sekolah di pulau terluar kekurangan bahan bacaan. Alumni yang bekerja di bidang logistik menawarkan jalur pengiriman rutin dengan biaya terjangkau. Makna bela negara yang paling tepat dari tindakan alumni tersebut adalah...",
           "pilihan": [
-            "Menolak bergaul dengan mahasiswa dari negara lain",
-            "Menyembunyikan asal negaranya agar tidak dianggap berbeda",
-            "Mengaku sebagai warga negara setempat demi kemudahan bergaul",
-            "Hanya menceritakan kekurangan Indonesia agar terlihat objektif",
-            "Memperkenalkan budaya Indonesia dengan bangga dan menjaga nama baik bangsa"
+            "Menunjukkan keunggulan alumni dibandingkan tenaga pemerintah.",
+            "Menunjukkan kesetiaan kepada sekolah asal melalui bantuan pribadi.",
+            "Menguatkan akses pendidikan melalui kompetensi yang dimiliki demi kepentingan bangsa.",
+            "Mengalihkan seluruh tanggung jawab pendidikan kepada masyarakat.",
+            "Meningkatkan kegiatan ekonomi pengiriman antarwilayah."
           ],
-          "kunci": 4,
+          "kunci": 2,
           "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Nasionalisme tampak dari rasa bangga pada bangsa sendiri dan menjaga nama baik Indonesia, sambil tetap terbuka bergaul dengan bangsa lain."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Seorang ASN diminta menilai proposal perusahaan milik keluarganya sendiri. Tindakan paling berintegritas adalah …",
-          "pilihan": [
-            "Menilai dengan memberi nilai tertinggi agar perusahaan keluarga menang",
-            "Meminta rekan kerja memberi nilai tinggi sebagai balas jasa",
-            "Menunda penilaian tanpa memberi penjelasan apa pun",
-            "Mengundurkan diri dari penilaian dan melaporkan benturan kepentingan kepada atasan",
-            "Tetap menilai karena yakin dirinya mampu bersikap objektif"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
             0,
             0,
             5,
+            0,
             0
           ],
-          "pembahasan": "Benturan kepentingan harus dihindari dan dilaporkan; ASN yang memiliki hubungan keluarga dengan pihak yang dinilai wajib mundur dari proses penilaian."
+          "pembahasan": "Bela negara diwujudkan melalui kontribusi nyata sesuai profesi yang memperkuat kesejahteraan dan ketahanan bangsa."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Berikut ini yang merupakan wujud bela negara nonfisik di era digital adalah …",
+          "pertanyaan": "Ketika sebuah daerah terkena banjir, warga luar daerah menggalang bantuan. Salah satu relawan berpendapat bahwa bantuan seharusnya hanya untuk penduduk yang memiliki identitas daerah yang sama. Sikap yang tepat adalah...",
           "pilihan": [
-            "Menyaring informasi, melawan hoaks, dan menjaga keamanan data",
-            "Membagikan informasi yang belum jelas kebenarannya",
-            "Membuat akun anonim untuk menyebar ujaran kebencian",
-            "Mengabaikan keamanan data pribadi dan data instansi",
-            "Menggunakan media sosial untuk menghina bangsa sendiri"
+            "Menyalurkan bantuan kepada korban sesuai kebutuhan, tanpa membedakan asal daerah.",
+            "Mengutamakan korban yang memiliki hubungan dengan penggalang bantuan.",
+            "Menunggu semua kelompok sepakat sebelum membantu.",
+            "Membagi bantuan sama rata antardaerah tanpa memeriksa kebutuhan.",
+            "Mengikuti usulan relawan agar penggalangan berjalan lancar."
           ],
           "kunci": 0,
           "skor": [
@@ -3830,17 +3810,17 @@
             0,
             0
           ],
-          "pembahasan": "Bela negara nonfisik mencakup kewaspadaan terhadap hoaks, ujaran kebencian, dan ancaman siber yang dapat memecah persatuan."
+          "pembahasan": "Solidaritas kebangsaan menempatkan keselamatan dan kebutuhan warga di atas ikatan kedaerahan."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Nilai utama yang terkandung dalam sila kedua Pancasila, Kemanusiaan yang Adil dan Beradab, adalah …",
+          "pertanyaan": "Seorang pengembang menemukan kelemahan keamanan pada portal layanan publik. Ia mampu membuktikan temuannya tanpa membuka data pengguna. Tindakan yang mencerminkan bela negara adalah...",
           "pilihan": [
-            "Menyelesaikan masalah dengan kekerasan",
-            "Mendahulukan hak pribadi tanpa memedulikan kewajiban",
-            "Mengutamakan kepentingan kelompok sendiri",
-            "Membeda-bedakan manusia berdasarkan suku dan agama",
-            "Menghormati martabat manusia dan memperlakukan sesama secara adil"
+            "Mengumumkan rincian kelemahan agar masyarakat waspada.",
+            "Membiarkan kelemahan karena bukan bagian dari tugasnya.",
+            "Mengunggah bukti berisi data warga agar laporan menarik perhatian.",
+            "Meminta publik menguji kelemahan tersebut secara bersama-sama.",
+            "Melaporkan temuan secara bertanggung jawab melalui jalur resmi dan menjaga kerahasiaan data."
           ],
           "kunci": 4,
           "skor": [
@@ -3850,17 +3830,17 @@
             0,
             5
           ],
-          "pembahasan": "Sila kedua menekankan pengakuan atas persamaan derajat, hak, dan kewajiban asasi manusia serta sikap saling menghormati."
+          "pembahasan": "Perlindungan layanan dan data masyarakat dilakukan melalui kontribusi yang sah, tidak memperbesar risiko."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Menurut Pasal 28E ayat (1) UUD 1945, setiap orang bebas …",
+          "pertanyaan": "Komunitas di pesisir mulai kehilangan sumber air karena perubahan lingkungan. Mahasiswa mengembangkan sistem pemantauan air bersama warga. Nilai bela negara yang dominan adalah...",
           "pilihan": [
-            "Memilih kewarganegaraan negara lain tanpa syarat",
-            "Memeluk agama dan beribadat menurut agamanya",
-            "Memiliki senjata untuk membela diri",
-            "Menolak membayar pajak kepada negara",
-            "Melanggar hukum demi kepentingan kelompok"
+            "Mengurangi interaksi warga dengan daerah lain.",
+            "Memperkuat ketahanan masyarakat melalui pemecahan masalah yang berkelanjutan.",
+            "Meningkatkan jumlah publikasi ilmiah sebagai tujuan utama.",
+            "Menggantikan peran pemerintah dengan organisasi mahasiswa.",
+            "Menghasilkan prototipe yang unggul dalam kompetisi teknologi."
           ],
           "kunci": 1,
           "skor": [
@@ -3870,17 +3850,17 @@
             0,
             0
           ],
-          "pembahasan": "Pasal 28E ayat (1) menjamin kebebasan memeluk agama dan beribadat, memilih pendidikan, pekerjaan, kewarganegaraan, tempat tinggal, serta kembali ke tanah air."
+          "pembahasan": "Ketahanan masyarakat dalam memenuhi kebutuhan dasar merupakan bentuk kontribusi terhadap ketahanan nasional."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) yang dibentuk pada 1945 diketuai oleh …",
+          "pertanyaan": "Dalam rapat organisasi, dua anggota mengusulkan program yang menguntungkan daerah masing-masing. Sumber daya hanya cukup untuk satu program. Sikap nasionalisme tercermin apabila keputusan...",
           "pilihan": [
-            "Mr. Soepomo",
-            "Ki Hajar Dewantara",
-            "Ir. Soekarno",
-            "Drs. Mohammad Hatta",
-            "Dr. K.R.T. Radjiman Wedyodiningrat"
+            "Mengikuti daerah dengan anggota terbanyak.",
+            "Diambil berdasarkan kemampuan promosi tiap daerah.",
+            "Mengutamakan daerah pengurus tertinggi.",
+            "Ditetapkan melalui giliran tetap antarwilayah meskipun kebutuhan berubah.",
+            "Didasarkan pada kebutuhan dan manfaat bersama yang dapat dipertanggungjawabkan."
           ],
           "kunci": 4,
           "skor": [
@@ -3890,57 +3870,17 @@
             0,
             5
           ],
-          "pembahasan": "BPUPKI diketuai Dr. K.R.T. Radjiman Wedyodiningrat; Ir. Soekarno dan Drs. Mohammad Hatta kemudian menjadi Ketua dan Wakil Ketua PPKI."
+          "pembahasan": "Nasionalisme mengutamakan kepentingan bersama dengan ukuran objektif, bukan dominasi asal daerah."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Penulisan kata berimbuhan yang benar menurut kaidah ejaan adalah …",
+          "pertanyaan": "Sumpah Pemuda mempersatukan identitas kebangsaan tanpa meniadakan keragaman lokal. Penerapan semangat itu di forum pelajar paling tepat adalah...",
           "pilihan": [
-            "Tugas harus di kumpulkan tepat waktu",
-            "Surat itu di tulis oleh sekretaris kemarin",
-            "Rumah itu berada di tepi sungai",
-            "Buku tersebut di baca oleh banyak siswa",
-            "Pintu gerbang di tutup pada malam hari"
-          ],
-          "kunci": 2,
-          "skor": [
-            0,
-            0,
-            5,
-            0,
-            0
-          ],
-          "pembahasan": "Awalan di- ditulis serangkai dengan kata kerja (ditulis, dibaca, dikumpulkan, ditutup), sedangkan kata depan di ditulis terpisah, misalnya di tepi sungai."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Wawasan Nusantara memandang wilayah Indonesia sebagai …",
-          "pilihan": [
-            "Daerah-daerah yang bebas menentukan hukum sendiri",
-            "Satu kesatuan wilayah, bangsa, dan negara yang utuh",
-            "Wilayah yang hanya terdiri atas daratan",
-            "Kawasan yang terpisah antara laut dan daratnya",
-            "Kumpulan pulau yang berdiri sendiri-sendiri"
-          ],
-          "kunci": 1,
-          "skor": [
-            0,
-            5,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Wawasan Nusantara adalah cara pandang bangsa Indonesia tentang diri dan lingkungannya sebagai satu kesatuan ideologi, politik, ekonomi, sosial budaya, serta pertahanan keamanan."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Seorang pegawai mengetahui adanya dugaan pungutan liar di unit kerjanya. Sikap berintegritas yang paling tepat adalah …",
-          "pilihan": [
-            "Melaporkan dugaan tersebut melalui saluran pengaduan resmi dengan bukti yang dimiliki",
-            "Memeras pelaku agar memberi imbalan",
-            "Diam saja agar tidak dimusuhi rekan kerja",
-            "Ikut menerima bagian agar tidak dianggap sok suci",
-            "Menyebarkan tuduhan di media sosial tanpa bukti"
+            "Menggunakan bahasa Indonesia untuk komunikasi bersama dan memberi ruang bagi ekspresi budaya daerah.",
+            "Membagi forum menurut asal daerah agar komunikasi lebih cepat.",
+            "Menempatkan bahasa daerah terbesar sebagai bahasa utama forum.",
+            "Mengharuskan semua peserta meninggalkan bahasa ibunya.",
+            "Menyeragamkan seluruh materi budaya agar tidak ada perbedaan."
           ],
           "kunci": 0,
           "skor": [
@@ -3950,57 +3890,17 @@
             0,
             0
           ],
-          "pembahasan": "Integritas menuntut keberanian melaporkan penyimpangan melalui jalur resmi, bukan diam, ikut serta, atau menyebar tuduhan tanpa bukti."
+          "pembahasan": "Persatuan berarti membangun identitas bersama dengan tetap menghargai keragaman."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Komponen Cadangan (Komcad) dalam sistem pertahanan negara dibentuk berdasarkan undang-undang tentang …",
+          "pertanyaan": "Produk kerajinan lokal belum memenuhi standar kemasan untuk pasar nasional. Seorang pengusaha ingin membantu pengrajin sekaligus menjaga kepuasan pelanggan. Tindakan yang tepat adalah...",
           "pilihan": [
-            "Pemerintahan Daerah",
-            "Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara",
-            "Kepolisian Negara Republik Indonesia",
-            "Kewarganegaraan Republik Indonesia",
-            "Pertahanan Negara"
-          ],
-          "kunci": 1,
-          "skor": [
-            0,
-            5,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Komcad diatur dalam UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Kedudukan Pancasila sebagai dasar negara berarti Pancasila menjadi …",
-          "pilihan": [
-            "Semboyan yang hanya dibaca saat upacara",
-            "Sekadar lambang negara tanpa kekuatan hukum",
-            "Sumber dari segala sumber hukum negara",
-            "Pedoman yang hanya berlaku bagi pejabat negara",
-            "Aturan yang dapat diganti setiap pergantian pemerintahan"
-          ],
-          "kunci": 2,
-          "skor": [
-            0,
-            0,
-            5,
-            0,
-            0
-          ],
-          "pembahasan": "Sebagai dasar negara, Pancasila adalah sumber dari segala sumber hukum; peraturan perundang-undangan tidak boleh bertentangan dengan nilai-nilai Pancasila."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Pasal 1 ayat (3) UUD 1945 menegaskan bahwa Negara Indonesia adalah negara …",
-          "pilihan": [
-            "Kerajaan",
-            "Federal",
-            "Agama",
-            "Hukum",
-            "Kekuasaan"
+            "Membeli seluruh produk tanpa memeriksa mutu.",
+            "Memasarkan produk tanpa menginformasikan kualitasnya.",
+            "Mengganti semua produk lokal dengan barang luar negeri.",
+            "Mendampingi perbaikan kemasan dan memilih produk yang telah memenuhi standar.",
+            "Membatasi konsumen agar tidak membeli produk lain."
           ],
           "kunci": 3,
           "skor": [
@@ -4010,17 +3910,37 @@
             5,
             0
           ],
-          "pembahasan": "Pasal 1 ayat (3) UUD 1945 berbunyi: Negara Indonesia adalah negara hukum, sehingga kekuasaan tunduk pada hukum."
+          "pembahasan": "Dukungan terhadap karya bangsa dilakukan secara nyata dan bertanggung jawab terhadap mutu."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Naskah Proklamasi Kemerdekaan Indonesia yang telah disempurnakan diketik oleh …",
+          "pertanyaan": "Tim Indonesia dalam forum internasional menemukan kritik terhadap pengelolaan sampah di negaranya. Sikap yang paling mencerminkan nasionalisme konstruktif adalah...",
           "pilihan": [
-            "Laksamana Maeda",
-            "Sukarni",
-            "Sayuti Melik",
-            "Ahmad Soebardjo",
-            "Sutan Sjahrir"
+            "Menghindari forum agar tidak ada perbedaan pandangan.",
+            "Menanggapi dengan data, mengakui kekurangan yang terbukti, dan menawarkan upaya perbaikan.",
+            "Mengalihkan pembicaraan pada kekurangan negara lain.",
+            "Membenarkan semua kritik tanpa memeriksa data.",
+            "Menolak setiap kritik agar citra negara terjaga."
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Cinta tanah air dapat diwujudkan dengan kritik berbasis bukti dan komitmen perbaikan, bukan pembelaan buta."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Pengurus ruang publik hendak menata jadwal kegiatan agama agar semua pengguna mendapat kesempatan. Kebijakan yang paling sesuai dengan sila pertama Pancasila adalah...",
+          "pilihan": [
+            "Melarang semua kegiatan keagamaan supaya netral.",
+            "Mewajibkan seluruh pengguna mengikuti satu kegiatan bersama.",
+            "Mengatur penggunaan ruang secara adil dengan menghormati kebutuhan ibadah setiap kelompok.",
+            "Menetapkan jadwal berdasarkan agama pengurus.",
+            "Mengutamakan kelompok agama dengan peminat terbanyak."
           ],
           "kunci": 2,
           "skor": [
@@ -4030,17 +3950,17 @@
             0,
             0
           ],
-          "pembahasan": "Konsep Proklamasi dirumuskan Soekarno, Hatta, dan Ahmad Soebardjo, lalu diketik oleh Sayuti Melik."
+          "pembahasan": "Sila Ketuhanan Yang Maha Esa mengandung penghormatan terhadap kehidupan beragama dan kebebasan keyakinan."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Penulisan kata baku yang benar adalah …",
+          "pertanyaan": "Dalam musyawarah koperasi, sebagian anggota tidak setuju dengan usulan pengurus. Keputusan diperlukan segera. Penerapan sila keempat yang paling tepat adalah...",
           "pilihan": [
-            "Jadwal, kuitansi, telepon",
-            "Jadual, kwitansi, telpon",
-            "Jadual, kuitansi, telepon",
-            "Jadwal, kuitansi, telpon",
-            "Jadwal, kwitansi, telpon"
+            "Memberi kesempatan menyampaikan alasan, mencari mufakat, lalu memakai prosedur keputusan yang disepakati jika mufakat tidak tercapai.",
+            "Mengulang pemungutan suara sampai hasil sesuai usulan pengurus.",
+            "Meminta pengurus langsung menetapkan keputusan.",
+            "Menyerahkan seluruh keputusan kepada anggota tertua.",
+            "Mengabaikan anggota yang berbeda agar rapat singkat."
           ],
           "kunci": 0,
           "skor": [
@@ -4050,77 +3970,17 @@
             0,
             0
           ],
-          "pembahasan": "Bentuk baku menurut KBBI adalah jadwal, kuitansi, dan telepon."
+          "pembahasan": "Musyawarah menuntut partisipasi, penghargaan pendapat, dan keputusan yang sah."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Sikap nasionalisme dalam bidang ekonomi dapat ditunjukkan dengan …",
+          "pertanyaan": "Dua desa mengajukan bantuan jalan: desa pertama memiliki jalur alternatif, desa kedua terisolasi saat hujan. Anggaran terbatas. Kebijakan paling mencerminkan sila kelima adalah...",
           "pilihan": [
-            "Menolak menggunakan mata uang rupiah",
-            "Menimbun bahan pokok untuk dijual lebih mahal",
-            "Selalu membeli barang impor karena dianggap lebih bergengsi",
-            "Mengutamakan produk dalam negeri dan mendukung usaha lokal",
-            "Menghindari pajak agar keuntungan pribadi lebih besar"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Mencintai dan mengutamakan produk dalam negeri serta membayar pajak adalah wujud nasionalisme ekonomi yang memperkuat kemandirian bangsa."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Dalam nilai dasar ASN BerAKHLAK, sikap akuntabel ditunjukkan dengan …",
-          "pilihan": [
-            "Menggunakan fasilitas kantor untuk kepentingan pribadi",
-            "Melaksanakan tugas dengan jujur, bertanggung jawab, dan dapat dipertanggungjawabkan",
-            "Menunda pekerjaan tanpa alasan yang jelas",
-            "Menyembunyikan kesalahan agar tidak diketahui atasan",
-            "Menyalahkan rekan kerja ketika pekerjaan gagal"
-          ],
-          "kunci": 1,
-          "skor": [
-            0,
-            5,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Akuntabel berarti melaksanakan tugas secara jujur dan bertanggung jawab serta berani mempertanggungjawabkan hasil kerja."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Ancaman nonmiliter yang dapat mengganggu persatuan bangsa adalah …",
-          "pilihan": [
-            "Latihan bersama antarnegara sahabat",
-            "Pertukaran pelajar dengan negara lain",
-            "Gempa bumi dan banjir bandang",
-            "Penyebaran paham radikal dan ujaran kebencian antarkelompok",
-            "Kunjungan wisatawan mancanegara"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Penyebaran paham radikal dan ujaran kebencian termasuk ancaman nonmiliter karena mengancam ideologi dan persatuan bangsa."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Contoh pengamalan sila kelima Pancasila dalam kehidupan sehari-hari adalah …",
-          "pilihan": [
-            "Menghormati hak orang lain dan bersikap adil dalam berbagi tugas",
-            "Menolak membantu tetangga yang kesulitan",
-            "Memaksakan kehendak kepada orang lain",
-            "Bersikap boros dan bergaya hidup mewah",
-            "Mengutamakan kepentingan pribadi di atas kepentingan umum"
+            "Memprioritaskan desa yang terisolasi berdasarkan kebutuhan dan menyusun tahap berikutnya untuk desa lain.",
+            "Membagi anggaran merata sehingga keduanya memperoleh jalan yang belum selesai.",
+            "Menunda bantuan hingga anggaran cukup untuk semua desa.",
+            "Mengutamakan desa asal pemimpin proyek.",
+            "Mendahulukan desa yang paling sering menyampaikan permintaan."
           ],
           "kunci": 0,
           "skor": [
@@ -4130,17 +3990,57 @@
             0,
             0
           ],
-          "pembahasan": "Sila kelima, Keadilan Sosial bagi Seluruh Rakyat Indonesia, diamalkan antara lain dengan bersikap adil, menghormati hak orang lain, dan suka bekerja keras."
+          "pembahasan": "Keadilan sosial mempertimbangkan kebutuhan dan dampak manfaat secara proporsional."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Pasal 33 ayat (3) UUD 1945 menyatakan bumi, air, dan kekayaan alam yang terkandung di dalamnya …",
+          "pertanyaan": "Dalam kehidupan demokratis, warga menyampaikan kritik atas kebijakan pemerintah. Perilaku yang paling sesuai dengan prinsip negara hukum adalah...",
           "pilihan": [
-            "Tidak perlu diatur oleh undang-undang",
-            "Dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat",
-            "Bebas dimiliki perusahaan asing sepenuhnya",
-            "Hanya boleh dimanfaatkan oleh pemerintah pusat",
-            "Diserahkan pengelolaannya kepada negara lain"
+            "Menutup diskusi terhadap kebijakan pemerintah.",
+            "Menghalangi seluruh kegiatan warga yang berbeda pandangan.",
+            "Menuntut agar pendapat pribadi langsung menjadi kebijakan.",
+            "Menyampaikan kritik berdasarkan fakta melalui cara damai dan menghormati hak warga lain.",
+            "Menyebarkan dugaan tanpa verifikasi karena kritik merupakan hak."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Negara hukum melindungi kebebasan berpendapat sekaligus menuntut penghormatan hak dan aturan."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Sebuah forum warga menyusun aturan kebersihan lingkungan. Sebagian besar peserta setuju, tetapi aturan itu memberi beban tambahan hanya kepada kelompok pendatang. Penilaian yang paling tepat adalah...",
+          "pilihan": [
+            "Aturan boleh diskriminatif bila sementara.",
+            "Pendatang harus menerima keputusan tanpa penjelasan.",
+            "Warga lama harus selalu mendapat pengecualian.",
+            "Keputusan pasti sah karena telah didukung mayoritas.",
+            "Keputusan perlu diperbaiki karena suara mayoritas tidak membenarkan perlakuan yang tidak adil."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Demokrasi harus berjalan bersama prinsip kesetaraan dan perlindungan hak semua warga."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Dalam kerja sama antardaerah, setiap daerah diberi ruang mengembangkan potensi lokal dengan tetap mengikuti tujuan nasional. Prinsip yang paling sesuai dengan NKRI adalah...",
+          "pilihan": [
+            "Kepentingan daerah selalu lebih tinggi daripada kepentingan nasional.",
+            "Keberagaman daerah dikelola dalam satu kerangka persatuan nasional.",
+            "Kerja sama hanya boleh dilakukan antara daerah yang sama budaya.",
+            "Setiap daerah dapat menetapkan tujuan negara sendiri.",
+            "Kebijakan daerah harus seragam tanpa pengecualian."
           ],
           "kunci": 1,
           "skor": [
@@ -4150,37 +4050,17 @@
             0,
             0
           ],
-          "pembahasan": "Pasal 33 ayat (3) menegaskan penguasaan negara atas bumi, air, dan kekayaan alam untuk sebesar-besar kemakmuran rakyat."
+          "pembahasan": "Kesatuan negara tetap memungkinkan pengelolaan keragaman dan potensi daerah."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Pengakuan kedaulatan Indonesia oleh Belanda secara resmi terjadi melalui Konferensi Meja Bundar pada tahun …",
+          "pertanyaan": "Acara penerimaan mahasiswa menampilkan budaya dari berbagai daerah. Panitia hanya menyediakan satu kategori penampilan bagi kelompok kecil, sedangkan kelompok besar memperoleh banyak slot. Perbaikan yang sejalan dengan Bhinneka Tunggal Ika adalah...",
           "pilihan": [
-            "1945",
-            "1949",
-            "1947",
-            "1946",
-            "1948"
-          ],
-          "kunci": 1,
-          "skor": [
-            0,
-            5,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Konferensi Meja Bundar di Den Haag tahun 1949 menghasilkan pengakuan kedaulatan Indonesia oleh Belanda pada 27 Desember 1949."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Kalimat berikut yang menggunakan tanda baca dengan benar adalah …",
-          "pilihan": [
-            "Ibu membeli, beras, gula dan minyak, di pasar.",
-            "Ibu membeli beras, gula dan minyak di pasar.",
-            "Ibu membeli beras, gula, dan minyak di pasar.",
-            "Ibu membeli beras gula, dan minyak di pasar.",
-            "Ibu, membeli beras gula dan minyak di pasar."
+            "Memberikan panggung hanya untuk budaya populer.",
+            "Menentukan slot berdasarkan jumlah pengikut media sosial.",
+            "Menyusun alokasi panggung secara proporsional agar budaya yang beragam terwakili.",
+            "Menjadikan budaya kelompok terbesar sebagai satu-satunya tema.",
+            "Memisahkan acara menurut identitas daerah."
           ],
           "kunci": 2,
           "skor": [
@@ -4190,297 +4070,17 @@
             0,
             0
           ],
-          "pembahasan": "Dalam perincian tiga unsur atau lebih, tanda koma dipakai di antara unsur-unsur, termasuk sebelum kata dan."
+          "pembahasan": "Bhinneka Tunggal Ika menegaskan persatuan dengan penghargaan terhadap keragaman."
         },
         {
           "subtes": "TWK",
-          "pertanyaan": "Menghormati budaya daerah lain sambil tetap bangga pada budaya sendiri mencerminkan …",
+          "pertanyaan": "Warga berbeda pendapat mengenai pembangunan tempat kegiatan bersama. Perbedaan mulai dikaitkan dengan agama dan suku masing-masing. Langkah yang paling tepat adalah...",
           "pilihan": [
-            "Keinginan memisahkan diri dari negara",
-            "Penolakan terhadap budaya nasional",
-            "Sikap kedaerahan yang sempit",
-            "Semangat persatuan dalam keberagaman",
-            "Sikap tidak peduli pada bangsa"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Persatuan Indonesia dibangun dengan menghargai keberagaman suku dan budaya daerah sebagai kekayaan bangsa."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Seorang ASN diminta temannya membocorkan data pribadi warga dari sistem kantor. Tindakan yang benar adalah …",
-          "pilihan": [
-            "Memberikan sebagian data saja agar tidak ketahuan",
-            "Mengirim data melalui akun pribadi agar tidak tercatat",
-            "Menolak karena data pribadi warga wajib dilindungi dan hanya digunakan untuk kepentingan dinas",
-            "Memberikan data karena yang meminta adalah teman dekat",
-            "Meminta imbalan sebelum memberikan data"
-          ],
-          "kunci": 2,
-          "skor": [
-            0,
-            0,
-            5,
-            0,
-            0
-          ],
-          "pembahasan": "Menjaga kerahasiaan data warga adalah bagian dari integritas dan kewajiban ASN; membocorkannya melanggar hukum dan etika jabatan."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Menurut Pasal 30 ayat (2) UUD 1945, usaha pertahanan dan keamanan negara dilaksanakan melalui sistem …",
-          "pilihan": [
-            "Pertahanan yang hanya mengandalkan tentara bayaran",
-            "Pertahanan yang hanya dilakukan oleh pemerintah pusat",
-            "Keamanan yang tidak melibatkan rakyat sama sekali",
-            "Pertahanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung",
-            "Keamanan yang sepenuhnya diserahkan kepada negara sahabat"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Pasal 30 ayat (2) menetapkan sistem pertahanan dan keamanan rakyat semesta: TNI dan Polri kekuatan utama, rakyat kekuatan pendukung."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Perubahan rumusan sila pertama dalam Piagam Jakarta menjadi Ketuhanan Yang Maha Esa disepakati pada sidang PPKI tanggal …",
-          "pilihan": [
-            "10 November 1945",
-            "1 Juni 1945",
-            "17 Agustus 1945",
-            "22 Juni 1945",
-            "18 Agustus 1945"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Pada 18 Agustus 1945 PPKI mengesahkan UUD 1945 dengan sila pertama berbunyi Ketuhanan Yang Maha Esa demi persatuan bangsa."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Lembaga negara yang berwenang menguji undang-undang terhadap UUD 1945 adalah …",
-          "pilihan": [
-            "Mahkamah Agung",
-            "Komisi Yudisial",
-            "Badan Pemeriksa Keuangan",
-            "Mahkamah Konstitusi",
-            "Dewan Perwakilan Rakyat"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Pasal 24C UUD 1945 memberi Mahkamah Konstitusi kewenangan menguji undang-undang terhadap UUD 1945."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Hari Kebangkitan Nasional diperingati setiap 20 Mei untuk mengenang berdirinya organisasi …",
-          "pilihan": [
-            "Partai Nasional Indonesia",
-            "Sarekat Islam",
-            "Indische Partij",
-            "Perhimpunan Indonesia",
-            "Budi Utomo"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Budi Utomo didirikan pada 20 Mei 1908 dan dianggap awal kebangkitan nasional Indonesia."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Penulisan huruf kapital yang benar terdapat pada kalimat …",
-          "pilihan": [
-            "Ia lahir di kota bandung, jawa barat.",
-            "Presiden memimpin rapat di istana negara.",
-            "Setiap hari senin kami mengikuti upacara bendera.",
-            "Bahasa indonesia adalah bahasa persatuan.",
-            "Kami berlibur ke Danau Toba pada bulan Desember."
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Nama geografi dan nama bulan ditulis dengan huruf kapital: Danau Toba dan Desember."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Nilai antikorupsi yang ditunjukkan dengan menyelesaikan pekerjaan sesuai aturan tanpa mencari keuntungan pribadi adalah …",
-          "pilihan": [
-            "Kreatif mencari celah aturan",
-            "Berani mengambil risiko",
-            "Setia kepada kelompok",
-            "Pandai bernegosiasi",
-            "Jujur dan disiplin"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Kejujuran dan kedisiplinan adalah nilai dasar antikorupsi: bekerja sesuai aturan dan tidak menyalahgunakan jabatan."
-        },
-        {
-          "subtes": "TWK",
-          "pertanyaan": "Pasal 1 ayat (1) UUD 1945 menyatakan bentuk negara Indonesia adalah …",
-          "pilihan": [
-            "Negara serikat",
-            "Negara federal berbentuk republik",
-            "Negara monarki konstitusional",
-            "Negara kesatuan yang berbentuk republik",
-            "Negara persemakmuran"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Pasal 1 ayat (1) UUD 1945 berbunyi: Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Selama lima hari, jumlah pengunjung perpustakaan berturut-turut 40, 45, 50, 55, dan 60 orang. Generalisasi yang paling masuk akal dari data tersebut adalah …",
-          "pilihan": [
-            "Pengunjung perpustakaan pasti terus bertambah selamanya",
-            "Jumlah pengunjung cenderung bertambah 5 orang setiap hari pada periode tersebut",
-            "Perpustakaan akan tutup pada hari keenam",
-            "Kenaikan pengunjung disebabkan oleh koleksi buku baru",
-            "Semua warga kota mengunjungi perpustakaan"
-          ],
-          "kunci": 1,
-          "skor": [
-            0,
-            5,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Verbal penalaran induktif: pola data menunjukkan kenaikan tetap 5 orang per hari selama periode itu; sebab dan kepastian selamanya tidak dapat disimpulkan."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Semua arsip digital yang telah diverifikasi diberi tanda khusus. Dokumen ini adalah arsip digital yang telah diverifikasi. Kesimpulan yang pasti benar adalah …",
-          "pilihan": [
-            "Dokumen ini belum diverifikasi",
-            "Tidak ada arsip digital yang diberi tanda khusus",
-            "Semua dokumen bertanda khusus adalah arsip digital",
-            "Dokumen ini diberi tanda khusus",
-            "Semua dokumen adalah arsip digital"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Verbal silogisme: dokumen ini termasuk arsip digital terverifikasi, dan semua arsip seperti itu diberi tanda khusus."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Lima peserta presentasi berurutan: Rani sebelum Sinta, Sinta sebelum Tania, Tania sebelum Uli, dan Vera sebelum Rani. Urutan presentasi dari yang pertama adalah …",
-          "pilihan": [
-            "Rani, Sinta, Tania, Uli, Vera",
-            "Vera, Rani, Tania, Sinta, Uli",
-            "Vera, Sinta, Rani, Tania, Uli",
-            "Vera, Rani, Sinta, Tania, Uli",
-            "Rani, Vera, Sinta, Tania, Uli"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Verbal analitis: Vera sebelum Rani, lalu berurutan Rani, Sinta, Tania, dan Uli."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Tanaman yang disiram teratur tumbuh lebih tinggi daripada tanaman sejenis yang jarang disiram pada tiga percobaan berbeda. Kesimpulan induktif yang paling tepat adalah …",
-          "pilihan": [
-            "Semua tanaman pasti mati jika jarang disiram",
-            "Tanaman hanya membutuhkan air untuk tumbuh",
-            "Tanaman yang jarang disiram selalu lebih sehat",
-            "Penyiraman teratur cenderung membantu pertumbuhan tanaman tersebut",
-            "Percobaan berikutnya pasti memberi hasil yang sama persis"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Verbal penalaran induktif: pola berulang pada tiga percobaan mendukung kecenderungan, bukan kepastian mutlak."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Semua peserta yang lulus seleksi administrasi mengikuti tes berikutnya. Rina lulus seleksi administrasi. Kesimpulan yang pasti benar adalah …",
-          "pilihan": [
-            "Tidak ada peserta yang mengikuti tes berikutnya",
-            "Rina tidak mengikuti tes berikutnya",
-            "Rina pasti diterima menjadi ASN",
-            "Semua peserta tes berikutnya lulus seleksi administrasi",
-            "Rina mengikuti tes berikutnya"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Verbal silogisme: Rina termasuk peserta yang lulus seleksi administrasi, dan semua yang lulus mengikuti tes berikutnya."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Jadwal piket Senin sampai Jumat diisi Andi, Budi, Citra, Dedi, dan Eka masing-masing satu hari. Andi piket sebelum Budi, Budi sebelum Citra, Dedi sesudah Citra, dan Eka sebelum Andi. Urutan piket dari Senin adalah …",
-          "pilihan": [
-            "Eka, Andi, Budi, Citra, Dedi",
-            "Eka, Andi, Citra, Budi, Dedi",
-            "Andi, Eka, Budi, Citra, Dedi",
-            "Andi, Budi, Citra, Dedi, Eka",
-            "Eka, Budi, Andi, Citra, Dedi"
+            "Memfasilitasi dialog yang fokus pada kebutuhan fasilitas dan kriteria objektif tanpa menyerang identitas.",
+            "Membiarkan konflik hingga satu kelompok mengalah.",
+            "Memisahkan seluruh fasilitas berdasarkan suku.",
+            "Menghapus kesempatan kelompok kecil untuk berpendapat.",
+            "Memenangkan kelompok yang terbanyak."
           ],
           "kunci": 0,
           "skor": [
@@ -4490,17 +4090,37 @@
             0,
             0
           ],
-          "pembahasan": "Verbal analitis: Eka sebelum Andi, Andi sebelum Budi, Budi sebelum Citra, dan Dedi sesudah Citra."
+          "pembahasan": "Persatuan dibangun dengan dialog serta penilaian objektif tanpa diskriminasi."
         },
         {
-          "subtes": "TIU",
-          "pertanyaan": "Dina lebih tinggi dari Eka. Eka lebih tinggi dari Fajar. Gita lebih tinggi dari Dina. Urutan dari yang paling tinggi adalah …",
+          "subtes": "TWK",
+          "pertanyaan": "Sebuah proyek riset daerah dapat diterapkan di wilayah lain. Peneliti ingin menjaga pengakuan atas karyanya. Sikap nasionalisme yang paling tepat adalah...",
           "pilihan": [
-            "Dina, Gita, Eka, Fajar",
-            "Gita, Eka, Dina, Fajar",
-            "Gita, Dina, Eka, Fajar",
-            "Dina, Eka, Fajar, Gita",
-            "Fajar, Eka, Dina, Gita"
+            "Menahan semua pengetahuan agar daerahnya selalu unggul.",
+            "Berbagi hasil yang dapat dimanfaatkan daerah lain dengan pengakuan kontribusi secara wajar.",
+            "Membatasi manfaat proyek pada orang yang mendukung peneliti.",
+            "Menghapus nama seluruh peneliti agar tampak kolektif.",
+            "Memberikan data tanpa mempertimbangkan izin dan keamanan."
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Kontribusi bagi bangsa dapat berjalan bersama penghormatan hak dan tanggung jawab pengelolaan data."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Saat merancang kampanye pariwisata, tim mendapati narasi promosi merendahkan daerah lain agar destinasi sendiri lebih menonjol. Respons terbaik adalah...",
+          "pilihan": [
+            "Menghilangkan semua ciri khas lokal agar seragam.",
+            "Menghentikan promosi semua daerah.",
+            "Mengganti narasi dengan keunggulan destinasi sendiri tanpa merendahkan daerah lain.",
+            "Membalas promosi daerah lain dengan stereotip.",
+            "Membiarkan narasi karena meningkatkan kunjungan."
           ],
           "kunci": 2,
           "skor": [
@@ -4510,37 +4130,17 @@
             0,
             0
           ],
-          "pembahasan": "Verbal analitis: Gita > Dina > Eka > Fajar."
+          "pembahasan": "Nasionalisme mendorong kebanggaan terhadap kekayaan bangsa tanpa mempertentangkan daerah."
         },
         {
-          "subtes": "TIU",
-          "pertanyaan": "Tidak ada siswa di kelas ini yang terlambat pada hari Senin. Budi adalah siswa di kelas ini. Kesimpulan yang pasti benar adalah …",
+          "subtes": "TWK",
+          "pertanyaan": "Seorang teknisi membantu sekolah memperbaiki jaringan internet agar pembelajaran di wilayah terpencil berjalan. Manfaat bela negara yang paling langsung adalah...",
           "pilihan": [
-            "Budi terlambat pada hari Senin",
-            "Semua siswa terlambat pada hari Senin",
-            "Tidak dapat disimpulkan apa pun",
-            "Budi bukan siswa di kelas ini",
-            "Budi tidak terlambat pada hari Senin"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Verbal silogisme: karena tidak ada siswa kelas ini yang terlambat hari Senin dan Budi siswa kelas ini, Budi tidak terlambat hari Senin."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Tidak ada berkas yang masuk setelah pukul 15.00 yang diproses pada hari yang sama. Berkas Dewi masuk pukul 16.00. Kesimpulan yang pasti benar adalah …",
-          "pilihan": [
-            "Tidak ada berkas yang diproses sama sekali",
-            "Berkas Dewi ditolak",
-            "Semua berkas Dewi selalu terlambat",
-            "Berkas Dewi tidak diproses pada hari yang sama",
-            "Berkas Dewi diproses lebih dulu"
+            "Meningkatkan ketergantungan sekolah pada seorang teknisi.",
+            "Menjadikan kegiatan sukarela sebagai pengganti semua layanan negara.",
+            "Mempromosikan merek peralatan yang digunakan.",
+            "Mengurangi hambatan akses pendidikan melalui keahlian profesional.",
+            "Menghilangkan peran guru dalam pembelajaran."
           ],
           "kunci": 3,
           "skor": [
@@ -4550,17 +4150,57 @@
             5,
             0
           ],
-          "pembahasan": "Verbal silogisme: berkas Dewi masuk setelah pukul 15.00, jadi tidak diproses pada hari yang sama."
+          "pembahasan": "Kontribusi profesional yang mendukung pemerataan akses memperkuat kehidupan masyarakat."
         },
         {
-          "subtes": "TIU",
-          "pertanyaan": "Survei di empat sekolah menunjukkan siswa yang sarapan lebih jarang mengantuk di kelas daripada siswa yang tidak sarapan. Generalisasi yang paling aman adalah …",
+          "subtes": "TWK",
+          "pertanyaan": "Pemerintah daerah mengadakan simulasi kesiapsiagaan bencana. Seorang warga merasa kegiatan itu tidak perlu karena bencana belum pernah terjadi di lingkungannya. Sikap yang tepat adalah...",
           "pilihan": [
-            "Sekolah wajib menyediakan sarapan gratis",
-            "Sarapan cenderung berkaitan dengan rasa kantuk yang lebih rendah di kelas",
-            "Siswa yang sarapan tidak pernah mengantuk",
-            "Sarapan membuat semua siswa berprestasi",
-            "Siswa yang mengantuk pasti tidak sarapan"
+            "Menunggu sampai bencana benar-benar terjadi.",
+            "Mengikuti hanya jika memperoleh imbalan.",
+            "Menganggap kesiapsiagaan tidak berkaitan dengan kepentingan bersama.",
+            "Meminta seluruh tanggung jawab diberikan kepada petugas.",
+            "Mengikuti simulasi agar warga memiliki kesiapan dan mampu saling membantu ketika risiko muncul."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Bela negara mencakup kesiapsiagaan menghadapi ancaman nonmiliter secara bertanggung jawab."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Seorang penilai lomba menemukan peserta yang berasal dari organisasi lamanya. Ia tidak memiliki hubungan pribadi, tetapi khawatir hasilnya dianggap bias. Tindakan paling tepat adalah...",
+          "pilihan": [
+            "Memberi nilai lebih rendah agar tampak netral.",
+            "Menyembunyikan riwayat hubungan agar tidak dipersoalkan.",
+            "Mengundurkan diri tanpa memberi informasi kepada panitia.",
+            "Mengungkap potensi konflik kepentingan kepada panitia dan mengikuti mekanisme penilaian yang ditetapkan.",
+            "Memberi nilai lebih tinggi agar hubungan tetap baik."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Integritas menuntut transparansi konflik kepentingan dan objektivitas."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Pegawai diminta melaporkan capaian kegiatan. Dari 100 peserta terdaftar, 82 benar-benar hadir. Atasan menyarankan mencatat 100 agar target tercapai. Sikap tepat adalah...",
+          "pilihan": [
+            "Menghilangkan data kehadiran dari laporan.",
+            "Mencatat jumlah hadir yang valid serta menjelaskan selisihnya.",
+            "Menurunkan jumlah menjadi 80 agar mudah diingat.",
+            "Menggunakan angka rata-rata tanpa dasar.",
+            "Mencatat 100 karena seluruh peserta sudah mendaftar."
           ],
           "kunci": 1,
           "skor": [
@@ -4570,37 +4210,57 @@
             0,
             0
           ],
-          "pembahasan": "Verbal penalaran induktif: data survei menunjukkan kecenderungan kaitan, bukan sebab-akibat mutlak."
+          "pembahasan": "Kejujuran dalam pelaporan menjaga akuntabilitas dan menghindari manipulasi data."
         },
         {
-          "subtes": "TIU",
-          "pertanyaan": "Fajar, Gilang, Hadi, dan Ivan duduk berjajar. Fajar di paling kiri. Gilang di sebelah kanan Hadi. Ivan di sebelah kanan Gilang. Urutan duduk dari kiri adalah …",
+          "subtes": "TWK",
+          "pertanyaan": "Seorang pengurus menemukan kuitansi yang belum lengkap saat menyusun laporan pertanggungjawaban. Tenggat tinggal satu hari. Sikap terbaik adalah...",
           "pilihan": [
-            "Hadi, Fajar, Gilang, Ivan",
-            "Fajar, Hadi, Gilang, Ivan",
-            "Fajar, Hadi, Ivan, Gilang",
-            "Fajar, Gilang, Hadi, Ivan",
-            "Fajar, Ivan, Gilang, Hadi"
+            "Menghapus transaksi yang belum lengkap.",
+            "Menunda diam-diam tanpa memberi kabar.",
+            "Membuat kuitansi pengganti tanpa transaksi yang sah.",
+            "Menghubungi pihak terkait, mencatat kekurangan bukti, dan menyampaikan status laporan secara jujur.",
+            "Mencatat semua pengeluaran sebagai sudah terverifikasi."
           ],
-          "kunci": 1,
+          "kunci": 3,
           "skor": [
             0,
+            0,
+            0,
             5,
-            0,
-            0,
             0
           ],
-          "pembahasan": "Verbal analitis: Fajar paling kiri, Hadi sebelum Gilang, dan Ivan sesudah Gilang."
+          "pembahasan": "Integritas menuntut keterbukaan dan bukti yang sah, termasuk saat menghadapi tenggat."
         },
         {
-          "subtes": "TIU",
-          "pertanyaan": "Rapat A diadakan sebelum rapat B. Rapat C diadakan setelah rapat B. Rapat D diadakan sebelum rapat A. Urutan rapat dari yang paling awal adalah …",
+          "subtes": "TWK",
+          "pertanyaan": "Program pembangunan melibatkan masyarakat adat yang memiliki pengetahuan setempat mengenai lingkungan. Pendekatan yang memperkuat persatuan dan keadilan adalah...",
           "pilihan": [
-            "D, B, A, C",
-            "A, D, B, C",
-            "D, A, B, C",
-            "D, A, C, B",
-            "A, B, C, D"
+            "Mengabaikan pengetahuan lokal demi mempercepat proyek.",
+            "Membatasi partisipasi hanya pada pihak investor.",
+            "Meminta masyarakat menerima desain tanpa konsultasi.",
+            "Membatalkan seluruh pembangunan tanpa menilai pilihan lain.",
+            "Melibatkan perwakilan masyarakat sejak perencanaan dan menilai dampak program bersama."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Partisipasi yang bermakna dan penghargaan keragaman memperkuat persatuan serta keadilan."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Bacalah paragraf berikut. Pemerintah desa mengembangkan pusat informasi digital untuk mempercepat pelayanan. Akan tetapi, banyak warga lansia masih kesulitan menggunakan perangkat. Desa kemudian menyediakan petugas pendamping dan panduan bergambar. Kesimpulan yang paling tepat adalah...",
+          "pilihan": [
+            "Panduan bergambar harus menggantikan semua petugas.",
+            "Pusat informasi digital hanya dibutuhkan warga muda.",
+            "Digitalisasi pelayanan perlu disertai pendampingan agar dapat diakses berbagai kelompok warga.",
+            "Pelayanan langsung tidak lagi diperlukan di desa.",
+            "Seluruh warga lansia menolak penggunaan perangkat digital."
           ],
           "kunci": 2,
           "skor": [
@@ -4610,57 +4270,397 @@
             0,
             0
           ],
-          "pembahasan": "Verbal analitis: D sebelum A, A sebelum B, dan B sebelum C, jadi urutannya D, A, B, C."
+          "pembahasan": "Kesimpulan merangkum tujuan digitalisasi dan pentingnya pendampingan, tanpa membuat generalisasi baru."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Perpustakaan keliling memperluas akses bacaan ke wilayah yang jauh dari pusat kota. Armada mengunjungi sekolah sesuai rute mingguan, meminjamkan buku, dan mengadakan sesi membaca. Layanan ini membantu siswa memperoleh bacaan di luar koleksi sekolah. Gagasan utama paragraf adalah...",
+          "pilihan": [
+            "Sekolah meminjamkan buku kepada siswa.",
+            "Sesi membaca dilakukan dengan bantuan petugas.",
+            "Siswa memperoleh buku di luar koleksi sekolah.",
+            "Perpustakaan keliling memperluas akses bacaan di wilayah yang jauh dari pusat kota.",
+            "Armada mengunjungi sekolah setiap minggu."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Kalimat pertama memuat gagasan umum; kalimat berikut mendukungnya."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Perhatikan kalimat berikut. (1) Produksi pangan lokal perlu diperkuat untuk mengurangi ketergantungan pasokan dari luar daerah. (2) Petani memerlukan akses benih yang baik. (3) Infrastruktur penyimpanan juga membantu mengurangi kehilangan hasil. (4) Jalur distribusi yang efisien mempercepat penjualan. Kalimat utama terdapat pada...",
+          "pilihan": [
+            "Kalimat (2) dan (4)",
+            "Kalimat (3)",
+            "Kalimat (1)",
+            "Kalimat (2)",
+            "Kalimat (4)"
+          ],
+          "kunci": 2,
+          "skor": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "pembahasan": "Kalimat pertama memuat pokok pikiran, sedangkan lainnya menjelaskan cara mendukungnya."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Manakah kata yang tidak baku dalam kalimat berikut: Petugas melakukan analisis terhadap resiko pekerjaan, memeriksa dokumen, dan menyusun rekomendasi?",
+          "pilihan": [
+            "Dokumen",
+            "Resiko",
+            "Rekomendasi",
+            "Petugas",
+            "Analisis"
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Bentuk baku kata resiko adalah risiko."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Manakah penggunaan tanda baca yang tidak tepat?",
+          "pilihan": [
+            "Rapat telah selesai; peserta kembali ke ruang kerja.",
+            "Karena hujan deras, kegiatan lapangan ditunda.",
+            "Siti berkata, “Saya sudah membaca laporan.”",
+            "Peserta membawa pensil, penghapus, dan kartu identitas.",
+            "Koordinator menjelaskan, bahwa rapat akan dilaksanakan besok."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Tidak diperlukan koma antara predikat menjelaskan dan anak kalimat yang diawali bahwa."
+        },
+        {
+          "subtes": "TWK",
+          "pertanyaan": "Kalimat yang paling efektif adalah...",
+          "pilihan": [
+            "Panitia memeriksa berkas peserta sebelum mengumumkan hasil seleksi.",
+            "Para panitia-panitia memeriksa berkas peserta terlebih dahulu.",
+            "Panitia melakukan pemeriksaan daripada berkas peserta sebelum hasil diumumkan.",
+            "Berkas peserta diperiksa oleh panitia agar supaya hasil dapat diumumkan.",
+            "Panitia memeriksa berkas peserta sebelum terlebih dahulu mengumumkan hasil seleksi."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Kalimat pertama ringkas, jelas, dan bebas dari pengulangan serta kata penghubung yang tidak diperlukan."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Deret: 5, 9, 17, 33, 65, … Bilangan berikutnya adalah …",
+          "pertanyaan": "Semua arsip digital yang telah diverifikasi memiliki kode unik. Sebagian dokumen yang disimpan di server pusat merupakan arsip digital yang telah diverifikasi. Simpulan yang pasti benar adalah...",
           "pilihan": [
-            "113",
+            "Sebagian arsip terverifikasi tidak memiliki kode unik.",
+            "Semua dokumen di server pusat memiliki kode unik.",
+            "Semua dokumen berkode unik tersimpan di server pusat.",
+            "Tidak ada dokumen di server pusat yang berkode unik.",
+            "Sebagian dokumen di server pusat memiliki kode unik."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Himpunan arsip terverifikasi berada dalam himpunan berkode unik. Sebagian dokumen server termasuk arsip terverifikasi, sehingga pasti sebagian berkode unik."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Tidak ada peserta yang belum lulus verifikasi berkas boleh mengikuti wawancara. Rina telah mengikuti wawancara. Berdasarkan ketentuan tersebut, simpulan yang tepat adalah...",
+          "pilihan": [
+            "Rina telah lulus verifikasi berkas.",
+            "Semua peserta terverifikasi mengikuti wawancara.",
+            "Tidak ada peserta terverifikasi yang gagal seleksi.",
+            "Rina merupakan penilai wawancara.",
+            "Rina telah lulus seluruh tahapan seleksi."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Mengikuti wawancara mensyaratkan lulus verifikasi; tidak menyatakan kelulusan tahap lain."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Semua anggota tim audit adalah pegawai terlatih. Tidak ada pegawai terlatih yang bekerja tanpa mengikuti standar keselamatan. Sebagian pegawai terlatih bekerja pada proyek mandiri. Simpulan yang pasti adalah...",
+          "pilihan": [
+            "Semua pekerja proyek mandiri merupakan auditor.",
+            "Semua pegawai terlatih merupakan anggota tim audit.",
+            "Sebagian anggota tim audit bekerja pada proyek mandiri.",
+            "Tidak ada anggota tim audit yang bekerja tanpa mengikuti standar keselamatan.",
+            "Tidak ada anggota tim audit yang bekerja pada proyek mandiri."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Rantai implikasi anggota audit → pegawai terlatih → mengikuti standar keselamatan berlaku untuk semua auditor."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "KAYU : MEJA = ...",
+          "pilihan": [
+            "Pohon : Hutan",
+            "Paku : Palu",
+            "Tanah liat : Gerabah",
+            "Kertas : Pensil",
+            "Meja : Kursi"
+          ],
+          "kunci": 2,
+          "skor": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "pembahasan": "Kayu adalah bahan baku meja, seperti tanah liat adalah bahan baku gerabah."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "TERMOMETER : SUHU = ...",
+          "pilihan": [
+            "Kompas : Peta",
+            "Barometer : Tekanan udara",
+            "Meteran : Bangunan",
+            "Mikroskop : Laboratorium",
+            "Jam : Kalender"
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Termometer mengukur suhu, sebagaimana barometer mengukur tekanan udara."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Pustakawan menggunakan katalog dan sistem klasifikasi untuk menemukan buku. Hubungan yang sama terdapat pada...",
+          "pilihan": [
+            "Petani menggunakan cangkul dan bibit untuk menanam sayuran.",
+            "Kurir menggunakan kendaraan dan helm untuk mengantar paket.",
+            "Penulis menggunakan komputer dan kamus untuk menyusun artikel.",
+            "Arsiparis menggunakan indeks dan kode penyimpanan untuk menemukan dokumen.",
+            "Pelukis menggunakan pensil dan kuas untuk membuat sketsa."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Kedua profesi menggunakan alat penelusuran terstruktur untuk menemukan benda tersimpan."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Tukang jahit mengukur kain sebelum memotong pola. Hubungan yang paling serupa adalah...",
+          "pilihan": [
+            "Nelayan memperbaiki jaring setelah pulang.",
+            "Koki menyajikan makanan setelah memasak.",
+            "Petugas mengarsipkan berkas setelah rapat.",
+            "Penjahit mencuci kain setelah menjahit.",
+            "Tukang kayu mengukur papan sebelum memotongnya."
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Pengukuran mendahului pemotongan untuk menentukan ukuran yang tepat."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Nilai dari 432 × 35/24 adalah...",
+          "pilihan": [
+            "621",
+            "612",
+            "648",
+            "630",
+            "639"
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "432 ÷ 24 = 18; 18 × 35 = 630."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Pabrik menyiapkan paket komponen untuk dua jalur produksi. Manakah pasangan perkalian yang memberikan jumlah total yang sama?",
+          "pilihan": [
+            "25 × 135 = 30 × 108",
+            "24 × 130 = 30 × 108",
+            "24 × 145 = 30 × 103",
+            "24 × 135 = 30 × 108",
+            "24 × 135 = 30 × 113"
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "24 × 135 = 3240 dan 30 × 108 = 3240. Empat pasangan lain tidak sama."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Sebuah gudang membagi botol ke dalam rak. Manakah pasangan pembagian yang menghasilkan jumlah per wadah sama?",
+          "pilihan": [
+            "864 ÷ 24 = 1295 ÷ 35",
+            "864 ÷ 24 = 1260 ÷ 35",
+            "912 ÷ 24 = 1260 ÷ 35",
+            "864 ÷ 24 = 1225 ÷ 35",
+            "864 ÷ 24 = 1435 ÷ 35"
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "864 ÷ 24 = 36 dan 1260 ÷ 35 = 36."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Dari 192 peserta pelatihan, 84 peserta memilih kelas pagi. Pecahan manakah yang SENILAI dengan proporsi peserta kelas pagi?",
+          "pilihan": [
+            "21/50",
+            "21/48",
+            "22/48",
+            "13/32",
+            "29/64"
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "84/192 disederhanakan menjadi 7/16, setara dengan 21/48."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Perhatikan tabel berikut. Setiap penambahan nomor urut menaikkan nilai dengan selisih tetap.\nNilai pada urutan ke-16 adalah...\nTabel: Urutan | Nilai; 2 | 14; 5 | 29; 8 | 44; 16 | ?.",
+          "pilihan": [
+            "94",
+            "79",
+            "84",
+            "74",
+            "89"
+          ],
+          "kunci": 2,
+          "skor": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "pembahasan": "Selisih nilai tiap satu nomor adalah 5. Rumus nilai = 5n + 4. Untuk n = 16, nilainya 84."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Deretan bilangan berikut memiliki pola selisih yang bertambah dengan kenaikan tetap: 14, 22, 33, 47, … . Tentukan suku ke-8.",
+          "pilihan": [
+            "139",
             "130",
-            "129",
-            "97",
-            "131"
+            "136",
+            "127",
+            "133"
           ],
-          "kunci": 2,
+          "kunci": 4,
           "skor": [
             0,
             0,
-            5,
             0,
-            0
+            0,
+            5
           ],
-          "pembahasan": "Numerik: polanya dikali 2 lalu dikurangi 1. Jadi 65 x 2 - 1 = 129."
+          "pembahasan": "Selisih berurutan 8, 11, 14, 17, 20, 23, 26; sehingga suku yang diminta 133."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Deret: 100, 90, 81, 73, 66, … Bilangan berikutnya adalah …",
+          "pertanyaan": "Tabel berikut mengikuti aturan yang sama pada setiap kolom. Tentukan nilai yang menggantikan tanda tanya.\nTabel: 8 | 12 | 20; 3 | 7 | 9; 19 | 31 | ?.",
           "pilihan": [
-            "58",
-            "61",
-            "60",
-            "59",
-            "57"
+            "48",
+            "46",
+            "50",
+            "52",
+            "49"
           ],
-          "kunci": 2,
+          "kunci": 4,
           "skor": [
             0,
             0,
-            5,
             0,
-            0
+            0,
+            5
           ],
-          "pembahasan": "Numerik: pengurangannya 10, 9, 8, 7, berikutnya 6. Jadi 66 - 6 = 60."
+          "pembahasan": "Baris ketiga = 2 × baris pertama + baris kedua. Maka 2 × 20 + 9 = 49."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Hasil dari 7² - 4 x 9 + 18 : 3 adalah …",
+          "pertanyaan": "x dan y bilangan real dengan x + y = 11. Berapakah nilai x − y?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) x = 7.\n(2) 2x + y = 18.",
           "pilihan": [
-            "31",
-            "37",
-            "25",
-            "19",
-            "21"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 3,
           "skor": [
@@ -4670,37 +4670,17 @@
             5,
             0
           ],
-          "pembahasan": "Numerik: 7² = 49, 4 x 9 = 36, 18 : 3 = 6. Jadi 49 - 36 + 6 = 19."
+          "pembahasan": "(1) y = 4 sehingga x − y = 3. (2) Kurangi persamaan awal dari 2x + y = 18, diperoleh x = 7 dan y = 4. Masing-masing cukup."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "45 dari 180 sama dengan …",
+          "pertanyaan": "x dan y bilangan real dengan 3x + 2y = 18. Berapakah x + y?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) 6x + 4y = 36.\n(2) y = 3.",
           "pilihan": [
-            "20%",
-            "30%",
-            "35%",
-            "25%",
-            "15%"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Numerik: 45/180 = 1/4 = 25%."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Perbandingan usia kakak dan adik adalah 5 : 3. Jika jumlah usia mereka 64 tahun, selisih usia mereka adalah …",
-          "pilihan": [
-            "8 tahun",
-            "16 tahun",
-            "12 tahun",
-            "24 tahun",
-            "20 tahun"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 1,
           "skor": [
@@ -4710,77 +4690,17 @@
             0,
             0
           ],
-          "pembahasan": "Numerik: total bagian 3 + 5 = 8, satu bagian = 64 : 8 = 8 tahun. Selisih 2 bagian = 16 tahun."
+          "pembahasan": "(1) hanya penggandaan persamaan awal. (2) memberi 3x = 12, x = 4; x + y = 7. Hanya (2) cukup."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Sebuah bus menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-rata bus tersebut adalah …",
+          "pertanyaan": "Sebuah tempat parkir memiliki sepeda dan sepeda motor. Jumlah kendaraan 40. Berapakah jumlah sepeda motor?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Jumlah sepeda adalah 15.\n(2) Setiap kendaraan memiliki dua roda.",
           "pilihan": [
-            "55 km/jam",
-            "65 km/jam",
-            "50 km/jam",
-            "60 km/jam",
-            "45 km/jam"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Numerik: kecepatan = jarak : waktu = 180 : 3 = 60 km/jam."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Pekerjaan yang sama dapat diselesaikan A sendiri dalam 6 jam dan B sendiri dalam 3 jam. Jika dikerjakan bersama, pekerjaan selesai dalam …",
-          "pilihan": [
-            "2,5 jam",
-            "3 jam",
-            "1,5 jam",
-            "1 jam",
-            "2 jam"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Numerik: kecepatan gabungan = 1/6 + 1/3 = 1/2 pekerjaan per jam, jadi selesai dalam 2 jam."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Di dalam kantong terdapat 4 kelereng merah dan 6 kelereng biru. Jika diambil satu kelereng secara acak, peluang terambil kelereng merah adalah …",
-          "pilihan": [
-            "1/2",
-            "3/4",
-            "3/5",
-            "2/5",
-            "1/4"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Numerik: peluang = 4/(4 + 6) = 4/10 = 2/5."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Jika 3x + 7 = 25, nilai x adalah …",
-          "pilihan": [
-            "6",
-            "8",
-            "5",
-            "7",
-            "9"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 0,
           "skor": [
@@ -4790,37 +4710,17 @@
             0,
             0
           ],
-          "pembahasan": "Numerik: 3x = 25 - 7 = 18, jadi x = 6."
+          "pembahasan": "(1) 40 − 15 = 25; cukup. (2) tidak membedakan dua jenis kendaraan."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Rata-rata dari 70, 80, 90, dan 60 adalah …",
+          "pertanyaan": "Tim A menyelesaikan satu pekerjaan dalam 12 hari. Apakah Tim B dapat menyelesaikan pekerjaan yang sama dalam maksimal 9 hari?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Tim B memiliki 8 pekerja, Tim A 6 pekerja.\n(2) Laju kerja tiap pekerja kedua tim sama.",
           "pilihan": [
-            "72",
-            "80",
-            "78",
-            "70",
-            "75"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Numerik: jumlahnya 300, dibagi 4 sama dengan 75."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Sebuah persegi panjang berukuran 5 cm x 12 cm. Panjang diagonalnya adalah …",
-          "pilihan": [
-            "11 cm",
-            "17 cm",
-            "13 cm",
-            "60 cm",
-            "15 cm"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 2,
           "skor": [
@@ -4830,17 +4730,17 @@
             0,
             0
           ],
-          "pembahasan": "Numerik: diagonal = akar(5² + 12²) = akar(25 + 144) = akar(169) = 13 cm."
+          "pembahasan": "(1) jumlah belum memastikan laju; (2) laju sama tanpa jumlah Tim B tidak cukup. Bersama: 6 × 12 ÷ 8 = 9 hari; cukup."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Modal Rp2.000.000 disimpan dengan bunga tunggal 5% per tahun. Bunga yang diperoleh setelah 2 tahun adalah …",
+          "pertanyaan": "Sebuah tangki akan diisi oleh sejumlah pompa identik. Berapa liter air yang masuk dalam 20 menit?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Ada 4 pompa yang aktif.\n(2) Setiap pompa memasukkan 15 liter per menit.",
           "pilihan": [
-            "Rp100.000",
-            "Rp250.000",
-            "Rp200.000",
-            "Rp150.000",
-            "Rp400.000"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 2,
           "skor": [
@@ -4850,124 +4750,17 @@
             0,
             0
           ],
-          "pembahasan": "Numerik: bunga per tahun = 5% x Rp2.000.000 = Rp100.000. Selama 2 tahun = Rp200.000."
+          "pembahasan": "(1) jumlah pompa saja tidak cukup; (2) laju saja juga tidak. Bersama: 4 × 15 × 20 = 1.200 liter."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Diketahui A = 5/6 dan B = 0,85. Hubungan A dan B yang benar adalah …",
+          "pertanyaan": "Perhatikan tabel. Berapakah total anggaran kedua kegiatan?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Anggaran publikasi Rp1.800.000.\n(2) Anggaran logistik Rp2.400.000 dan 4/3 dari anggaran publikasi.\nTabel: Kegiatan | Anggaran; Publikasi | P; Logistik | L.",
           "pilihan": [
-            "Tidak dapat ditentukan",
-            "A sama dengan B",
-            "A dua kali B",
-            "A lebih kecil dari B",
-            "A lebih besar dari B"
-          ],
-          "kunci": 3,
-          "skor": [
-            0,
-            0,
-            0,
-            5,
-            0
-          ],
-          "pembahasan": "Numerik perbandingan kuantitatif: 5/6 = 0,833..., lebih kecil dari 0,85."
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Serial gambar: segitiga, persegi, segi lima, segi enam, … Gambar berikutnya adalah …",
-          "pilihan": [
-            "Segi tujuh",
-            "Segitiga",
-            "Segi delapan",
-            "Lingkaran",
-            "Persegi"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            0,
-            0,
-            0,
-            0
-          ],
-          "pembahasan": "Figural: jumlah sisi bertambah satu setiap gambar: 3, 4, 5, 6, berikutnya 7 sisi, yaitu segi tujuh.",
-          "figural": {
-            "jenis": "SERIAL_SISI",
-            "nilai": [
-              3,
-              4,
-              5,
-              6
-            ],
-            "nilai2": []
-          }
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Serial gambar berisi titik: gambar pertama 1 titik, kedua 3 titik, ketiga 6 titik, keempat 10 titik. Gambar kelima berisi …",
-          "pilihan": [
-            "13 titik",
-            "12 titik",
-            "14 titik",
-            "16 titik",
-            "15 titik"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Figural: penambahan titiknya 2, 3, 4, berikutnya 5. Jadi 10 + 5 = 15 titik.",
-          "figural": {
-            "jenis": "SERIAL_JUMLAH",
-            "nilai": [
-              1,
-              3,
-              6,
-              10
-            ],
-            "nilai2": []
-          }
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Sebuah panah menunjuk ke timur laut. Jika panah diputar 180 derajat, panah akan menunjuk ke …",
-          "pilihan": [
-            "Selatan",
-            "Barat",
-            "Utara",
-            "Timur",
-            "Barat daya"
-          ],
-          "kunci": 4,
-          "skor": [
-            0,
-            0,
-            0,
-            0,
-            5
-          ],
-          "pembahasan": "Figural: putaran 180 derajat membalik arah. Lawan arah timur laut adalah barat daya.",
-          "figural": {
-            "jenis": "PANAH",
-            "nilai": [
-              45
-            ],
-            "nilai2": []
-          }
-        },
-        {
-          "subtes": "TIU",
-          "pertanyaan": "Sebuah titik berada di pojok kanan atas sebuah kotak. Jika kotak dicerminkan terhadap cermin vertikal di sisinya, bayangan titik berada di …",
-          "pilihan": [
-            "Tengah kotak",
-            "Pojok kiri atas",
-            "Pojok kanan atas",
-            "Pojok kiri bawah",
-            "Pojok kanan bawah"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 1,
           "skor": [
@@ -4977,24 +4770,37 @@
             0,
             0
           ],
-          "pembahasan": "Figural: pencerminan vertikal menukar kiri dan kanan, tetapi atas tetap atas. Jadi kanan atas menjadi kiri atas.",
-          "figural": {
-            "jenis": "TITIK_POJOK",
-            "nilai": [
-              1
-            ],
-            "nilai2": []
-          }
+          "pembahasan": "(1) hanya anggaran publikasi. (2) publikasi = 2.400.000 × 3/4 = 1.800.000; total = Rp4.200.000. Hanya (2) cukup."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Matriks 3x3 berisi kotak hitam dan putih: baris pertama hitam, putih, hitam; baris kedua putih, hitam, putih; baris ketiga hitam, putih, … Kotak terakhir berwarna …",
+          "pertanyaan": "Terdapat dua bilangan real a dan b. Berapakah a + b?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) 2a + 2b = 16.\n(2) 3a + 3b = 24.",
           "pilihan": [
-            "Merah",
-            "Abu-abu",
-            "Putih",
-            "Biru",
-            "Hitam"
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "(1) dibagi 2 menghasilkan a + b = 8. (2) dibagi 3 juga menghasilkan 8. Masing-masing cukup."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Sebuah bengkel memproduksi barang tipe A dan B. Berapakah jumlah barang tipe A?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Jumlah barang tipe A dan B adalah 70.\n(2) Jumlah barang tipe B paling sedikit 20.",
+          "pilihan": [
+            "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+            "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+            "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+            "Masing-masing pernyataan SAJA cukup.",
+            "Kedua pernyataan BERSAMA-SAMA tidak cukup."
           ],
           "kunci": 4,
           "skor": [
@@ -5004,31 +4810,77 @@
             0,
             5
           ],
-          "pembahasan": "Figural: warna berselang-seling seperti papan catur, jadi kotak terakhir hitam.",
-          "figural": {
-            "jenis": "MATRIKS_WARNA",
-            "nilai": [
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0
-            ],
-            "nilai2": []
-          }
+          "pembahasan": "Meskipun digabung, B dapat bernilai 20, 21, dan seterusnya; A tidak tunggal."
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Lingkaran di dalam persegi berubah menjadi persegi di dalam lingkaran. Dengan aturan yang sama, segitiga di dalam lingkaran berubah menjadi …",
+          "pertanyaan": "Sebuah mesin memproses 1440 label dalam 8 menit. Jika laju tetap, berapa label yang diproses dalam 20 menit?",
           "pilihan": [
-            "Lingkaran di dalam segitiga",
-            "Segitiga di dalam persegi",
-            "Segitiga di luar lingkaran tanpa bersentuhan",
-            "Lingkaran di dalam persegi",
-            "Segitiga di dalam segitiga"
+            "3750",
+            "3450",
+            "3900",
+            "3300",
+            "3600"
+          ],
+          "kunci": 4,
+          "skor": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "pembahasan": "Laju = 1440 ÷ 8 = 180 per satuan waktu. Jumlah = 180 × 20 = 3600."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Sebanyak 330 paket harus diangkut. Kendaraan tipe A, B, dan C masing-masing memuat 30, 45, dan 60 paket. Semua paket harus terangkut dan kapasitas kosong tidak boleh melebihi 29 paket. Kombinasi mana memenuhi kedua ketentuan?",
+          "pilihan": [
+            "2 A, 1 B, 3 C",
+            "2 A, 2 B, 3 C",
+            "3 A, 3 B, 3 C",
+            "2 A, 2 B, 4 C",
+            "1 A, 2 B, 3 C"
+          ],
+          "kunci": 1,
+          "skor": [
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Kapasitas opsi berturut-turut: 285, 330, 405, 390, 300. Kombinasi yang tepat adalah 2 A, 2 B, 3 C, kapasitas 330."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Lima peserta akan mempresentasikan proyek secara bergiliran. Rani sebelum Dika; Dika tepat sebelum Tomi; Lala tepat setelah Tomi; Fina mendapat giliran terakhir. Susunan yang memenuhi semua ketentuan adalah...",
+          "pilihan": [
+            "Rani – Tomi – Dika – Lala – Fina",
+            "Rani – Dika – Lala – Tomi – Fina",
+            "Rani – Dika – Tomi – Lala – Fina",
+            "Dika – Rani – Tomi – Lala – Fina",
+            "Rani – Dika – Tomi – Fina – Lala"
+          ],
+          "kunci": 2,
+          "skor": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "pembahasan": "Syarat tepat sebelum dan sesudah membentuk blok Dika–Tomi–Lala. Rani harus sebelum blok, Fina terakhir; susunan tunggal adalah Rani–Dika–Tomi–Lala–Fina."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Lima berkas P, Q, R, S, T memiliki status Selesai, Revisi, atau Tunda. Status P dan S sama-sama Selesai; Q berstatus Revisi; R berstatus Tunda; T memiliki status sama dengan Q. Susunan yang memenuhi seluruh ketentuan adalah...",
+          "pilihan": [
+            "P: Selesai; Q: Revisi; R: Tunda; S: Selesai; T: Revisi",
+            "P: Selesai; Q: Revisi; R: Tunda; S: Selesai; T: Tunda",
+            "P: Selesai; Q: Revisi; R: Selesai; S: Selesai; T: Revisi",
+            "P: Tunda; Q: Selesai; R: Revisi; S: Tunda; T: Selesai",
+            "P: Revisi; Q: Revisi; R: Tunda; S: Tunda; T: Revisi"
           ],
           "kunci": 0,
           "skor": [
@@ -5038,27 +4890,91 @@
             0,
             0
           ],
-          "pembahasan": "Figural analogi: bangun dalam dan luar bertukar posisi, jadi lingkaran menjadi di dalam dan segitiga menjadi di luar.",
+          "pembahasan": "Dari ketentuan langsung diperoleh P dan S = Selesai, Q dan T = Revisi, serta R = Tunda."
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Deret gambar: (1) lingkaran dengan 1 titik di bawahnya, (2) segitiga dengan 1 titik, (3) persegi dengan 1 titik, (4) lingkaran dengan 2 titik, (5) segitiga dengan 2 titik, (6) ?. Gambar yang tepat untuk melanjutkan deret adalah …",
+          "pilihan": [
+            "Persegi dengan 1 titik di bawahnya",
+            "Segitiga dengan 2 titik di bawahnya",
+            "Lingkaran dengan 2 titik di bawahnya",
+            "Persegi dengan 2 titik di bawahnya",
+            "Persegi dengan 3 titik di bawahnya"
+          ],
+          "kunci": 3,
+          "skor": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "pembahasan": "Bentuk berulang setiap tiga posisi. Jumlah titik bertambah satu pada putaran berikutnya, dari 1 menjadi 2; bentuk ketiga harus diulang dengan jumlah titik tersebut.",
           "figural": {
-            "jenis": "DALAM_LUAR",
+            "jenis": "SERIAL_BENTUK_TITIK",
             "nilai": [
-              4,
               0,
+              3,
+              4,
               0,
               3
             ],
-            "nilai2": []
+            "nilai2": [
+              1,
+              1,
+              1,
+              2,
+              2
+            ]
           }
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Serial gambar persegi: kosong, setengah terarsir, terarsir penuh, kosong, setengah terarsir, … Gambar berikutnya adalah …",
+          "pertanyaan": "Deret gambar panah dengan penanda lingkaran kecil: (1) panah ke atas, penanda di kanan; (2) panah ke kanan atas, penanda di kanan bawah; (3) panah ke kanan, penanda di bawah; (4) panah ke kanan bawah, penanda di kiri bawah; (5) panah ke bawah, penanda di kiri; (6) ?. Gambar berikutnya adalah …",
           "pilihan": [
-            "Terarsir penuh",
-            "Kosong",
-            "Bergaris miring",
-            "Berbintik",
-            "Setengah terarsir"
+            "Panah ke kiri bawah, penanda lingkaran kecil di kanan atas",
+            "Panah ke kiri atas, penanda lingkaran kecil di kanan atas",
+            "Panah ke kiri bawah, penanda lingkaran kecil di kiri atas",
+            "Panah ke kiri, penanda lingkaran kecil di atas",
+            "Panah ke kanan atas, penanda lingkaran kecil di kanan bawah"
+          ],
+          "kunci": 2,
+          "skor": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "pembahasan": "Panah beserta penanda berputar 45° searah jarum jam pada setiap perpindahan. Posisi penanda terhadap panah tetap.",
+          "figural": {
+            "jenis": "SERIAL_PANAH_PENANDA",
+            "nilai": [
+              0,
+              45,
+              90,
+              135,
+              180
+            ],
+            "nilai2": [
+              900,
+              1350,
+              1800,
+              2250,
+              2700
+            ]
+          }
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Hubungan gambar pertama terhadap kedua sama dengan hubungan gambar ketiga terhadap gambar yang hilang. Gambar pertama: lingkaran putih besar di kiri dan persegi hitam kecil di kanan. Gambar kedua: lingkaran putih kecil di kiri dan persegi hitam besar di kanan. Gambar ketiga: segi lima putih besar di kiri dan segitiga hitam kecil di kanan. Gambar yang tepat adalah …",
+          "pilihan": [
+            "Segi lima putih kecil di kiri dan segitiga hitam besar di kanan",
+            "Segi lima hitam kecil di kiri dan segitiga putih besar di kanan",
+            "Segitiga putih besar di kiri dan segi lima hitam kecil di kanan",
+            "Segi lima putih besar di kiri dan segitiga hitam besar di kanan",
+            "Segi lima putih besar di kiri dan segitiga hitam kecil di kanan"
           ],
           "kunci": 0,
           "skor": [
@@ -5068,28 +4984,143 @@
             0,
             0
           ],
-          "pembahasan": "Figural: pola arsiran berulang tiga tahap: kosong, setengah, penuh. Setelah setengah terarsir adalah terarsir penuh.",
+          "pembahasan": "Objek kiri mengecil dan objek kanan membesar; bentuk, posisi, serta isian tetap.",
           "figural": {
-            "jenis": "ARSIRAN",
+            "jenis": "ANALOGI_DUA_BENTUK",
             "nilai": [
               0,
-              2,
               4,
               0,
-              2
+              4,
+              5,
+              3
             ],
-            "nilai2": []
+            "nilai2": [
+              2,
+              1,
+              0,
+              3,
+              2,
+              1
+            ]
           }
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Matriks 3x3 berisi lingkaran: baris pertama 1, 2, 3 lingkaran; baris kedua 2, 3, 4 lingkaran; baris ketiga 3, 4, … lingkaran. Kotak terakhir berisi …",
+          "pertanyaan": "Pasangan pertama: gambar pertama panah ke kanan atas dengan penanda lingkaran kecil di kanan bawah berubah menjadi panah ke kiri atas dengan penanda di kiri bawah. Gambar ketiga: panah ke kiri atas dengan penanda di kanan atas. Gambar yang memiliki hubungan perubahan serupa adalah …",
           "pilihan": [
-            "7 lingkaran",
-            "5 lingkaran",
-            "4 lingkaran",
-            "6 lingkaran",
-            "3 lingkaran"
+            "Panah ke kanan atas, penanda lingkaran kecil di kiri atas",
+            "Panah ke kanan bawah, penanda lingkaran kecil di kiri bawah",
+            "Panah ke kanan atas, penanda lingkaran kecil di kanan atas",
+            "Panah ke kanan atas, penanda lingkaran kecil di kanan bawah",
+            "Panah ke kiri atas, penanda lingkaran kecil di kanan atas"
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Pasangan pertama dicerminkan terhadap sumbu vertikal: arah kiri dan kanan bertukar, sedangkan atas dan bawah tetap. Panah dan penanda turut tercermin.",
+          "figural": {
+            "jenis": "ANALOGI_PANAH_PENANDA",
+            "nilai": [
+              45,
+              315,
+              315
+            ],
+            "nilai2": [
+              1350,
+              2250,
+              450
+            ]
+          }
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Empat pilihan memiliki kesamaan aturan. Pilih gambar yang berbeda.",
+          "pilihan": [
+            "Persegi dengan 4 titik di bawahnya",
+            "Segitiga dengan 3 titik di bawahnya",
+            "Segi enam dengan 3 titik di bawahnya",
+            "Lingkaran dengan 3 titik di bawahnya",
+            "Segi lima dengan 3 titik di bawahnya"
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Empat gambar memiliki 3 titik di bawah bentuk, sedangkan gambar yang berbeda mempunyai 4 titik.",
+          "figural": {
+            "jenis": "PILIHAN_BENTUK_TITIK",
+            "nilai": [
+              4,
+              3,
+              6,
+              0,
+              5
+            ],
+            "nilai2": [
+              4,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Manakah satu gambar yang berbeda dari empat gambar lainnya berdasarkan hubungan arah panah dengan posisi penanda lingkaran kecil?",
+          "pilihan": [
+            "Panah ke kanan atas, penanda lingkaran kecil di kiri atas",
+            "Panah ke bawah, penanda lingkaran kecil di atas",
+            "Panah ke atas, penanda lingkaran kecil di bawah",
+            "Panah ke kanan, penanda lingkaran kecil di kiri",
+            "Panah ke kiri, penanda lingkaran kecil di kanan"
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pembahasan": "Pada empat gambar, penanda berada 180° searah jarum jam dari arah kepala panah. Gambar yang berbeda memiliki posisi relatif lain.",
+          "figural": {
+            "jenis": "PILIHAN_PANAH_PENANDA",
+            "nilai": [
+              45,
+              180,
+              0,
+              90,
+              270
+            ],
+            "nilai2": [
+              3150,
+              0,
+              1800,
+              2700,
+              900
+            ]
+          }
+        },
+        {
+          "subtes": "TIU",
+          "pertanyaan": "Matriks 3×3 berisi titik: baris pertama 2, 3, 5 titik; baris kedua 1, 4, 5 titik; baris ketiga 3, 4, ?. Gambar yang mengisi kotak kosong adalah …",
+          "pilihan": [
+            "6 titik",
+            "7 titik",
+            "5 titik",
+            "8 titik",
+            "9 titik"
           ],
           "kunci": 1,
           "skor": [
@@ -5099,16 +5130,16 @@
             0,
             0
           ],
-          "pembahasan": "Figural matriks: jumlah lingkaran bertambah satu ke kanan dan ke bawah, jadi kotak terakhir berisi 5 lingkaran.",
+          "pembahasan": "Pada setiap baris, jumlah objek di kolom ketiga adalah penjumlahan kolom pertama dan kedua. Baris terakhir: 3 + 4 = 7.",
           "figural": {
-            "jenis": "MATRIKS_LINGKARAN",
+            "jenis": "MATRIKS_JUMLAH",
             "nilai": [
+              2,
+              3,
+              5,
               1,
-              2,
-              3,
-              2,
-              3,
               4,
+              5,
               3,
               4
             ],
@@ -5117,337 +5148,203 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Serial gambar panah berputar 45 derajat searah jarum jam setiap langkah: menunjuk utara, timur laut, timur, tenggara, … Panah berikutnya menunjuk ke …",
+          "pertanyaan": "Matriks 3×3 berisi panah dengan penanda lingkaran kecil. Baris pertama: panah ke atas penanda di bawah; panah ke kanan penanda di kiri; panah ke bawah penanda di atas. Baris kedua: panah ke kanan atas penanda di kiri bawah; panah ke kanan bawah penanda di kiri atas; panah ke kiri bawah penanda di kanan atas. Baris ketiga: panah ke kanan bawah penanda di kiri atas; ?; panah ke kiri atas penanda di kanan bawah. Pilihan yang sesuai adalah …",
           "pilihan": [
-            "Selatan",
-            "Timur",
-            "Barat",
-            "Utara",
-            "Barat daya"
+            "Panah ke kiri, penanda lingkaran kecil di kanan",
+            "Panah ke atas, penanda lingkaran kecil di bawah",
+            "Panah ke kiri bawah, penanda lingkaran kecil di kanan atas",
+            "Panah ke kiri atas, penanda lingkaran kecil di kanan bawah",
+            "Panah ke kanan atas, penanda lingkaran kecil di kiri bawah"
           ],
-          "kunci": 0,
+          "kunci": 2,
           "skor": [
+            0,
+            0,
             5,
-            0,
-            0,
             0,
             0
           ],
-          "pembahasan": "Figural: setelah tenggara, putaran 45 derajat searah jarum jam mengarah ke selatan.",
+          "pembahasan": "Dalam setiap baris, panah beserta penanda berputar 90° searah jarum jam dari satu kolom ke kolom berikutnya. Kotak kosong mengikuti perpindahan dari kolom pertama ke kedua pada baris terakhir.",
           "figural": {
-            "jenis": "PANAH",
+            "jenis": "MATRIKS_PANAH_PENANDA",
             "nilai": [
               0,
-              45,
               90,
-              135
+              180,
+              45,
+              135,
+              225,
+              135,
+              -1,
+              315
             ],
-            "nilai2": []
+            "nilai2": [
+              1800,
+              2700,
+              0,
+              2250,
+              3150,
+              450,
+              3150,
+              -1,
+              1350
+            ]
           }
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Matriks 3x3 berisi garis: baris pertama 2, 4, 6 garis; baris kedua 3, 5, 7 garis; baris ketiga 4, 6, … garis. Kotak terakhir berisi …",
+          "pertanyaan": "Matriks 3×3 berisi bentuk dengan titik di bawahnya. Baris pertama: lingkaran 1 titik, segitiga 2 titik, persegi 3 titik. Baris kedua: segitiga 3 titik, persegi 1 titik, ?. Baris ketiga: persegi 2 titik, lingkaran 3 titik, segitiga 1 titik. Gambar yang hilang adalah …",
           "pilihan": [
-            "12 garis",
-            "7 garis",
-            "9 garis",
-            "8 garis",
-            "10 garis"
+            "Persegi dengan 2 titik di bawahnya",
+            "Lingkaran dengan 2 titik di bawahnya",
+            "Segitiga dengan 2 titik di bawahnya",
+            "Lingkaran dengan 3 titik di bawahnya",
+            "Lingkaran dengan 1 titik di bawahnya"
           ],
-          "kunci": 3,
+          "kunci": 1,
           "skor": [
             0,
-            0,
-            0,
             5,
+            0,
+            0,
             0
           ],
-          "pembahasan": "Figural matriks: setiap baris bertambah 2 garis ke kanan dan setiap kolom bertambah 1 garis ke bawah, jadi kotak terakhir 8 garis.",
+          "pembahasan": "Setiap baris dan kolom berisi masing-masing tiga bentuk yang berbeda dan jumlah titik 1, 2, serta 3 masing-masing sekali. Pilih bentuk dan jumlah titik yang belum muncul pada baris dan kolom kotak kosong.",
           "figural": {
-            "jenis": "MATRIKS_GARIS",
+            "jenis": "MATRIKS_BENTUK_TITIK",
             "nilai": [
-              2,
-              4,
-              6,
+              0,
               3,
-              5,
-              7,
               4,
-              6
+              3,
+              4,
+              99,
+              4,
+              0,
+              3
             ],
-            "nilai2": []
+            "nilai2": [
+              1,
+              2,
+              3,
+              3,
+              1,
+              0,
+              2,
+              3,
+              1
+            ]
           }
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Seorang lansia kebingungan mengambil nomor antrean digital, sementara antrean di belakangnya mulai panjang. Sikap Anda …",
+          "pertanyaan": "Anda menjaga loket administrasi. Seorang warga tunanetra membawa formulir yang belum diisi dan tidak memiliki pendamping. Antrean cukup panjang. Sikap Anda adalah...",
           "pilihan": [
-            "Mendampinginya mengambil nomor, memastikan ia duduk dengan nyaman, dan memantau gilirannya tanpa menyerobot antrean orang lain",
-            "Mengarahkan lansia itu ke petugas pendamping dan mengecek kembali apakah ia sudah terlayani",
-            "Mengabaikannya karena antrean digital memang dirancang untuk dipakai mandiri",
-            "Memberi petunjuk lisan dari loket Anda tentang tombol yang harus ditekan",
-            "Memintanya menunggu keluarganya datang untuk mendampingi"
+            "Membantu pengisian sesuai keterangannya, membacakan hasil, dan mengatur antrean melalui petugas lain.",
+            "Meminta warga menunggu hingga loket sepi tanpa kepastian waktu.",
+            "Menjelaskan isi formulir secara lisan dan mempersilakan warga meminta bantuan pengunjung lain.",
+            "Menghubungi petugas pendamping agar warga memperoleh bantuan pengisian.",
+            "Meminta warga pulang untuk mencari pendamping."
           ],
           "kunci": 0,
           "skor": [
             5,
-            4,
-            1,
-            3,
-            2
-          ],
-          "pembahasan": "Pelayanan publik: warga rentan didampingi sampai tuntas, tetap adil terhadap antrean lain."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Warga pengguna kursi roda kesulitan menjangkau meja layanan yang terlalu tinggi. Anda …",
-          "pilihan": [
-            "Melayaninya di area yang lebih rendah sambil tetap menjaga privasi dokumennya",
-            "Menyuruhnya kembali lain hari setelah fasilitas diperbaiki",
-            "Meminta rekan lain yang mejanya lebih rendah untuk melayani",
-            "Memintanya menyerahkan dokumen lewat pendampingnya saja",
-            "Memindahkannya ke meja yang aksesibel, melayaninya setara warga lain, dan mencatat kebutuhan perbaikan fasilitas untuk dilaporkan"
-          ],
-          "kunci": 4,
-          "skor": [
-            4,
-            1,
-            3,
             2,
-            5
-          ],
-          "pembahasan": "Pelayanan publik yang inklusif: akses setara saat itu juga plus perbaikan fasilitas ke depan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Seorang warga menyelipkan uang sambil berbisik meminta berkasnya dipercepat. Anda …",
-          "pilihan": [
-            "Menolak uangnya tanpa penjelasan agar tidak terjadi keributan",
-            "Menolak uangnya dan menunjukkan papan informasi tarif serta alur layanan",
-            "Menerima uangnya tetapi tetap memproses sesuai urutan agar adil",
-            "Menerima dan mempercepat berkasnya karena warga sendiri yang menawarkan",
-            "Menolak dengan sopan, menjelaskan layanan gratis dan estimasi waktunya, lalu tetap memproses sesuai urutan"
-          ],
-          "kunci": 4,
-          "skor": [
             3,
             4,
-            2,
-            1,
-            5
+            1
           ],
-          "pembahasan": "Pelayanan publik berintegritas: menolak gratifikasi, transparan soal biaya dan waktu, adil pada antrean."
+          "pembahasan": "Opsi A (5) paling tepat. Layanan aksesibel tetap menjaga persetujuan warga serta kelancaran antrean; rujukan membantu tetapi kurang langsung. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; B (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Anda menemukan map berisi dokumen pribadi warga tertinggal di loket layanan. Anda …",
+          "pertanyaan": "Warga datang dengan dokumen lengkap menjelang loket tutup, tetapi sistem antrean sudah tidak menerima nomor baru. Sikap Anda adalah...",
           "pilihan": [
-            "Membuka dan membaca seluruh isinya untuk mencari tahu pemiliknya",
-            "Membiarkannya di loket karena pemiliknya pasti kembali sendiri",
-            "Menyimpannya di laci meja Anda sampai pemiliknya datang mengambil",
-            "Menyimpannya di tempat terkunci, mencatatnya, dan menghubungi pemiliknya lewat kontak pada berkas tanpa membuka isinya lebih dari perlu",
-            "Menyerahkannya ke bagian informasi untuk diumumkan dan disimpan"
+            "Menghubungi penanggung jawab untuk memastikan apakah layanan masih dapat diberikan sesuai ketentuan.",
+            "Menjelaskan waktu operasional dan meminta warga kembali esok hari.",
+            "Menerima dokumen secara pribadi tanpa pencatatan resmi.",
+            "Memeriksa kebijakan layanan, menawarkan jadwal terdekat atau kanal resmi alternatif, dan memastikan warga mengetahui prosedur.",
+            "Meminta warga mengantre lagi tanpa memastikan apakah sistem akan menerima permohonan."
           ],
           "kunci": 3,
           "skor": [
-            2,
-            1,
+            4,
             3,
+            1,
             5,
-            4
+            2
           ],
-          "pembahasan": "Pelayanan publik: menjaga kerahasiaan data warga sambil aktif mengembalikan dokumennya."
+          "pembahasan": "Opsi D (5) paling tepat. Solusi terbaik mengikuti ketentuan sekaligus memberi kepastian; menerima tanpa pencatatan mengorbankan akuntabilitas. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; E (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Jam layanan hampir berakhir ketika warga dari daerah jauh datang dengan berkas lengkap. Anda …",
+          "pertanyaan": "Seorang warga mengeluhkan status pengaduannya karena belum ada kabar selama beberapa hari. Anda dapat melihat riwayat pengaduan, tetapi penyelesaiannya ditangani unit lain. Sikap Anda adalah...",
           "pilihan": [
-            "Memintanya datang lagi besok pagi-pagi agar menjadi antrean pertama",
-            "Tetap melayaninya sampai selesai karena ia sudah menempuh perjalanan jauh dan berkasnya lengkap",
-            "Menolaknya karena jam layanan sudah hampir habis",
-            "Menerima berkasnya dan memintanya menelepon besok untuk menanyakan hasilnya",
-            "Memeriksa berkasnya sekarang dan menjadwalkan penyelesaian paling awal keesokan hari dengan kepastian tertulis"
-          ],
-          "kunci": 1,
-          "skor": [
-            2,
-            5,
-            1,
-            3,
-            4
-          ],
-          "pembahasan": "Pelayanan publik: empati pada kondisi warga dan kepastian layanan, bukan sekadar jam operasional."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Beberapa warga mengeluh karena informasi syarat di website berbeda dengan penjelasan petugas loket. Anda …",
-          "pilihan": [
-            "Menjelaskan syarat yang benar hanya kepada warga yang mengeluh",
-            "Melaporkan perbedaan itu ke pengelola website dan memberi penjelasan yang benar ke warga yang datang",
-            "Menyalahkan pengelola website di depan warga",
-            "Membiarkannya karena warga toh akhirnya datang ke loket juga",
-            "Memverifikasi syarat yang benar, menyamakan informasi di website dan loket, serta mengumumkan koreksinya ke warga yang terdampak"
+            "Meneruskan pengaduan ke unit penanggung jawab dan memberi nomor referensi.",
+            "Menjelaskan bahwa proses masih berjalan berdasarkan catatan yang ada.",
+            "Mengatakan pengaduan selesai agar warga tenang.",
+            "Meminta warga menghubungi unit lain sendiri tanpa memberikan informasi kontak.",
+            "Memeriksa status, menghubungi unit penanggung jawab, dan memberi informasi tindak lanjut yang realistis kepada warga."
           ],
           "kunci": 4,
           "skor": [
-            3,
             4,
-            2,
+            3,
             1,
+            2,
             5
           ],
-          "pembahasan": "Pelayanan publik: memperbaiki akar masalah informasi agar keluhan yang sama tidak berulang."
+          "pembahasan": "Opsi E (5) paling tepat. Koordinasi dan kepastian informasi lebih bermakna daripada sekadar meneruskan keluhan; informasi palsu tidak dapat diterima. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; D (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Warga yang Anda layani hanya lancar berbahasa daerah dan tampak tidak memahami penjelasan Anda. Anda …",
+          "pertanyaan": "Pengumuman perubahan persyaratan belum diperbarui pada papan layanan. Beberapa pemohon datang membawa berkas sesuai informasi lama. Sikap Anda adalah...",
           "pilihan": [
-            "Mengulang penjelasan dengan bahasa Indonesia yang sangat sederhana dan perlahan",
-            "Memintanya kembali bersama kerabat yang bisa berbahasa Indonesia",
-            "Mencari rekan yang menguasai bahasa tersebut atau memakai media visual sederhana, lalu memastikan warga benar-benar paham sebelum pulang",
-            "Tetap melanjutkan proses meski warga tampak bingung",
-            "Memberikan brosur tertulis agar dibaca di rumah"
-          ],
-          "kunci": 2,
-          "skor": [
-            4,
-            2,
-            5,
-            1,
-            3
-          ],
-          "pembahasan": "Pelayanan publik: memastikan warga paham, bukan sekadar selesai dilayani."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Di ruang layanan yang ramai, seorang ibu panik karena anaknya terpisah darinya. Anda …",
-          "pilihan": [
-            "Mengabaikannya karena itu bukan urusan layanan kantor",
-            "Menyuruhnya mencari sendiri karena Anda sedang melayani antrean",
-            "Memintanya menunggu di tempat sambil Anda melanjutkan layanan",
-            "Menenangkannya, segera mengumumkan ciri anak lewat pengeras suara, berkoordinasi dengan petugas keamanan, dan mendampinginya sampai anak ditemukan",
-            "Mengantarnya ke petugas keamanan dan membantu mengumumkan ciri anak"
+            "Menyerahkan daftar baru kepada setiap pemohon yang datang.",
+            "Menolak pemohon dengan menyalahkan mereka karena tidak mengetahui perubahan.",
+            "Membantu pemohon mengetahui persyaratan terbaru dan melaporkan ketidaksesuaian papan informasi.",
+            "Mengklarifikasi aturan terbaru, membantu pemohon mencari solusi yang sah, serta meminta pembaruan seluruh kanal informasi.",
+            "Meminta pemohon membaca pengumuman daring tanpa membahas ketidaksesuaian."
           ],
           "kunci": 3,
           "skor": [
-            1,
-            2,
-            3,
-            5,
-            4
-          ],
-          "pembahasan": "Pelayanan publik: respons cepat dan menenangkan warga dalam situasi darurat di area layanan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Data dari unit lain yang Anda butuhkan untuk laporan belum juga dikirim, padahal tenggat besok. Anda …",
-          "pilihan": [
-            "Menyalahkan unit tersebut dalam laporan agar atasan tahu siapa yang salah",
-            "Menghubungi penanggung jawab unit tersebut, menanyakan kendalanya, menawarkan bantuan format atau tenaga, dan menyepakati waktu kirim yang pasti",
-            "Mengingatkan lewat pesan resmi dan memberi tahu atasan tentang risiko keterlambatan",
-            "Menyusun laporan tanpa data itu dan membiarkan kosong",
-            "Menunggu sambil mengerjakan bagian laporan lain yang datanya sudah ada"
-          ],
-          "kunci": 1,
-          "skor": [
-            1,
-            5,
-            4,
-            2,
-            3
-          ],
-          "pembahasan": "Jejaring kerja: komunikasi proaktif dan menawarkan solusi, bukan sekadar menagih atau menyalahkan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Dua rekan satu tim berselisih soal pembagian tugas dan mulai saling diam. Anda …",
-          "pilihan": [
-            "Membiarkan mereka menyelesaikan sendiri selama pekerjaan Anda tidak terganggu",
-            "Ikut menyebarkan cerita perselisihan itu ke rekan lain",
-            "Mengajak keduanya berdiskusi, mendengarkan masing-masing, dan membantu menyepakati pembagian tugas yang adil",
-            "Menyampaikan masalahnya ke ketua tim agar dimediasi",
-            "Memihak rekan yang lebih dekat dengan Anda"
-          ],
-          "kunci": 2,
-          "skor": [
             3,
             1,
-            5,
             4,
+            5,
             2
           ],
-          "pembahasan": "Jejaring kerja: menjaga keharmonisan tim dengan mediasi dan kesepakatan yang adil."
+          "pembahasan": "Opsi D (5) paling tepat. Tindakan terbaik menangani kebutuhan pemohon sekaligus memperbaiki akar masalah informasi. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; E (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Rekan baru di tim Anda belum mengenal para pemangku kepentingan yang harus sering ia hubungi. Anda …",
+          "pertanyaan": "Sebuah loket menerima warga yang kesulitan mendengar penjelasan verbal. Anda tidak menguasai bahasa isyarat. Sikap Anda adalah...",
           "pilihan": [
-            "Memperkenalkannya secara langsung, membagikan daftar kontak dan konteks tiap pihak, serta mendampinginya pada pertemuan pertama",
-            "Membiarkannya mencari tahu sendiri agar mandiri",
-            "Menunggu sampai ia bertanya baru memberi tahu",
-            "Membagikan daftar kontak pemangku kepentingan beserta catatan singkatnya",
-            "Menyuruhnya berkenalan sendiri saat ada keperluan"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            1,
-            2,
-            4,
-            3
-          ],
-          "pembahasan": "Jejaring kerja: membantu rekan baru membangun relasi kerja sejak awal."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Rapat lintas instansi yang Anda ikuti selesai tanpa notulen dan kejelasan tindak lanjut. Anda …",
-          "pilihan": [
-            "Mengusulkan kepada pimpinan rapat agar notulen segera dibuat dan dibagikan",
-            "Menunggu instansi lain yang membuat notulen",
-            "Menyusun ringkasan kesepakatan dan pembagian tindak lanjut, lalu membagikannya ke semua peserta untuk dikonfirmasi",
-            "Mencatat untuk keperluan Anda sendiri saja",
-            "Menganggap rapat selesai dan tidak perlu tindak lanjut tertulis"
+            "Menggunakan tulisan sederhana untuk menjelaskan prosedur.",
+            "Meminta warga mencari pendamping sendiri.",
+            "Menanyakan cara komunikasi yang nyaman, memakai tulisan atau bantuan penerjemah resmi jika tersedia, dan memastikan pemahaman.",
+            "Meminta rekan yang mampu berkomunikasi membantu tanpa memastikan kesediaan warga.",
+            "Berbicara lebih keras dan mengulang informasi yang sama."
           ],
           "kunci": 2,
           "skor": [
             4,
-            2,
+            1,
             5,
             3,
-            1
+            2
           ],
-          "pembahasan": "Jejaring kerja: memastikan kolaborasi lintas instansi berlanjut dengan kesepakatan tertulis."
+          "pembahasan": "Opsi C (5) paling tepat. Komunikasi inklusif disesuaikan dengan kebutuhan warga, bukan asumsi petugas. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; E (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "File kerja penting tim hanya tersimpan di laptop seorang rekan dan sulit diakses saat ia cuti. Anda …",
+          "pertanyaan": "Jadwal pelayanan keliling berubah akibat kendaraan bermasalah. Warga di lokasi lama sudah menunggu. Sikap Anda adalah...",
           "pilihan": [
-            "Mengusulkan penyimpanan bersama dengan hak akses terbatas, menyepakati penamaan dan versi file, lalu membantu memindahkannya",
-            "Meminta rekan itu membagikan salinan file ke anggota tim yang berkepentingan",
-            "Membuat file versi Anda sendiri agar tidak bergantung padanya",
-            "Membiarkannya karena itu file pekerjaan rekan tersebut",
-            "Meminta file dikirim setiap kali Anda membutuhkannya"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            4,
-            2,
-            1,
-            3
-          ],
-          "pembahasan": "Jejaring kerja: berbagi sumber daya kerja secara aman agar tim tidak bergantung pada satu orang."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Mitra eksternal mengubah jadwal kegiatan bersama secara mendadak, padahal persiapan tim Anda sudah berjalan. Anda …",
-          "pilihan": [
-            "Menunggu kepastian tertulis dari mitra sebelum bergerak",
-            "Segera berkoordinasi dengan mitra dan tim untuk menyusun jadwal serta rencana cadangan, lalu menginformasikan perubahan ke semua pihak terkait",
-            "Membatalkan kegiatan sepihak karena jadwal berubah",
-            "Mengeluh ke tim tentang mitra yang tidak konsisten",
-            "Menghubungi mitra untuk meminta kepastian jadwal baru dan menyampaikan dampaknya ke tim"
+            "Memasang pengumuman penundaan pada kantor pusat.",
+            "Segera menginformasikan perubahan melalui kanal resmi, menawarkan alternatif yang realistis, dan mengoordinasikan jadwal pengganti.",
+            "Menganggap warga akan mengetahui perubahan dengan sendirinya.",
+            "Menunggu kendaraan diperbaiki sebelum memberi informasi.",
+            "Menghubungi perwakilan warga untuk menjelaskan perubahan dan perkiraan jadwal baru."
           ],
           "kunci": 1,
           "skor": [
@@ -5457,77 +5354,37 @@
             2,
             4
           ],
-          "pembahasan": "Jejaring kerja: adaptif dan komunikatif menjaga kolaborasi dengan mitra eksternal."
+          "pembahasan": "Opsi B (5) paling tepat. Informasi dini, alternatif dan tindak lanjut mengurangi kerugian waktu warga. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; D (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Usulan seorang rekan ditolak mentah-mentah dalam forum dan sejak itu ia enggan berpendapat. Anda …",
+          "pertanyaan": "Seorang pemohon marah karena tidak memahami alasan penolakan berkasnya. Suaranya menarik perhatian orang lain. Sikap Anda adalah...",
           "pilihan": [
-            "Menasihatinya agar lain kali tidak usah mengusulkan apa pun",
-            "Membiarkannya karena penolakan adalah hal biasa dalam rapat",
-            "Ikut menertawakan usulannya bersama rekan lain",
-            "Memberi semangat secara pribadi agar ia tidak kapok berpendapat",
-            "Mengajaknya berdiskusi, mengapresiasi idenya, dan membantunya menyempurnakan usulan untuk diajukan kembali dengan cara yang lebih tepat"
+            "Meminta pemohon kembali ketika emosinya reda tanpa menawarkan bantuan.",
+            "Mengajak pemohon berbicara lebih tenang dan menjelaskan alasan penolakan.",
+            "Membalas dengan nada tinggi karena merasa disalahkan.",
+            "Memberikan salinan ketentuan kepada pemohon tanpa penjelasan tambahan.",
+            "Mendengarkan dengan tenang, menjelaskan alasan berdasarkan ketentuan, serta menunjukkan langkah perbaikan berkas."
           ],
           "kunci": 4,
           "skor": [
             2,
-            3,
-            1,
-            4,
-            5
-          ],
-          "pembahasan": "Jejaring kerja: menjaga partisipasi dan rasa aman rekan untuk berkontribusi."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Atasan memuji Anda atas keberhasilan proyek yang sebenarnya hasil kerja seluruh tim. Anda …",
-          "pilihan": [
-            "Berterima kasih sambil menegaskan keberhasilan itu hasil kerja tim dan menyebutkan kontribusi rekan-rekan Anda",
-            "Menerima pujian itu tanpa komentar",
-            "Menerima pujian dan berharap rekan lain tidak mendengarnya",
-            "Berterima kasih dan menyampaikan pujian itu kepada tim",
-            "Mengaku proyek itu memang terutama hasil kerja Anda"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            3,
-            2,
-            4,
-            1
-          ],
-          "pembahasan": "Jejaring kerja: mengakui kontribusi tim membangun kepercayaan dan kekompakan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Rapat rutin tim selalu dijadwalkan bertepatan dengan waktu ibadah seorang rekan. Anda …",
-          "pilihan": [
-            "Mengizinkan rekan itu izin sebentar untuk beribadah lalu menyusul rapat",
-            "Menganggap itu masalah pribadi yang tidak perlu diakomodasi",
-            "Memberikan notulen kepadanya setiap kali ia tidak bisa hadir penuh",
-            "Memintanya mengutamakan rapat karena jadwal sudah ditetapkan",
-            "Mengusulkan penyesuaian jadwal rapat agar tidak berbenturan dengan waktu ibadah siapa pun, tanpa mengurangi target kerja"
-          ],
-          "kunci": 4,
-          "skor": [
             4,
             1,
             3,
-            2,
             5
           ],
-          "pembahasan": "Sosial budaya: menghormati kewajiban ibadah rekan sambil menjaga kinerja tim."
+          "pembahasan": "Opsi E (5) paling tepat. Empati, alasan objektif, dan solusi konkret menjaga kualitas layanan. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; A (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Anda panitia acara kantor dan beberapa peserta memiliki pantangan makanan karena keyakinan agamanya. Anda …",
+          "pertanyaan": "Evaluasi layanan menunjukkan warga sering salah memilih kategori pengaduan sehingga laporan terlambat ditangani. Sikap Anda adalah...",
           "pilihan": [
-            "Mengabaikannya karena menu acara biasanya sama untuk semua",
-            "Menyediakan pilihan menu yang sesuai dan memberi label bahan makanan dengan jelas agar semua peserta bisa memilih dengan aman",
-            "Menanyakan pantangan peserta saat pendaftaran dan menyesuaikan pesanan konsumsi",
-            "Meminta peserta membawa makanan sendiri dari rumah",
-            "Menyediakan menu umum dan membiarkan peserta memilih sendiri yang bisa dimakan"
+            "Menutup laporan salah kategori tanpa pemberitahuan.",
+            "Mengusulkan perbaikan petunjuk kategori dan mencoba panduan singkat bersama pengguna serta unit terkait.",
+            "Memberikan contoh kategori yang benar kepada petugas loket dan mengusulkan pembaruan panduan.",
+            "Meminta warga membaca semua ketentuan sebelum mengadu.",
+            "Mengalihkan laporan salah kategori secara manual setiap kali muncul."
           ],
           "kunci": 1,
           "skor": [
@@ -5537,77 +5394,37 @@
             2,
             3
           ],
-          "pembahasan": "Sosial budaya: mengakomodasi keberagaman keyakinan dalam kegiatan bersama."
+          "pembahasan": "Opsi B (5) paling tepat. Solusi terbaik memperbaiki akar kesalahan sambil memastikan pengaduan tetap tertangani. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; D (2) memiliki kelemahan penting; A (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Rekan yang baru pindah dari daerah lain sering dijadikan bahan candaan stereotip sukunya. Anda …",
+          "pertanyaan": "Anda menerima tugas analisis baru yang belum pernah dikerjakan. Tenggat cukup ketat dan tersedia contoh laporan lama. Sikap Anda adalah...",
           "pilihan": [
-            "Diam saja selama rekan itu tidak protes",
-            "Mengalihkan pembicaraan setiap kali candaan itu muncul",
-            "Menghentikan candaan itu dengan santun, mengingatkan rekan lain, dan mengajaknya terlibat dalam kegiatan tim agar merasa diterima",
-            "Ikut tertawa agar suasana tetap cair",
-            "Menegur rekan yang bercanda secara pribadi agar tidak mengulanginya"
+            "Mengklarifikasi hasil yang diharapkan, mempelajari contoh, menyusun rencana kerja dan meminta umpan balik awal.",
+            "Mengerjakan sesuai contoh lama tanpa menanyakan kebutuhan spesifik.",
+            "Meminta tugas dialihkan kepada rekan yang lebih mahir meskipun Anda masih dapat belajar.",
+            "Mempelajari contoh dan meminta rekan berpengalaman meninjau draf sebelum tenggat.",
+            "Menunggu arahan rinci tanpa mengambil langkah awal."
           ],
-          "kunci": 2,
+          "kunci": 0,
           "skor": [
-            2,
-            3,
             5,
-            1,
-            4
-          ],
-          "pembahasan": "Sosial budaya: menolak stereotip dan aktif menciptakan lingkungan yang menerima keberagaman."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Seorang warga datang memakai pakaian adat daerahnya dan rekan Anda menertawakannya pelan-pelan. Anda …",
-          "pilihan": [
-            "Pura-pura tidak mendengar agar tidak memperkeruh suasana",
-            "Tersenyum ikut-ikutan supaya tidak dianggap kaku",
-            "Menegur rekan Anda setelah warga itu selesai dilayani",
-            "Meminta warga itu lain kali memakai pakaian yang lebih umum",
-            "Melayani warga itu dengan hormat seperti biasa dan mengingatkan rekan Anda bahwa pakaian adat adalah identitas budaya yang patut dihargai"
-          ],
-          "kunci": 4,
-          "skor": [
             3,
             2,
-            4,
-            1,
-            5
-          ],
-          "pembahasan": "Sosial budaya: menghormati identitas budaya warga dan tidak membiarkan perendahan terjadi."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Kantor mengadakan perayaan hari besar keagamaan yang bukan agama Anda. Sikap Anda …",
-          "pilihan": [
-            "Tidak hadir tetapi mengirim ucapan selamat",
-            "Tidak hadir dan tidak memberi ucapan apa pun",
-            "Hadir dan membantu persiapan sebatas yang tidak bertentangan dengan keyakinan Anda, sebagai wujud kebersamaan",
-            "Hadir untuk memberi ucapan selamat kepada rekan yang merayakan",
-            "Mengomentari perayaan itu sebagai sesuatu yang tidak perlu di kantor"
-          ],
-          "kunci": 2,
-          "skor": [
-            3,
-            2,
-            5,
             4,
             1
           ],
-          "pembahasan": "Sosial budaya: ikut menjaga kebersamaan lintas agama tanpa mengorbankan keyakinan sendiri."
+          "pembahasan": "Opsi A (5) paling tepat. Profesionalisme menggabungkan inisiatif belajar, klarifikasi, dan pengendalian mutu. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; C (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Dalam pembagian tugas lapangan, ketua tim selalu menugaskan rekan perempuan hanya untuk urusan administrasi karena dianggap lebih cocok. Anda …",
+          "pertanyaan": "Anda menemukan bahwa dua bagian laporan tim berisi angka yang berbeda untuk indikator yang sama. Rapat evaluasi akan berlangsung besok. Sikap Anda adalah...",
           "pilihan": [
-            "Membiarkannya selama tugas tetap selesai",
-            "Mengusulkan pembagian tugas berdasarkan kompetensi dan minat, bukan stereotip gender, agar semua mendapat kesempatan berkembang",
-            "Menambahkan alasan lain agar pembagian itu terlihat wajar",
-            "Menyampaikan keberatan itu secara pribadi kepada ketua tim",
-            "Menyetujuinya karena memang selama ini berjalan seperti itu"
+            "Menggunakan angka dari bagian yang paling baru tanpa memeriksa sumber.",
+            "Menelusuri sumber data bersama penyusun, menyelaraskan angka yang valid, dan mencatat koreksi.",
+            "Menghapus angka dari laporan agar tidak dipertanyakan.",
+            "Meminta penyusun kedua bagian memeriksa kembali datanya sebelum laporan dikirim.",
+            "Menyampaikan kedua angka tanpa menjelaskan perbedaan."
           ],
           "kunci": 1,
           "skor": [
@@ -5617,467 +5434,707 @@
             4,
             2
           ],
-          "pembahasan": "Sosial budaya: kesetaraan kesempatan berdasarkan kompetensi, bukan stereotip."
+          "pembahasan": "Opsi B (5) paling tepat. Verifikasi sumber dan dokumentasi koreksi menjaga akurasi serta akuntabilitas. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; E (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Rekan baru Anda adalah penyandang disabilitas rungu dan sering tertinggal informasi dalam rapat. Anda …",
+          "pertanyaan": "Rekan meminta Anda menandatangani daftar pemeriksaan pekerjaan yang belum Anda lihat karena ia harus segera pulang. Sikap Anda adalah...",
           "pilihan": [
-            "Memastikan materi rapat dibagikan tertulis sebelumnya, berbicara menghadapnya dengan jelas, dan merangkum keputusan secara tertulis sesudah rapat",
-            "Menganggap ia bisa mengikuti rapat seperti peserta lain",
-            "Memberikan notulen rapat kepadanya setelah rapat selesai",
-            "Memintanya membawa pendamping sendiri setiap rapat",
-            "Mendampinginya selama rapat dan menuliskan poin penting untuknya"
+            "Menandatangani dengan catatan lisan bahwa pemeriksaan belum dilakukan.",
+            "Menolak dan meminta rekan melakukan verifikasi pada kesempatan berikutnya.",
+            "Meminta rekan mengirim ringkasan hasil sebagai bahan pemeriksaan awal.",
+            "Menandatangani karena percaya kepada rekan.",
+            "Menolak menandatangani tanpa pemeriksaan dan menawarkan cara agar verifikasi dapat diselesaikan sesuai prosedur."
           ],
-          "kunci": 0,
+          "kunci": 4,
           "skor": [
-            5,
-            1,
-            3,
-            2,
-            4
-          ],
-          "pembahasan": "Sosial budaya: inklusi nyata agar rekan disabilitas setara dalam akses informasi."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Saat kunjungan kerja, tuan rumah menyambut dengan upacara adat setempat yang memakan waktu cukup lama. Anda …",
-          "pilihan": [
-            "Mengikuti prosesi dengan hormat, menyesuaikan agenda kunjungan, dan tetap menyelesaikan tujuan kerja yang direncanakan",
-            "Meminta prosesi dipersingkat karena jadwal Anda padat",
-            "Mengikuti prosesi sambil berkoordinasi agar agenda inti tetap terlaksana",
-            "Mengikuti prosesi tetapi menunjukkan ketidaksabaran",
-            "Menolak mengikuti karena tidak ada hubungannya dengan pekerjaan"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
             2,
             4,
             3,
-            1
+            1,
+            5
           ],
-          "pembahasan": "Sosial budaya: menghormati adat tuan rumah sambil tetap profesional menyelesaikan tugas."
+          "pembahasan": "Opsi E (5) paling tepat. Tanda tangan merupakan pertanggungjawaban; solusi prosedural lebih baik daripada persetujuan tanpa bukti. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; A (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Aplikasi persuratan diperbarui dan tampilannya berubah total menjelang tenggat pengiriman surat. Anda …",
+          "pertanyaan": "Anda mengerjakan proyek rutin. Di tengah pelaksanaan, kebutuhan pengguna berubah dan jadwal penyelesaian tidak berubah. Sikap Anda adalah...",
           "pilihan": [
-            "Menunggu ada pelatihan resmi sebelum memakai tampilan baru",
-            "Mempelajari panduan perubahan, mencoba fitur barunya, menyelesaikan surat tepat waktu, lalu membagikan tipsnya ke rekan",
-            "Kembali memakai cara manual dan mengabaikan aplikasi baru",
-            "Bertanya ke rekan yang sudah paham sambil tetap mengerjakan suratnya",
-            "Meminta rekan lain mengerjakan surat Anda"
+            "Menerima semua perubahan tanpa menilai kapasitas tim.",
+            "Menganalisis dampak perubahan, menyepakati prioritas dan ruang lingkup dengan pihak terkait, lalu menyesuaikan rencana.",
+            "Mengabaikan kebutuhan baru dan menyerahkan hasil lama.",
+            "Menyelesaikan bagian yang sudah direncanakan sambil menunggu arahan.",
+            "Melaporkan perubahan kepada atasan dan meminta penetapan prioritas."
           ],
           "kunci": 1,
           "skor": [
-            3,
+            2,
             5,
             1,
-            4,
-            2
+            3,
+            4
           ],
-          "pembahasan": "Adaptasi TIK: cepat belajar sistem baru dan membantu rekan beradaptasi."
+          "pembahasan": "Opsi B (5) paling tepat. Penyesuaian yang terencana menjaga kualitas, relevansi, dan tenggat. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; A (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Anda menerima email mengaku dari atasan yang meminta Anda mengunduh lampiran dan memasukkan kata sandi. Anda …",
+          "pertanyaan": "Seorang pegawai baru beberapa kali salah menggunakan format laporan. Anda bertanggung jawab meninjau hasilnya. Sikap Anda adalah...",
           "pilihan": [
-            "Tidak mengklik tautannya, memverifikasi ke atasan lewat jalur lain, dan melaporkan email itu ke pengelola TI",
-            "Mengunduh lampiran dan memasukkan kata sandi karena pengirimnya atasan",
-            "Memeriksa alamat pengirimnya dan menghapus email itu jika mencurigakan",
-            "Menunda membuka lampiran sampai ada kepastian",
-            "Meneruskan email itu ke rekan untuk menanyakan pendapatnya"
+            "Memperbaiki sendiri formatnya agar laporan selesai tepat waktu.",
+            "Memberikan contoh format yang benar serta menunjukkan kesalahan utama.",
+            "Mengirimkan catatan kesalahan tanpa menunjukkan cara memperbaiki.",
+            "Mengabaikan kesalahan format karena ia pegawai baru.",
+            "Menjelaskan standar, memberi contoh, meminta revisi, dan mengecek perbaikan berikutnya."
+          ],
+          "kunci": 4,
+          "skor": [
+            3,
+            4,
+            2,
+            1,
+            5
+          ],
+          "pembahasan": "Opsi E (5) paling tepat. Pembinaan konkret membangun kompetensi sekaligus menjaga mutu hasil. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; C (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda diminta mengikuti rapat mendadak ketika sedang mengerjakan laporan yang tenggatnya satu jam lagi. Sikap Anda adalah...",
+          "pilihan": [
+            "Meminta izin menyelesaikan laporan dahulu dan menerima hasil rapat dari rekan.",
+            "Menjelaskan benturan tenggat kepada pemberi tugas dan menyepakati prioritas atau wakil rapat, lalu menindaklanjuti keputusan.",
+            "Memilih rapat tanpa menyampaikan status laporan.",
+            "Mengabaikan undangan rapat tanpa kabar.",
+            "Mencoba mengikuti rapat sambil mengerjakan laporan tanpa berkoordinasi."
+          ],
+          "kunci": 1,
+          "skor": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Prioritas perlu disepakati dengan pihak berwenang agar kedua tanggung jawab terkelola. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; E (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Atasan memberi umpan balik bahwa presentasi Anda terlalu teknis untuk peserta umum. Sikap Anda adalah...",
+          "pilihan": [
+            "Merevisi istilah teknis dan menambahkan contoh sederhana.",
+            "Mempertahankan materi karena seluruh data dianggap penting.",
+            "Menolak masukan karena merasa paling menguasai topik.",
+            "Mengurangi jumlah slide tanpa mengubah cara menjelaskan.",
+            "Meminta contoh kebutuhan audiens, menyederhanakan materi tanpa mengurangi substansi, dan menguji penjelasan kepada rekan."
+          ],
+          "kunci": 4,
+          "skor": [
+            4,
+            2,
+            1,
+            3,
+            5
+          ],
+          "pembahasan": "Opsi E (5) paling tepat. Adaptasi berbasis audiens dan pengujian pemahaman meningkatkan mutu komunikasi. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; B (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Kelompok Anda tertinggal dari target bulanan karena proses persetujuan berulang. Anda bukan penanggung jawab proses tersebut. Sikap Anda adalah...",
+          "pilihan": [
+            "Mencatat titik hambatan, mengusulkan perbaikan alur kepada penanggung jawab, dan tetap menyelesaikan bagian Anda.",
+            "Memprioritaskan tugas sendiri agar tidak ikut terlambat.",
+            "Melaporkan keterlambatan dengan bukti kepada atasan.",
+            "Mengabaikan prosedur persetujuan agar pekerjaan cepat selesai.",
+            "Meminta agar seluruh target diturunkan tanpa analisis."
           ],
           "kunci": 0,
           "skor": [
             5,
-            1,
-            4,
             3,
+            4,
+            1,
             2
           ],
-          "pembahasan": "Adaptasi TIK: waspada phishing, verifikasi lewat jalur resmi, dan melaporkan ancaman keamanan."
+          "pembahasan": "Opsi A (5) paling tepat. Perbaikan berbasis bukti dan koordinasi menjaga produktivitas tanpa melanggar wewenang. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; E (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Seluruh data kerja Anda hanya tersimpan di laptop pribadi tanpa cadangan. Anda …",
+          "pertanyaan": "Di grup warga, anggota mengajak mengucilkan tetangganya semata-mata karena berbeda keyakinan. Pesan mulai mendapat dukungan. Sikap Anda adalah...",
           "pilihan": [
-            "Mencadangkan hanya file yang paling sering dipakai",
-            "Menunggu laptop bermasalah dulu baru memikirkan cadangan",
-            "Menganggap data aman karena laptop selalu Anda bawa",
-            "Segera mencadangkannya ke penyimpanan resmi kantor dengan hak akses terbatas dan menjadwalkan pencadangan berkala",
-            "Menyalin data penting ke media penyimpanan eksternal yang aman"
+            "Menolak ajakan diskriminatif secara tenang, mengajak anggota menghormati hak warga, dan menindaklanjuti melalui moderator bila perlu.",
+            "Meminta moderator menghentikan pesan diskriminatif dan mengingatkan aturan grup.",
+            "Membisukan grup meski pesan terus menyebar.",
+            "Menyampaikan ketidaksetujuan pribadi tanpa melanjutkan diskusi.",
+            "Mendukung pengucilan untuk menjaga keseragaman warga."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            4,
+            2,
+            3,
+            1
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Respons terbaik mencegah diskriminasi secara proporsional dan menjaga hubungan sosial. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; C (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda melihat poster acara diskusi yang berisi ajakan membenci kelompok identitas tertentu. Anda belum mengetahui penyelenggara sebenarnya. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengingatkan teman agar tidak membagikan poster yang belum jelas.",
+            "Menghubungi moderator atau pengelola tempat untuk meminta klarifikasi dan penanganan.",
+            "Membagikan poster lengkap agar semua orang mengomentarinya.",
+            "Tidak menyebarkan poster, memeriksa sumber secara aman, dan melapor ke pengelola atau pihak berwenang bila ada indikasi pelanggaran.",
+            "Mengabaikannya karena bukan anggota kelompok tersebut."
           ],
           "kunci": 3,
           "skor": [
             3,
-            2,
-            1,
-            5,
-            4
-          ],
-          "pembahasan": "Adaptasi TIK: mengelola data kerja secara aman dan berkesinambungan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Seorang rekan senior kesulitan masuk ke aplikasi karena verifikasi dua langkah. Anda …",
-          "pilihan": [
-            "Mendampinginya langkah demi langkah sampai berhasil, lalu membuatkan panduan singkat bergambar untuk ia simpan",
-            "Menyarankan ia meminta pengecualian verifikasi ke pengelola TI",
-            "Menyuruhnya membaca panduan resmi aplikasi",
-            "Meminjamkan akun Anda agar pekerjaannya tidak tertunda",
-            "Membantunya masuk kali ini dan menjelaskan caranya"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            1,
-            3,
-            2,
-            4
-          ],
-          "pembahasan": "Adaptasi TIK: membantu rekan menguasai teknologi tanpa melanggar keamanan akun."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Anda ingin memakai layanan kecerdasan buatan publik untuk meringkas dokumen internal yang bersifat rahasia. Anda …",
-          "pilihan": [
-            "Tidak mengunggah dokumen rahasia ke layanan publik; memakai alat resmi instansi atau meringkas manual, dan memverifikasi hasilnya",
-            "Mengunggah seluruh dokumen agar ringkasannya akurat",
-            "Meminta rekan lain yang mengunggahkannya",
-            "Mengunggahnya karena layanan itu mengaku aman",
-            "Menghapus bagian rahasia dokumen sebelum mengunggahnya"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            1,
-            2,
-            3,
-            4
-          ],
-          "pembahasan": "Adaptasi TIK: memanfaatkan teknologi baru tanpa mengorbankan kerahasiaan data negara."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Dasbor data kantor menampilkan angka yang melonjak tidak wajar dibanding bulan sebelumnya. Anda …",
-          "pilihan": [
-            "Memeriksa sumber dan cara hitung datanya, mengonfirmasi ke pengelola data, dan menahan publikasi sampai angkanya valid",
-            "Mencatat kejanggalannya dan menunggu pembaruan data berikutnya",
-            "Melaporkan kejanggalan itu ke pengelola dasbor untuk diperiksa",
-            "Tetap memakai angka itu karena berasal dari sistem resmi",
-            "Mengubah angkanya manual agar terlihat wajar"
-          ],
-          "kunci": 0,
-          "skor": [
-            5,
-            3,
             4,
-            2,
-            1
-          ],
-          "pembahasan": "Adaptasi TIK: kritis terhadap data digital dan memastikan validitas sebelum dipakai."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Dalam rapat hybrid, peserta daring berulang kali tertinggal karena suara ruangan tidak jelas. Anda …",
-          "pilihan": [
-            "Melanjutkan rapat dan mengirimkan notulen setelahnya",
-            "Menghentikan sejenak untuk memperbaiki audio, mengulang poin yang terlewat, dan memastikan peserta daring bisa mengikuti sampai selesai",
-            "Mengabaikan keluhan mereka karena mayoritas hadir di ruangan",
-            "Meminta peserta daring menuliskan pertanyaan di kolom chat untuk dijawab bergantian",
-            "Meminta peserta daring datang langsung lain kali"
-          ],
-          "kunci": 1,
-          "skor": [
-            3,
-            5,
             1,
-            4,
+            5,
             2
           ],
-          "pembahasan": "Adaptasi TIK: memastikan teknologi rapat inklusif bagi semua peserta."
+          "pembahasan": "Opsi D (5) paling tepat. Verifikasi dan pelaporan proporsional membatasi penyebaran kebencian tanpa menuduh sembarangan. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; E (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Rekan Anda membagikan kata sandi akun kerjanya agar Anda bisa mengakses sistem atas namanya. Anda …",
+          "pertanyaan": "Dalam diskusi kampus, seorang peserta menyatakan kekerasan dapat dibenarkan untuk membungkam pihak berbeda pendapat. Sikap Anda adalah...",
           "pilihan": [
-            "Menerima dan menyimpannya untuk keperluan mendesak berikutnya",
-            "Menolak memakai akunnya, meminta hak akses resmi untuk Anda, dan mengingatkan risiko berbagi kata sandi",
-            "Menerima kata sandinya tetapi hanya dipakai sekali",
-            "Menolak dan memintanya mengerjakan sendiri bagian yang butuh akunnya",
-            "Memakai akunnya dan membagikan kata sandi itu ke rekan lain yang membutuhkan"
+            "Mengajak peserta mengganti topik pembicaraan.",
+            "Menolak pembenaran kekerasan, mengarahkan diskusi ke cara damai, dan meminta fasilitator menindaklanjuti bila ada ancaman nyata.",
+            "Meninggalkan diskusi tanpa menyampaikan keberatan.",
+            "Menyetujui kekerasan selama digunakan untuk tujuan yang dianggap baik.",
+            "Menyatakan bahwa kritik harus disampaikan tanpa kekerasan."
+          ],
+          "kunci": 1,
+          "skor": [
+            3,
+            5,
+            2,
+            1,
+            4
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Menolak kekerasan sekaligus menyediakan alternatif dialog damai melindungi semua pihak. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; C (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Sebuah akun anonim menuduh warga tertentu menjadi bagian dari kelompok ekstrem hanya karena pakaian dan kebiasaannya. Sikap Anda adalah...",
+          "pilihan": [
+            "Menghindari orang yang dituduh untuk berjaga-jaga.",
+            "Menghindari tuduhan berbasis penampilan, memeriksa informasi, serta mendorong penilaian berdasarkan perilaku dan bukti.",
+            "Mengingatkan warga agar tidak menyebarkan tuduhan tanpa bukti.",
+            "Meneruskan tuduhan sebagai peringatan.",
+            "Menyarankan warga tidak membahas tuduhan tersebut di grup."
           ],
           "kunci": 1,
           "skor": [
             2,
             5,
-            3,
             4,
-            1
+            1,
+            3
           ],
-          "pembahasan": "Adaptasi TIK: keamanan akun adalah bagian dari profesionalisme digital."
+          "pembahasan": "Opsi B (5) paling tepat. Pencegahan ekstremisme tidak boleh berubah menjadi prasangka berbasis identitas. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; A (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Anda ditawari proyek sampingan berbayar yang harus dikerjakan pada jam kerja. Anda …",
+          "pertanyaan": "Penyelenggara kegiatan remaja mendapati materi yang menawarkan persaudaraan dengan syarat memutus hubungan dengan teman yang berbeda pandangan. Sikap Anda adalah...",
           "pilihan": [
-            "Menerimanya dan menggeser tugas kantor ke malam hari",
-            "Meminta izin atasan dan memastikan tugas utama tetap selesai",
-            "Mengerjakannya diam-diam selama tugas kantor terlihat selesai",
-            "Menolak mengerjakannya pada jam kerja dan hanya mempertimbangkannya di luar jam dinas bila tidak melanggar aturan serta tidak mengganggu tugas",
-            "Menerimanya karena penghasilan tambahan lebih penting"
-          ],
-          "kunci": 3,
-          "skor": [
-            2,
-            4,
-            3,
-            5,
-            1
-          ],
-          "pembahasan": "Profesionalisme: mendahulukan tugas dinas dan mematuhi aturan benturan kepentingan."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Di pertengahan periode, capaian target kerja Anda baru separuh dari yang seharusnya. Anda …",
-          "pilihan": [
-            "Menurunkan target diam-diam agar tercapai",
-            "Menunggu instruksi atasan tentang langkah berikutnya",
-            "Fokus pada target yang paling mudah dicapai agar angka terlihat naik",
-            "Menambah jam kerja untuk mengejar ketertinggalan",
-            "Menganalisis penyebabnya, menyusun rencana percepatan yang realistis, dan melaporkannya ke atasan beserta kebutuhan dukungannya"
+            "Mendorong remaja memenuhi syarat tersebut agar diterima.",
+            "Melaporkan isi materi kepada pengelola dan meminta evaluasi.",
+            "Mengingatkan peserta agar tetap bergaul dengan semua teman.",
+            "Membiarkan materi selama kegiatan tidak mengganggu jadwal.",
+            "Meninjau materi bersama pengelola, menghentikan unsur diskriminatif, dan menyediakan kegiatan inklusif sebagai alternatif."
           ],
           "kunci": 4,
           "skor": [
             1,
-            2,
-            3,
             4,
+            3,
+            2,
             5
           ],
-          "pembahasan": "Profesionalisme: akuntabel terhadap target dan proaktif mencari jalan keluar."
+          "pembahasan": "Opsi E (5) paling tepat. Intervensi yang proporsional mencegah pengucilan dan menyediakan alternatif positif. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; D (2) memiliki kelemahan penting; A (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Atasan meminta Anda mengubah angka laporan agar kinerja unit terlihat lebih baik dari kenyataannya. Anda …",
+          "pertanyaan": "Video potongan pidato beredar dengan narasi yang memicu permusuhan antarumat. Teman meminta Anda segera membagikannya. Sikap Anda adalah...",
           "pilihan": [
-            "Mengusulkan menampilkan data asli dengan konteks pencapaian dan kendalanya",
-            "Mengubah sesuai permintaan karena itu perintah atasan",
-            "Menolak dengan santun, menyajikan data apa adanya beserta penjelasan dan rencana perbaikan kinerjanya",
-            "Meminta rekan lain yang mengubahnya agar bukan Anda pelakunya",
-            "Mengubah angka sedikit saja agar tidak terlalu mencolok"
+            "Meminta teman menghentikan penyebaran hingga sumber lengkap ditemukan.",
+            "Meneruskan ke grup kecil dengan catatan belum terverifikasi.",
+            "Menghapus video dari perangkat tanpa memberi penjelasan kepada teman.",
+            "Menolak meneruskan, memeriksa konteks dari sumber tepercaya, dan memberikan klarifikasi tanpa mengulangi provokasi.",
+            "Membagikan luas dengan komentar emosional."
+          ],
+          "kunci": 3,
+          "skor": [
+            4,
+            2,
+            3,
+            5,
+            1
+          ],
+          "pembahasan": "Opsi D (5) paling tepat. Memutus penyebaran serta meluruskan konteks secara tenang mengurangi risiko konflik. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; B (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Dalam rapat komunitas, peserta mengkritik kebijakan dan sebagian pengurus ingin melarang peserta karena dianggap tidak nasionalis. Sikap Anda adalah...",
+          "pilihan": [
+            "Meminta seluruh peserta fokus pada substansi dan tidak memberi label kepada pengkritik.",
+            "Melindungi hak menyampaikan kritik damai, menolak stigmatisasi, dan menegakkan aturan dialog yang sama bagi semua.",
+            "Mendukung pelarangan seluruh kritik terhadap pemerintah.",
+            "Mengabaikan pelarangan karena tidak ingin berselisih.",
+            "Mengusulkan agar kritik disampaikan tertulis saja agar rapat lebih tenang."
+          ],
+          "kunci": 1,
+          "skor": [
+            4,
+            5,
+            1,
+            2,
+            3
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Kritik damai berbeda dari ajakan kekerasan; aturan yang adil menjaga ruang dialog. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; D (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda menerima pesan pribadi yang mengajak melakukan ancaman terhadap penyelenggara kegiatan lintas agama. Sikap Anda adalah...",
+          "pilihan": [
+            "Tidak menanggapi ajakan, menyimpan bukti secara aman, dan melapor melalui jalur resmi yang tepat.",
+            "Membalas dengan ancaman agar pengirim takut.",
+            "Memblokir pengirim dan melaporkan pesan melalui fitur platform.",
+            "Mendukung ancaman karena tidak menyukai kegiatan tersebut.",
+            "Menolak ajakan dan menghapus percakapan."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            2,
+            4,
+            1,
+            3
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Ancaman nyata perlu ditangani aman melalui mekanisme resmi, bukan konfrontasi. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; B (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Rekan dari daerah lain terbiasa berbicara dengan volume lebih keras. Beberapa anggota menilainya tidak sopan. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengingatkan tim agar tidak cepat menilai perilaku rekan.",
+            "Meminta rekan mengikuti gaya komunikasi daerah mayoritas tanpa dialog.",
+            "Mengajak tim memahami perbedaan gaya komunikasi dan menyepakati cara berkomunikasi yang nyaman bagi semua.",
+            "Membicarakan secara pribadi dengan rekan untuk menjelaskan kenyamanan anggota lain.",
+            "Menghindari rekan ketika rapat membahas hal penting."
+          ],
+          "kunci": 2,
+          "skor": [
+            3,
+            1,
+            5,
+            4,
+            2
+          ],
+          "pembahasan": "Opsi C (5) paling tepat. Dialog dua arah menghindari stereotip dan membangun kesepakatan praktis. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; E (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Panitia acara menyediakan satu menu makanan yang ternyata tidak sesuai kebutuhan beberapa peserta berdasarkan keyakinan mereka. Sikap Anda adalah...",
+          "pilihan": [
+            "Menyarankan peserta memilih bagian makanan yang dapat dikonsumsi jika sesuai.",
+            "Mengidentifikasi kebutuhan peserta dan menyediakan alternatif yang layak dengan label yang jelas.",
+            "Menganggap kebutuhan tersebut sebagai tuntutan yang tidak wajar.",
+            "Meminta peserta membawa makanan sendiri tanpa bantuan.",
+            "Menghubungi penyedia konsumsi untuk meminta pilihan tambahan."
+          ],
+          "kunci": 1,
+          "skor": [
+            3,
+            5,
+            1,
+            2,
+            4
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Akomodasi yang inklusif menghormati kebutuhan tanpa memaksa keyakinan tertentu. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; D (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Warga baru jarang mengikuti kerja bakti karena bekerja pada akhir pekan. Tetangga menganggapnya tidak peduli. Sikap Anda adalah...",
+          "pilihan": [
+            "Menjelaskan kepada tetangga alasan ketidakhadirannya setelah mendapat izin.",
+            "Mendukung pengucilan warga baru dari kegiatan lingkungan.",
+            "Membiarkan penilaian negatif berkembang karena bukan urusan Anda.",
+            "Mengajak warga baru berdialog dan menawarkan bentuk kontribusi alternatif yang sesuai jadwalnya.",
+            "Mengingatkan warga baru mengenai jadwal kegiatan berikutnya."
+          ],
+          "kunci": 3,
+          "skor": [
+            4,
+            1,
+            2,
+            5,
+            3
+          ],
+          "pembahasan": "Opsi D (5) paling tepat. Partisipasi fleksibel dan komunikasi mencegah prasangka sekaligus menjaga gotong royong. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; C (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Kelompok seni daerah ingin memakai pakaian tradisional dalam presentasi lintas komunitas. Sebagian panitia khawatir peserta lain tidak mengenalnya. Sikap Anda adalah...",
+          "pilihan": [
+            "Menyetujui pakaian tradisional dan meminta kelompok menyiapkan penjelasan singkat.",
+            "Mengizinkan pakaian tradisional tetapi membatasi waktu penampilan tanpa alasan.",
+            "Melarang pakaian tersebut karena dianggap asing.",
+            "Mengusulkan pakaian seragam agar tidak ada perbedaan.",
+            "Memberi ruang penampilan dan membantu menjelaskan makna pakaian kepada audiens."
+          ],
+          "kunci": 4,
+          "skor": [
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "pembahasan": "Opsi E (5) paling tepat. Pengenalan konteks budaya memperkuat apresiasi dan penghormatan terhadap perbedaan. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; D (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Seorang rekan menolak berjabat tangan karena kebiasaan keyakinannya. Anggota tim lain merasa tersinggung. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengajak rekan menjelaskan kebiasaannya bila ia nyaman.",
+            "Memaksa berjabat tangan agar memenuhi kebiasaan mayoritas.",
+            "Menjelaskan bahwa bentuk salam dapat berbeda, lalu mengusulkan salam alternatif yang menghormati semua pihak.",
+            "Meminta anggota lain tidak menganggapnya sebagai sikap pribadi.",
+            "Menghindari setiap interaksi dengan rekan tersebut."
           ],
           "kunci": 2,
           "skor": [
             4,
             1,
             5,
-            2,
-            3
-          ],
-          "pembahasan": "Profesionalisme dan integritas: data laporan harus jujur, perbaikan lewat kinerja nyata."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Atasan mengkritik hasil kerja Anda dengan keras di depan tim. Anda …",
-          "pilihan": [
-            "Membalas kritik atasan dengan nada tinggi di depan tim",
-            "Membela diri dengan menyalahkan rekan yang membantu",
-            "Mendengarkan tanpa menyela, mencatat poin perbaikannya, mengklarifikasi hal yang belum jelas, dan menindaklanjutinya",
-            "Diam saja dan berharap kritik itu segera berlalu",
-            "Menerima kritik itu dan meminta kesempatan menjelaskan setelah rapat"
-          ],
-          "kunci": 2,
-          "skor": [
-            1,
-            2,
-            5,
             3,
-            4
+            2
           ],
-          "pembahasan": "Profesionalisme: menerima kritik sebagai bahan perbaikan tanpa kehilangan kendali diri."
+          "pembahasan": "Opsi C (5) paling tepat. Akomodasi cara menyapa yang berbeda menjaga penghormatan dan hubungan kerja. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; E (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Tugas Anda terasa monoton dan motivasi mulai menurun. Anda …",
+          "pertanyaan": "Dalam kegiatan desa, kelompok lanjut usia kesulitan menggunakan sistem pendaftaran yang hanya tersedia melalui QR. Sikap Anda adalah...",
           "pilihan": [
-            "Tetap menyelesaikan tugas sekadarnya sambil menunggu mutasi",
-            "Sering menunda pekerjaan karena bosan",
-            "Mengeluh ke rekan setiap hari tentang pekerjaan Anda",
-            "Mencari cara memperbaiki proses kerja, mengajukan ide penyederhanaan, dan mengikuti pengembangan kompetensi yang relevan",
-            "Menetapkan target pribadi agar pekerjaan terasa lebih menantang"
+            "Menunjuk relawan membantu warga yang kesulitan memakai QR.",
+            "Meminta warga mencari anggota keluarga untuk mendaftar.",
+            "Menutup pendaftaran bagi warga yang tidak bisa menggunakan QR.",
+            "Menyediakan pendaftaran alternatif dan pendampingan sembari mempertahankan pilihan digital.",
+            "Menjelaskan ulang cara pemindaian secara tertulis."
           ],
           "kunci": 3,
           "skor": [
-            3,
+            4,
             2,
             1,
             5,
-            4
+            3
           ],
-          "pembahasan": "Profesionalisme: menjaga komitmen dan mengembangkan diri di tengah rutinitas."
+          "pembahasan": "Opsi D (5) paling tepat. Layanan yang inklusif mengatasi hambatan antargenerasi melalui alternatif yang setara. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; B (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Anda menemukan celah prosedur yang bisa dimanfaatkan untuk keuntungan pribadi tanpa mudah ketahuan. Anda …",
+          "pertanyaan": "Seorang anggota tim menggunakan humor yang menyinggung identitas budaya rekan. Ia mengaku tidak bermaksud buruk. Sikap Anda adalah...",
           "pilihan": [
-            "Tidak memanfaatkannya dan melaporkan celah itu agar prosedurnya diperbaiki",
-            "Memanfaatkannya sekali saja karena tidak ada yang dirugikan",
-            "Diam saja karena bukan tugas Anda memperbaiki prosedur",
-            "Mengajarkan cara memanfaatkannya ke rekan dekat",
-            "Tidak memanfaatkannya dan mengingatkan rekan agar tidak memanfaatkannya"
+            "Menjelaskan dampaknya secara konstruktif, membantu memperbaiki hubungan, dan menyepakati batas humor yang menghormati semua.",
+            "Membiarkan candaan karena tidak ada niat buruk.",
+            "Mengalihkan suasana dan menemani rekan yang tersinggung.",
+            "Mengajak pelaku berbicara pribadi agar tidak mengulang candaan.",
+            "Menertawakan candaan agar tidak merusak suasana tim."
           ],
           "kunci": 0,
           "skor": [
             5,
             2,
             3,
-            1,
-            4
+            4,
+            1
           ],
-          "pembahasan": "Profesionalisme dan integritas: menolak keuntungan pribadi dari celah sistem."
+          "pembahasan": "Opsi A (5) paling tepat. Niat baik tidak menghapus dampak; komunikasi konstruktif mencegah pengulangan. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; B (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Janji penyelesaian layanan yang Anda sampaikan ke warga ternyata harus mundur karena kendala teknis. Anda …",
+          "pertanyaan": "Seorang siswa membagikan unggahan yang menyatakan kelompok berbeda tidak berhak hidup berdampingan. Anda adalah pembina kegiatan siswa. Sikap Anda adalah...",
           "pilihan": [
-            "Menghubungi warga dan memberi tahu perkiraan waktu barunya",
-            "Segera menghubungi warga, meminta maaf, menjelaskan kendalanya, dan memberi kepastian waktu penyelesaian yang baru",
-            "Menyalahkan bagian teknis kepada warga",
-            "Diam saja berharap warga tidak menagih janji itu",
-            "Menunggu warga menanyakan sendiri perkembangannya"
+            "Mengajak siswa berdialog secara aman, melibatkan konselor atau pengelola sekolah sesuai prosedur, dan menangani risiko tanpa mempermalukan siswa.",
+            "Menjauhi siswa dan menyampaikan dugaan kepada teman sekelas.",
+            "Menyampaikan keberatan terhadap isi unggahan dan berkonsultasi dengan konselor.",
+            "Memberi dukungan pada unggahan tersebut.",
+            "Mengimbau siswa menghapus unggahan tanpa membahas pemahamannya."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            2,
+            4,
+            1,
+            3
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Pendekatan edukatif, dukungan dan penanganan proporsional melindungi siswa serta orang lain. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; B (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Sistem absensi baru menyimpan data wajah pegawai. Anda mengetahui beberapa rekan belum memahami bagaimana data itu dipakai. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengajak rekan memakai akun orang lain jika tidak nyaman.",
+            "Memastikan penggunaan sesuai kebijakan, meminta informasi resmi mengenai privasi, dan membantu rekan memahami prosedurnya.",
+            "Mengunggah data wajah pegawai untuk menunjukkan cara sistem bekerja.",
+            "Meminta pengelola sistem menjelaskan pengelolaan data kepada pegawai.",
+            "Menggunakan sistem sesuai instruksi tanpa membahas pertanyaan rekan."
+          ],
+          "kunci": 1,
+          "skor": [
+            2,
+            5,
+            1,
+            4,
+            3
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Pemanfaatan teknologi perlu menjaga privasi dan kepatuhan sekaligus membantu adaptasi. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; A (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda kehilangan akses akun kerja setelah menerima permintaan kode verifikasi dari nomor yang tidak dikenal. Sikap Anda adalah...",
+          "pilihan": [
+            "Tidak membagikan kode, menghubungi IT melalui kanal resmi, dan mengikuti prosedur pemulihan akun.",
+            "Menolak permintaan kode dan melaporkan nomor mencurigakan.",
+            "Mengirim kode verifikasi agar akses segera kembali.",
+            "Memblokir nomor tanpa mengurus akses akun.",
+            "Meminta rekan memberi akses akun miliknya sementara."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            4,
+            1,
+            3,
+            2
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Pengamanan akun mensyaratkan verifikasi kanal resmi dan pemulihan yang sah. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; E (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "File laporan memiliki banyak salinan dengan nama serupa sehingga anggota tim memakai versi berbeda. Sikap Anda adalah...",
+          "pilihan": [
+            "Menyepakati penyimpanan terpusat, aturan penamaan dan pengendalian versi bersama tim.",
+            "Mengganti nama file milik Anda dengan tanggal terbaru.",
+            "Menghapus file orang lain tanpa memastikan isinya.",
+            "Mengumpulkan salinan, menentukan versi terbaru, dan menginformasikan tautannya.",
+            "Mengirim semua salinan agar anggota memilih sendiri."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            3,
+            1,
+            4,
+            2
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Pengendalian versi bersama mengurangi kesalahan berulang dan mempertahankan jejak dokumen. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; E (2) memiliki kelemahan penting; C (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda diminta mengolah data pelanggan dengan aplikasi pengolah otomatis gratis yang meminta akses ke seluruh akun penyimpanan. Sikap Anda adalah...",
+          "pilihan": [
+            "Memeriksa izin dan kebijakan keamanan, memilih alat yang disetujui, serta membatasi data yang diperlukan.",
+            "Mencoba aplikasi dengan sebagian data pelanggan sebelum izin disetujui.",
+            "Berkonsultasi dengan IT sebelum menghubungkan aplikasi ke penyimpanan.",
+            "Mengolah data secara manual sambil menunggu rekomendasi alat.",
+            "Memberikan semua akses agar proses lebih cepat."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            2,
+            4,
+            3,
+            1
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Prinsip kebutuhan minimum dan penggunaan alat resmi melindungi data dari akses berlebihan. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; D (3) masih terbatas; B (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Sebuah pembaruan perangkat menyebabkan beberapa fitur kerja tidak dapat digunakan menjelang tenggat. Sikap Anda adalah...",
+          "pilihan": [
+            "Mencatat kendala, berkoordinasi dengan IT, dan menggunakan prosedur cadangan yang diizinkan untuk memenuhi tenggat.",
+            "Mengunduh perangkat lunak tidak resmi agar fitur kembali.",
+            "Melaporkan kendala ke IT serta meminta estimasi pemulihan.",
+            "Mematikan pembaruan keamanan tanpa berkonsultasi.",
+            "Mengerjakan bagian tugas yang masih dapat diakses."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            1,
+            4,
+            2,
+            3
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Pemulihan terkoordinasi dan cadangan yang sah menjaga kelangsungan kerja dan keamanan. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; D (2) memiliki kelemahan penting; B (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Anda melihat tabel hasil otomatis berisi angka tidak wajar setelah menggunakan rumus baru. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengubah angka yang terlihat aneh agar sesuai perkiraan.",
+            "Memeriksa sampel dan rumus terhadap data sumber, memperbaiki kesalahan, lalu menguji ulang hasil.",
+            "Menghitung beberapa angka secara manual dan memberi catatan sementara.",
+            "Meminta rekan mengecek rumus sebelum tabel digunakan.",
+            "Menggunakan tabel karena rumus sebelumnya pernah berhasil."
+          ],
+          "kunci": 1,
+          "skor": [
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "pembahasan": "Opsi B (5) paling tepat. Validasi dan uji ulang diperlukan sebelum hasil otomatis digunakan. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; E (2) memiliki kelemahan penting; A (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Tim berencana mengirim undangan massal lewat email kepada pengguna layanan. Daftar penerima berisi alamat pribadi. Sikap Anda adalah...",
+          "pilihan": [
+            "Menggunakan metode pengiriman resmi yang menyembunyikan alamat antar penerima dan memeriksa daftar serta kebutuhan data.",
+            "Mengirim semua alamat dalam kolom penerima terbuka karena lebih cepat.",
+            "Meminta pengelola komunikasi meninjau pengaturan privasi pengiriman.",
+            "Mengunggah daftar alamat ke situs publik pembuat undangan.",
+            "Mengirim beberapa undangan satu per satu dengan cara yang aman."
+          ],
+          "kunci": 0,
+          "skor": [
+            5,
+            2,
+            4,
+            1,
+            3
+          ],
+          "pembahasan": "Opsi A (5) paling tepat. Privasi penerima dan ketepatan distribusi harus dijaga dalam komunikasi digital. Opsi C (4) menunjukkan respons yang baik tetapi kurang menyeluruh; E (3) masih terbatas; B (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Divisi Anda membutuhkan data dari divisi lain setiap bulan, tetapi permintaan sering dilakukan mendadak. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengusulkan jadwal permintaan rutin kepada kontak divisi lain.",
+            "Menyepakati format, jadwal, dan kontak penanggung jawab dengan divisi lain serta memantau pelaksanaannya.",
+            "Mengirim pengingat beberapa hari sebelum tenggat setiap bulan.",
+            "Menyalahkan divisi lain tanpa memperbaiki koordinasi.",
+            "Meminta atasan menegur divisi lain setiap terjadi keterlambatan."
           ],
           "kunci": 1,
           "skor": [
             4,
             5,
-            2,
+            3,
             1,
-            3
+            2
           ],
-          "pembahasan": "Profesionalisme: menepati komitmen dengan komunikasi jujur saat ada kendala."
+          "pembahasan": "Opsi B (5) paling tepat. Kesepakatan lintas unit yang berkelanjutan mengatasi penyebab keterlambatan. Opsi A (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; E (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Ada pelatihan yang sangat relevan untuk kompetensi Anda, tetapi waktunya bentrok dengan tugas rutin. Anda …",
+          "pertanyaan": "Anda bergabung pada proyek dengan mitra baru yang memiliki cara kerja berbeda dari tim Anda. Sikap Anda adalah...",
           "pilihan": [
-            "Menganggap pelatihan tidak penting selama pekerjaan berjalan",
-            "Mendaftar diam-diam dan meninggalkan tugas tanpa pemberitahuan",
-            "Meminta izin atasan dan menyelesaikan tugas rutin lebih awal",
-            "Berkoordinasi dengan atasan dan rekan untuk mengatur pengganti tugas, lalu mengikuti pelatihan dan membagikan ilmunya ke tim",
-            "Melewatkan pelatihan karena tugas rutin tidak bisa ditinggal"
-          ],
-          "kunci": 3,
-          "skor": [
-            1,
-            2,
-            4,
-            5,
-            3
-          ],
-          "pembahasan": "Profesionalisme: mengembangkan kompetensi tanpa mengabaikan tanggung jawab tugas."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Seorang rekan mengajak Anda menolak ikut upacara bendera karena menganggap negara tidak layak dihormati. Anda …",
-          "pilihan": [
-            "Ikut menolak dan mengajak rekan lain melakukan hal yang sama",
-            "Menolak ajakan itu, tetap mengikuti upacara, mengingatkan pentingnya menghormati negara, dan melaporkan ke atasan bila ajakan itu terus disebarkan",
-            "Ikut menolak upacara tetapi tidak ikut menyebarkan ajakannya",
-            "Menolak ajakan itu dan tetap mengikuti upacara seperti biasa",
-            "Tidak ikut upacara kali ini agar tidak berselisih dengannya"
-          ],
-          "kunci": 1,
-          "skor": [
-            1,
-            5,
-            2,
-            4,
-            3
-          ],
-          "pembahasan": "Anti radikalisme: setia pada negara, menolak ajakan anti-NKRI, memakai jalur resmi bila berlanjut."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Kolom komentar media sosial resmi kantor dipenuhi ujaran kebencian yang memprovokasi antar kelompok. Anda sebagai pengelola …",
-          "pilihan": [
-            "Menghapus komentar yang melanggar dan memantau perkembangannya",
-            "Membalas komentar itu dengan nada yang sama kerasnya",
-            "Membiarkannya karena itu kebebasan berpendapat",
-            "Menyembunyikan komentar ujaran kebencian sesuai pedoman, memposting klarifikasi yang menyejukkan, dan melaporkan akun provokator ke platform",
-            "Menutup kolom komentar sementara sampai suasana reda"
-          ],
-          "kunci": 3,
-          "skor": [
-            4,
-            1,
-            2,
-            5,
-            3
-          ],
-          "pembahasan": "Anti radikalisme: meredam provokasi di ruang publik resmi tanpa ikut terpancing."
-        },
-        {
-          "subtes": "TKP",
-          "pertanyaan": "Anda menemukan selebaran tanpa identitas di ruang tunggu kantor yang berisi ajakan kekerasan terhadap kelompok tertentu. Anda …",
-          "pilihan": [
-            "Mengumpulkan dan membuang selebaran itu agar tidak dibaca warga",
-            "Memotret dan menyebarkannya ke media sosial agar viral",
-            "Memberi tahu petugas keamanan tentang temuan itu",
-            "Membiarkannya karena bukan Anda yang menaruhnya",
-            "Mengamankan selebaran itu, melaporkannya ke atasan dan petugas keamanan untuk ditindaklanjuti, serta memastikan tidak ada salinan lain beredar"
+            "Menghindari komunikasi langsung dan meminta semua keputusan melalui atasan.",
+            "Mengadakan pertemuan untuk mengenal proses kerja mitra dan bertukar kebutuhan.",
+            "Mempelajari pola kerja mitra dari dokumen yang tersedia.",
+            "Menuntut mitra mengikuti seluruh proses tim Anda tanpa dialog.",
+            "Menyepakati tujuan, pembagian peran, dan mekanisme komunikasi bersama mitra sebelum pekerjaan berjalan."
           ],
           "kunci": 4,
           "skor": [
-            4,
             1,
+            4,
             3,
             2,
             5
           ],
-          "pembahasan": "Anti radikalisme: menghentikan penyebaran ajakan kekerasan dan melaporkannya lewat jalur resmi."
+          "pembahasan": "Opsi E (5) paling tepat. Kejelasan peran dan komunikasi dua arah membangun kemitraan yang produktif. Opsi B (4) menunjukkan respons yang baik tetapi kurang menyeluruh; C (3) masih terbatas; D (2) memiliki kelemahan penting; A (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Rekan Anda mulai mengisolasi diri dan dalam obrolan beberapa kali memuji pelaku terorisme. Anda …",
+          "pertanyaan": "Dua unit membutuhkan fasilitas rapat pada waktu yang sama. Keduanya memiliki kepentingan mendesak. Sikap Anda adalah...",
           "pilihan": [
-            "Menegurnya bahwa memuji terorisme adalah hal yang salah dan berbahaya",
-            "Tidak ikut membenarkan, mengajaknya berdiskusi secara santun, dan menyampaikan kekhawatiran ini ke atasan atau pihak berwenang agar mendapat pembinaan",
-            "Diam saja karena itu urusan pribadinya",
-            "Menjauhinya agar tidak ikut terbawa pengaruhnya",
-            "Ikut mendengarkan dan menyetujui pandangannya agar tetap akrab"
+            "Menggunakan fasilitas terlebih dahulu tanpa memberi kabar.",
+            "Meminta pengelola fasilitas menentukan jadwal tanpa memberikan konteks kebutuhan.",
+            "Mengklarifikasi kebutuhan, menawarkan alternatif waktu atau ruang, dan menyepakati prioritas bersama.",
+            "Menghubungi unit lain untuk menyesuaikan jadwal penggunaan fasilitas.",
+            "Mempertahankan pemesanan sendiri tanpa membuka diskusi."
           ],
-          "kunci": 1,
+          "kunci": 2,
           "skor": [
-            4,
-            5,
-            2,
+            1,
             3,
-            1
+            5,
+            4,
+            2
           ],
-          "pembahasan": "Anti radikalisme: peduli pada tanda radikalisasi rekan dan melaporkannya untuk pembinaan."
+          "pembahasan": "Opsi C (5) paling tepat. Kolaborasi menuntut solusi yang mempertimbangkan kebutuhan kedua pihak. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; E (2) memiliki kelemahan penting; A (1) paling tidak sesuai dengan kompetensi yang diuji."
         },
         {
           "subtes": "TKP",
-          "pertanyaan": "Dalam diskusi publik yang Anda moderatori, pembicara mulai menghasut kebencian terhadap kelompok agama tertentu. Anda …",
+          "pertanyaan": "Seorang rekan memiliki pengetahuan yang diperlukan tim, tetapi sedang menangani tugas penting lain. Sikap Anda adalah...",
           "pilihan": [
-            "Menghentikan hasutan itu dengan tegas dan santun, mengembalikan diskusi ke tema, dan menegaskan acara menjunjung toleransi",
-            "Membiarkan pembicara selesai lalu menutup acara lebih cepat",
-            "Mengingatkan pembicara agar tidak menyinggung kelompok mana pun",
-            "Membiarkannya karena peserta tampak menikmati",
-            "Ikut menimpali hasutan itu agar suasana makin hidup"
+            "Meminta atasan mewajibkan rekan membantu tanpa menilai bebannya.",
+            "Menghubunginya setiap kali ada pertanyaan kecil.",
+            "Mengatur waktu singkat yang disepakati, menyiapkan pertanyaan, dan mendokumentasikan pengetahuan untuk tim.",
+            "Mengambil dokumen pribadinya tanpa izin.",
+            "Meminta rekan membagikan materi yang sudah tersedia saat ia senggang."
           ],
-          "kunci": 0,
+          "kunci": 2,
           "skor": [
-            5,
-            3,
-            4,
             2,
+            3,
+            5,
+            1,
+            4
+          ],
+          "pembahasan": "Opsi C (5) paling tepat. Menghargai waktu dan membangun dokumentasi membuat transfer pengetahuan berkelanjutan. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; A (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Mitra eksternal menawarkan bantuan dalam kegiatan sosial, tetapi bentuk bantuannya tidak sesuai kebutuhan penerima. Sikap Anda adalah...",
+          "pilihan": [
+            "Menerima bantuan sambil mencari tempat penyaluran yang tepat.",
+            "Menolak bantuan tanpa menjelaskan alasan kepada mitra.",
+            "Mendiskusikan kebutuhan penerima, menjelaskan kesenjangan, dan menyepakati bentuk kontribusi yang lebih sesuai.",
+            "Menerima semua bantuan demi menjaga hubungan meski membebani penerima.",
+            "Meminta mitra mempertimbangkan kembali jenis bantuan yang tersedia."
+          ],
+          "kunci": 2,
+          "skor": [
+            3,
+            2,
+            5,
+            1,
+            4
+          ],
+          "pembahasan": "Opsi C (5) paling tepat. Kemitraan yang baik berorientasi manfaat, transparansi, dan penyesuaian bersama. Opsi E (4) menunjukkan respons yang baik tetapi kurang menyeluruh; A (3) masih terbatas; B (2) memiliki kelemahan penting; D (1) paling tidak sesuai dengan kompetensi yang diuji."
+        },
+        {
+          "subtes": "TKP",
+          "pertanyaan": "Setelah proyek selesai, Anda mengetahui mitra masih membutuhkan informasi hasil evaluasi untuk proyek berikutnya. Sikap Anda adalah...",
+          "pilihan": [
+            "Mengabaikan permintaan karena proyek telah selesai.",
+            "Menjawab pertanyaan mitra hanya ketika dihubungi.",
+            "Menyampaikan ringkasan yang diizinkan, meminta masukan, dan menyepakati tindak lanjut jika dibutuhkan.",
+            "Mengirim laporan resmi yang dapat dibagikan kepada mitra.",
+            "Menyampaikan seluruh data internal tanpa memeriksa izin."
+          ],
+          "kunci": 2,
+          "skor": [
+            2,
+            3,
+            5,
+            4,
             1
           ],
-          "pembahasan": "Anti radikalisme: berani menghentikan hasutan kebencian di forum publik yang Anda pimpin."
+          "pembahasan": "Opsi C (5) paling tepat. Hubungan kerja dibangun melalui tindak lanjut yang bertanggung jawab dan pertukaran informasi yang sah. Opsi D (4) menunjukkan respons yang baik tetapi kurang menyeluruh; B (3) masih terbatas; A (2) memiliki kelemahan penting; E (1) paling tidak sesuai dengan kompetensi yang diuji."
         }
       ]
     }
@@ -6086,13 +6143,13 @@
     {
       "nomor": 2,
       "judul": "Try Out SKD #2",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 3,
       "judul": "Try Out SKD #3",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
@@ -6106,6 +6163,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "sMNc4XukcgnG4ZGdXFE9l36HgVwPJj+vM4Z0E5V8cwETVs4bCPE48cOng802wootcAEhe0RbkkP58Dw5TWvTDQ=="
+    "sig": "VzkS8Ly/MVrBYfAoVIHKgUX9MSun0lO2J4iMtRJSNYV832Wa/IhHB6jxZqF7lbKih5bWFMW5AsgHIe4ac/deDw=="
   }
 }
