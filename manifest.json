@@ -1,9 +1,9 @@
 {
-  "versi": 8,
+  "versi": 9,
   "konten_versi": {
     "materi": 3,
     "latihan": 2,
-    "tryout1": 3
+    "tryout1": 4
   },
   "pendaftar": {
     "tanggal": "21 Desember 2026 pukul 08.00 WIB",
@@ -163,7 +163,7 @@
       {
         "nama": "Pendaftaran",
         "mulai": "2026-11-27",
-        "selesai": "2026-12-21",
+        "selesai": "2026-12-27",
         "catatan": "",
         "fokus": false
       },
@@ -3889,7 +3889,7 @@
       "nomor": 1,
       "judul": "Try Out SKD #1",
       "gratis": true,
-      "versi_paket": 3,
+      "versi_paket": 4,
       "soal": [
         {
           "subtes": "TWK",
@@ -4713,7 +4713,7 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Perhatikan tabel berikut. Setiap penambahan nomor urut menaikkan nilai dengan selisih tetap.\nNilai pada urutan ke-16 adalah...\nTabel: Urutan | Nilai; 2 | 14; 5 | 29; 8 | 44; 16 | ?.",
+          "pertanyaan": "Perhatikan tabel berikut. Setiap penambahan nomor urut menaikkan nilai dengan selisih tetap.\nNilai pada urutan ke-16 adalah...",
           "pilihan": [
             "94",
             "79",
@@ -4729,7 +4729,29 @@
             0,
             0
           ],
-          "pembahasan": "Selisih nilai tiap satu nomor adalah 5. Rumus nilai = 5n + 4. Untuk n = 16, nilainya 84."
+          "pembahasan": "Selisih nilai tiap satu nomor adalah 5. Rumus nilai = 5n + 4. Untuk n = 16, nilainya 84.",
+          "tabel": [
+            [
+              "Urutan",
+              "Nilai"
+            ],
+            [
+              "2",
+              "14"
+            ],
+            [
+              "5",
+              "29"
+            ],
+            [
+              "8",
+              "44"
+            ],
+            [
+              "16",
+              "?"
+            ]
+          ]
         },
         {
           "subtes": "TIU",
@@ -4753,7 +4775,7 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Tabel berikut mengikuti aturan yang sama pada setiap kolom. Tentukan nilai yang menggantikan tanda tanya.\nTabel: 8 | 12 | 20; 3 | 7 | 9; 19 | 31 | ?.",
+          "pertanyaan": "Tabel berikut mengikuti aturan yang sama pada setiap kolom. Tentukan nilai yang menggantikan tanda tanya.",
           "pilihan": [
             "48",
             "46",
@@ -4769,7 +4791,24 @@
             0,
             5
           ],
-          "pembahasan": "Baris ketiga = 2 × baris pertama + baris kedua. Maka 2 × 20 + 9 = 49."
+          "pembahasan": "Baris ketiga = 2 × baris pertama + baris kedua. Maka 2 × 20 + 9 = 49.",
+          "tabel": [
+            [
+              "8",
+              "12",
+              "20"
+            ],
+            [
+              "3",
+              "7",
+              "9"
+            ],
+            [
+              "19",
+              "31",
+              "?"
+            ]
+          ]
         },
         {
           "subtes": "TIU",
@@ -4873,7 +4912,7 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Perhatikan tabel. Berapakah total anggaran kedua kegiatan?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Anggaran publikasi Rp1.800.000.\n(2) Anggaran logistik Rp2.400.000 dan 4/3 dari anggaran publikasi.\nTabel: Kegiatan | Anggaran; Publikasi | P; Logistik | L.",
+          "pertanyaan": "Perhatikan tabel. Berapakah total anggaran kedua kegiatan?\nPilihlah kecukupan informasi untuk menjawab pertanyaan, bukan sekadar menghitung nilainya.\n(1) Anggaran publikasi Rp1.800.000.\n(2) Anggaran logistik Rp2.400.000 dan 4/3 dari anggaran publikasi.",
           "pilihan": [
             "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
             "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
@@ -4889,7 +4928,21 @@
             0,
             0
           ],
-          "pembahasan": "(1) hanya anggaran publikasi. (2) publikasi = 2.400.000 × 3/4 = 1.800.000; total = Rp4.200.000. Hanya (2) cukup."
+          "pembahasan": "(1) hanya anggaran publikasi. (2) publikasi = 2.400.000 × 3/4 = 1.800.000; total = Rp4.200.000. Hanya (2) cukup.",
+          "tabel": [
+            [
+              "Kegiatan",
+              "Anggaran"
+            ],
+            [
+              "Publikasi",
+              "P"
+            ],
+            [
+              "Logistik",
+              "L"
+            ]
+          ]
         },
         {
           "subtes": "TIU",
@@ -6554,13 +6607,13 @@
     {
       "nomor": 2,
       "judul": "Try Out SKD #2",
-      "versi_paket": 3,
+      "versi_paket": 4,
       "jumlah_soal": 110
     },
     {
       "nomor": 3,
       "judul": "Try Out SKD #3",
-      "versi_paket": 3,
+      "versi_paket": 4,
       "jumlah_soal": 110
     },
     {
@@ -6574,6 +6627,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "a/JjcTpJUjz54hhee5yxZmMoblVS15IbrDYowDPA2JA968Opde+YOU6OX14FbQUkur5+sinPJy1xJ8/pJ5qwAQ=="
+    "sig": "hn0nrU6MDFW1PNkwtVgNRMU835uq2RRdMz/VTzjXF9lEPPYpyY0dg5+ejZZDx7DczuSgxs3naQNmwQffsFLeCQ=="
   }
 }
