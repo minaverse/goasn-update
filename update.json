@@ -1,12 +1,12 @@
 {
   "versionCode": 17,
   "versionName": "0.7.1-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.0-beta/goasn-0.7.1-beta.apk",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.1-beta/goasn-0.7.1-beta.apk",
   "catatan": "GoASN 0.7.1-beta: fix unduh Materi & Latihan SKB Pranata Humas, Rincian Akses Gratis/SKD Premium/SKB, copy Paket Premium SKD.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "TZWjHTwJZD+xvLzDHoF+KyfqjF9oTcRx1F4QoW5EGCh+sEyeZB6xDFhw4U4DpgBz0w01ArqVdU6SVEc5WZPdAA=="
+    "sig": "yn7DlB/Uqy2rUj2MIuEAIapqx5eOYV/4yxOfw333Zxi+tXRHgUpjpxVMSKSGCy4FbTNEmUUlUIYPD6UfheGXDA=="
   }
 }
