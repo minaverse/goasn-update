@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "0.6.9-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.6.9-beta/goasn-0.6.9-beta.apk",
-  "catatan": "GoASN 0.6.9-beta: ikon SKD/SKB dibedakan, label PG 311 tidak lagi bertabrakan, tombol Beli Paket Lain, premium akses 10 paket Try Out kisi-kisi terbaru.",
+  "versionCode": 16,
+  "versionName": "0.7.0-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.0-beta/goasn-0.7.0-beta.apk",
+  "catatan": "GoASN 0.7.0-beta: multi-lisensi SKD + SKB, aktivasi kunci langsung di laman Lisensi, bundle SKB Pranata Humas Ahli Pertama, tombol Beli Paket Premium/Lain.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "LwHteAbdVbPjn44s25gEe/k+9/NPLCqJ5cunamrQPBtqoFgkM7hi5NLxlStnJaUM5oX5YFMYIXsmrbhNA5NWAw=="
+    "sig": "aduK225MfHsPpnuvwNpmuRvjyAOzoqgDS2Ae/dnl1VUdC3AAFvLJCrYafJPrL4lxqJGI8o0Z1AG/MBqSXVTBDw=="
   }
 }
