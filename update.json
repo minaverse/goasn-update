@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "0.7.1-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.1-beta/goasn-0.7.1-beta.apk",
-  "catatan": "GoASN 0.7.1-beta: fix unduh Materi & Latihan SKB Pranata Humas, Rincian Akses Gratis/SKD Premium/SKB, copy Paket Premium SKD.",
+  "versionCode": 18,
+  "versionName": "0.7.2-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.2-beta/goasn-0.7.2-beta.apk",
+  "catatan": "GoASN 0.7.2-beta: Try Out SKB Pranata Humas 3 paket (100 soal, 90 menit) untuk pemegang lisensi SKB.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "yn7DlB/Uqy2rUj2MIuEAIapqx5eOYV/4yxOfw333Zxi+tXRHgUpjpxVMSKSGCy4FbTNEmUUlUIYPD6UfheGXDA=="
+    "sig": "qjxt6pxchPI+TnnE2LfcOqCpTVehaCb5JFR8/xJ6kqA99+91xAAjk5RcW4ze+ffNdPptlsHgDQe1R+Y328cFAg=="
   }
 }
