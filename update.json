@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "0.7.4-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.4-beta/goasn-0.7.4-beta.apk",
-  "catatan": "GoASN 0.7.4-beta: riwayat Pengerjaan ke-1, ke-2, dst (10 terakhir) di Try Out SKD & SKB, ketuk untuk statistik pengerjaan dan pembahasan.",
+  "versionCode": 21,
+  "versionName": "0.7.5-beta",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.5-beta/goasn-0.7.5-beta.apk",
+  "catatan": "GoASN 0.7.5-beta: figural lebih variatif, Petunjuk Pengerjaan, riwayat tampil 3 terbaru.",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "k7qE/K4xJCpOn0WluZBpz+OfSUk5M5ntIENGSfQJ2TvmonnzqHsvN+NvnpDz7lluoYHQx3pK+eUQ3LNS/Is0Aw=="
+    "sig": "F2aPVFSAw8GjPw5/WXe+CRFdgbDG8sx6a9QyHIVCrI5fwTxmLU9AsQ8+a5COcEjMA3MPfO0O6oaftiMuQt/gAA=="
   }
 }
