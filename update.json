@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.12-beta: live update konten saat kembali ke foreground dan tarik refresh.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.12-beta/goasn-0.7.12-beta.apk",
-  "versionCode": 28,
-  "versionName": "0.7.12-beta",
+  "catatan": "GoASN 0.7.13-beta: indikator tarik refresh rapi dan cepat, tombol dialog simetris.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.13-beta/goasn-0.7.13-beta.apk",
+  "versionCode": 29,
+  "versionName": "0.7.13-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "ZEIpdFPvm0uv6K3Cz161ONXUEsTXFySAcsmp2Y4+2i8BIsHtqmk1ECg/c2nKuISeR0dCj9URPKvjUDBnKVMNCA=="
+    "sig": "cXsST0yL4KXs+SZa9HIuGRt1nt68u6tM2j2U4sp1PB0Zl+XtJWRJdTHvB3JMrjUSQoNp3O2MmuDo8P+4Yaj/DQ=="
   }
 }
