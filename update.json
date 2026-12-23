@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.11-beta: perbaikan crash splash saat pertama dibuka setelah update.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.11-beta/goasn-0.7.11-beta.apk",
-  "versionCode": 27,
-  "versionName": "0.7.11-beta",
+  "catatan": "GoASN 0.7.12-beta: live update konten saat kembali ke foreground dan tarik refresh.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.12-beta/goasn-0.7.12-beta.apk",
+  "versionCode": 28,
+  "versionName": "0.7.12-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "oHdsOhwUipYfKfYyYxH+44FfFiKjxr2La+fsUoNA6xQudLncX7j64sTECixoGbDmBOU3Co4rmUNwNvU8kO2QCg=="
+    "sig": "ZEIpdFPvm0uv6K3Cz161ONXUEsTXFySAcsmp2Y4+2i8BIsHtqmk1ECg/c2nKuISeR0dCj9URPKvjUDBnKVMNCA=="
   }
 }
