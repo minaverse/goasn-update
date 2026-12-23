@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "0.7.5-beta",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.5-beta/goasn-0.7.5-beta.apk",
-  "catatan": "GoASN 0.7.5-beta: figural lebih variatif, Petunjuk Pengerjaan, riwayat tampil 3 terbaru.",
+  "catatan": "GoASN 0.7.6-beta: statistik Home bisa digeser antara SKD dan SKB, label jabatan Pranata Humas.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.6-beta/goasn-0.7.6-beta.apk",
+  "versionCode": 22,
+  "versionName": "0.7.6-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "F2aPVFSAw8GjPw5/WXe+CRFdgbDG8sx6a9QyHIVCrI5fwTxmLU9AsQ8+a5COcEjMA3MPfO0O6oaftiMuQt/gAA=="
+    "sig": "tJO23iBZxdjlXq8zrZ7MHdIxFxqeaLBnZZZ4V8eDBHpHjSHUmLDJq+d76tvBQxQAnZhmOiBCuvfbrJ9qdUe4DQ=="
   }
 }
