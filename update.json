@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.8-beta: pill SKD/SKB, pencarian jabatan, teks lebih ringkas.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.8-beta/goasn-0.7.8-beta.apk",
-  "versionCode": 24,
-  "versionName": "0.7.8-beta",
+  "catatan": "GoASN 0.7.9-beta: pilihan SKD/SKB grid menyamping, transisi pill lebih halus, dropdown Passing Grade baru.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.9-beta/goasn-0.7.9-beta.apk",
+  "versionCode": 25,
+  "versionName": "0.7.9-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "Y93eFiHFlZDYEOBywqXWBSDC+GQ1EOlyEjKU9jVwcXmrWJ8N/MCBjUW/yNDmj7EoWIFwxLiX09FaOeINvJsLAA=="
+    "sig": "rKyoVzjhNkmS14n8QHjiMTvxMT4uAVa+gVjXjwmT5KPPct8eAqPZDkHu1ytdC701qH072t0tenP1tKjS282ICQ=="
   }
 }
