@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.7-beta: katalog jabatan SKB dinamis, nambah jabatan tanpa update aplikasi.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.7-beta/goasn-0.7.7-beta.apk",
-  "versionCode": 23,
-  "versionName": "0.7.7-beta",
+  "catatan": "GoASN 0.7.8-beta: pill SKD/SKB, pencarian jabatan, teks lebih ringkas.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.8-beta/goasn-0.7.8-beta.apk",
+  "versionCode": 24,
+  "versionName": "0.7.8-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "UVqkU3GnzMPkxFKkTYO3hAlGzfkkeNGATHw+Xzn7aN3yrEy+FN7Nn+NgUFgmvIM6IrLAl/xiTlY1gdBwntabCg=="
+    "sig": "Y93eFiHFlZDYEOBywqXWBSDC+GQ1EOlyEjKU9jVwcXmrWJ8N/MCBjUW/yNDmj7EoWIFwxLiX09FaOeINvJsLAA=="
   }
 }
