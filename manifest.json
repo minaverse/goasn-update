@@ -1,5 +1,5 @@
 {
-  "versi": 14,
+  "versi": 15,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
@@ -6629,10 +6629,133 @@
       "jumlah_soal": 110
     }
   ],
+  "katalog_skb": [
+    {
+      "kode": "pranata-humas-ahli-pertama",
+      "nama": "Pranata Humas",
+      "ringkas": "Materi dan latihan SKB kehumasan: kemampuan umum dan khusus humas pemerintah.",
+      "jumlah_tryout": 3,
+      "topik": [
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Ruang Lingkup Humas"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Etika Kehumasan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Manajemen Isu"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Manajemen Komunikasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Karakteristik Media"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Media Baru"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Komunikasi Massa"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Publisitas"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Penulisan Kehumasan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Kegiatan-Kegiatan Humas"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Komunikasi Organisasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Komunikasi Interpersonal"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Teori Komunikasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Model Komunikasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Metode Penelitian Komunikasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Audit Komunikasi"
+        }
+      ],
+      "rumpun": [
+        {
+          "label": "Kemampuan Umum",
+          "topik": [
+            "Ruang Lingkup Humas",
+            "Etika Kehumasan"
+          ]
+        },
+        {
+          "label": "Kemampuan Khusus",
+          "topik": [
+            "Manajemen Isu",
+            "Manajemen Komunikasi",
+            "Karakteristik Media",
+            "Media Baru",
+            "Komunikasi Massa",
+            "Publisitas",
+            "Penulisan Kehumasan",
+            "Kegiatan-Kegiatan Humas",
+            "Komunikasi Organisasi",
+            "Komunikasi Interpersonal",
+            "Teori Komunikasi",
+            "Model Komunikasi",
+            "Metode Penelitian Komunikasi",
+            "Audit Komunikasi"
+          ]
+        },
+        {
+          "label": "Komunikasi Visual & Fotografi",
+          "topik": [
+            "Komunikasi Visual",
+            "Fotografi"
+          ]
+        },
+        {
+          "label": "UU Keterbukaan Informasi Publik",
+          "mengandung": [
+            "uu no. 14",
+            "keterbukaan informasi",
+            "tentang kip"
+          ]
+        },
+        {
+          "label": "JF Pranata Humas",
+          "mengandung": [
+            "permenpan"
+          ]
+        }
+      ]
+    }
+  ],
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "xiB+g2FRc3+dBtORYRkzMqZI/+fgflfvMBXuDZwQsSxxu3yPUWbSIdrGjHlKwUtysMGllpVgtgTQ9eDtmWExDw=="
+    "sig": "uJPBnZp8wnP8Z27XeyU0lFK14m6yCOVIhH3hwyZLjIVwJNsHjNiVbaPM8rnqL8dXVui7QJP0E7f3buPMFAqzDQ=="
   }
 }
