@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.15-beta: tab statistik Home mulus, Cek Formasi langsung terbuka.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.15-beta/goasn-0.7.15-beta.apk",
-  "versionCode": 31,
-  "versionName": "0.7.15-beta",
+  "catatan": "GoASN 0.7.16-beta: animasi tile Home lebih smooth dan sinkron.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.16-beta/goasn-0.7.16-beta.apk",
+  "versionCode": 32,
+  "versionName": "0.7.16-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "mSd1xACEFaz2Pvukybz2XfHvd64wcptl+PshFPoAU0o2Tig8huVNuIVl2X/474yLkSpOx0VXV8Q6T7R/4sJQAQ=="
+    "sig": "zQLuZ8sAnimXqwSFUcmG/aGAmN0lWX0ka/t21FeJhXQ+Z6f+sWC6dIo+zTZqF6eUziZUAd7gfzHG1H/0+KDKAg=="
   }
 }
