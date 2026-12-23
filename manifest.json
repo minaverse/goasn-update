@@ -1,9 +1,9 @@
 {
-  "versi": 17,
+  "versi": 18,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
-    "tryout1": 6
+    "tryout1": 7
   },
   "pendaftar": {
     "tanggal": "22 Desember 2026 pukul 10.00 WIB",
@@ -3889,7 +3889,7 @@
       "nomor": 1,
       "judul": "Try Out SKD #1",
       "gratis": true,
-      "versi_paket": 6,
+      "versi_paket": 7,
       "soal": [
         {
           "subtes": "TWK",
@@ -4613,13 +4613,13 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Tukang jahit mengukur kain sebelum memotong pola. Hubungan yang paling serupa adalah...",
+          "pertanyaan": "Sebuah instansi mengamati empat unit kerja yang menerapkan sistem pengarsipan digital. Waktu pencarian dokumen sebelum dan sesudah digitalisasi: unit A 18 menit menjadi 7 menit; unit B 25 menit menjadi 10 menit; unit C 20 menit menjadi 8 menit; unit D 30 menit menjadi 12 menit. Berdasarkan data tersebut, kesimpulan paling rasional adalah ...",
           "pilihan": [
-            "Nelayan memperbaiki jaring setelah pulang.",
-            "Koki menyajikan makanan setelah memasak.",
-            "Petugas mengarsipkan berkas setelah rapat.",
-            "Penjahit mencuci kain setelah menjahit.",
-            "Tukang kayu mengukur papan sebelum memotongnya."
+            "Seluruh instansi yang melakukan digitalisasi akan mengalami peningkatan produktivitas sebesar 60%.",
+            "Digitalisasi merupakan satu-satunya faktor yang mempengaruhi kecepatan pencarian dokumen.",
+            "Unit kerja dengan jumlah dokumen lebih banyak pasti mendapatkan penghematan waktu lebih besar.",
+            "Digitalisasi selalu mengurangi waktu pencarian dokumen sebesar 60%.",
+            "Pada empat unit yang diamati, waktu pencarian dokumen berkurang sekitar 60% setelah digitalisasi."
           ],
           "kunci": 4,
           "skor": [
@@ -4629,7 +4629,7 @@
             0,
             5
           ],
-          "pembahasan": "Pengukuran mendahului pemotongan untuk menentukan ukuran yang tepat."
+          "pembahasan": "Jawaban E tepat. Penurunannya sekitar 61% pada unit A dan 60% pada tiga unit lain. Kesimpulan harus dibatasi pada unit yang diamati, bukan digeneralisasikan ke semua instansi."
         },
         {
           "subtes": "TIU",
@@ -4986,13 +4986,13 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Sebuah mesin memproses 1440 label dalam 8 menit. Jika laju tetap, berapa label yang diproses dalam 20 menit?",
+          "pertanyaan": "Sebuah proyek dapat diselesaikan oleh 12 pekerja dalam 20 hari. Setelah bekerja 5 hari, proyek harus diselesaikan dalam 10 hari berikutnya. Jika kemampuan setiap pekerja sama dan produktivitas tetap, berapa tambahan pekerja yang diperlukan?",
           "pilihan": [
-            "3750",
-            "3450",
-            "3900",
-            "3300",
-            "3600"
+            "8 orang",
+            "4 orang",
+            "12 orang",
+            "10 orang",
+            "6 orang"
           ],
           "kunci": 4,
           "skor": [
@@ -5002,7 +5002,7 @@
             0,
             5
           ],
-          "pembahasan": "Laju = 1440 ÷ 8 = 180 per satuan waktu. Jumlah = 180 × 20 = 3600."
+          "pembahasan": "Jawaban E tepat. Total pekerjaan 12×20=240 satuan; selesai 12×5=60; sisa 180 dalam 10 hari membutuhkan 18 pekerja, jadi tambahan 18−12=6 orang."
         },
         {
           "subtes": "TIU",
@@ -5046,13 +5046,13 @@
         },
         {
           "subtes": "TIU",
-          "pertanyaan": "Lima berkas P, Q, R, S, T memiliki status Selesai, Revisi, atau Tunda. Status P dan S sama-sama Selesai; Q berstatus Revisi; R berstatus Tunda; T memiliki status sama dengan Q. Susunan yang memenuhi seluruh ketentuan adalah...",
+          "pertanyaan": "Lima kegiatan P, Q, R, S, dan T dilaksanakan pada hari Senin sampai Jumat, masing-masing satu hari berbeda. P dilaksanakan pada hari Rabu. Q dilaksanakan sebelum P. R dilaksanakan setelah S. T dilaksanakan pada hari Jumat. S tidak dilaksanakan pada hari Senin. Kegiatan yang dilaksanakan pada hari Senin adalah ...",
           "pilihan": [
-            "P: Selesai; Q: Revisi; R: Tunda; S: Selesai; T: Revisi",
-            "P: Selesai; Q: Revisi; R: Tunda; S: Selesai; T: Tunda",
-            "P: Selesai; Q: Revisi; R: Selesai; S: Selesai; T: Revisi",
-            "P: Tunda; Q: Selesai; R: Revisi; S: Tunda; T: Selesai",
-            "P: Revisi; Q: Revisi; R: Tunda; S: Tunda; T: Revisi"
+            "Q",
+            "P",
+            "S",
+            "R",
+            "T"
           ],
           "kunci": 0,
           "skor": [
@@ -5062,7 +5062,7 @@
             0,
             0
           ],
-          "pembahasan": "Dari ketentuan langsung diperoleh P dan S = Selesai, Q dan T = Revisi, serta R = Tunda."
+          "pembahasan": "Jawaban A tepat. P=Rabu dan T=Jumat menyisakan Senin, Selasa, Kamis untuk Q, R, S. Q sebelum Rabu; jika Q=Selasa maka S dan R menempati Senin/Kamis dengan S bukan Senin, sehingga R sebelum S, bertentangan. Jadi Q=Senin (susunan Q, S, P, R, T)."
         },
         {
           "subtes": "TIU",
@@ -6607,55 +6607,55 @@
     {
       "nomor": 2,
       "judul": "Try Out SKD #2",
-      "versi_paket": 6,
+      "versi_paket": 7,
       "jumlah_soal": 110
     },
     {
       "nomor": 3,
       "judul": "Try Out SKD #3",
-      "versi_paket": 6,
+      "versi_paket": 7,
       "jumlah_soal": 110
     },
     {
       "nomor": 4,
       "judul": "Try Out SKD #4",
-      "versi_paket": 6,
+      "versi_paket": 7,
       "jumlah_soal": 110
     },
     {
       "nomor": 5,
       "judul": "Try Out SKD #5",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 6,
       "judul": "Try Out SKD #6",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 7,
       "judul": "Try Out SKD #7",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 8,
       "judul": "Try Out SKD #8",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 9,
       "judul": "Try Out SKD #9",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     },
     {
       "nomor": 10,
       "judul": "Try Out SKD #10",
-      "versi_paket": 1,
+      "versi_paket": 2,
       "jumlah_soal": 110
     }
   ],
@@ -6786,6 +6786,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "lwrsFA6bzgo/TvHFbADaD/D94E1+HAF2Fop+341wnwuctwCWf7HUCjD4Tdbv8wBp8rsM4bz5aJk1DJySL5/nAQ=="
+    "sig": "HvVjRTNV/rEY0nid2VAmJu3KBz+79KYKPBNCqgzB1QEcnQ4GbCVtYzJD7Tq6MXZBJVR90l4xNtxxEx53k371Dw=="
   }
 }
