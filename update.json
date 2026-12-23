@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.13-beta: indikator tarik refresh rapi dan cepat, tombol dialog simetris.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.13-beta/goasn-0.7.13-beta.apk",
-  "versionCode": 29,
-  "versionName": "0.7.13-beta",
+  "catatan": "GoASN 0.7.14-beta: spinner tarik refresh gaya Chrome yang mulus.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.14-beta/goasn-0.7.14-beta.apk",
+  "versionCode": 30,
+  "versionName": "0.7.14-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "cXsST0yL4KXs+SZa9HIuGRt1nt68u6tM2j2U4sp1PB0Zl+XtJWRJdTHvB3JMrjUSQoNp3O2MmuDo8P+4Yaj/DQ=="
+    "sig": "zaBOykgtEIwcywRSXOB3MDSBCkacMTxM5+X9OGuhz75XOOWaaxT1m5cDeKDSvpdcu3swexpGPe33Sxrc802TCQ=="
   }
 }
