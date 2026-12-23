@@ -1,12 +1,12 @@
 {
-  "catatan": "GoASN 0.7.6-beta: statistik Home bisa digeser antara SKD dan SKB, label jabatan Pranata Humas.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.6-beta/goasn-0.7.6-beta.apk",
-  "versionCode": 22,
-  "versionName": "0.7.6-beta",
+  "catatan": "GoASN 0.7.7-beta: katalog jabatan SKB dinamis, nambah jabatan tanpa update aplikasi.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.7-beta/goasn-0.7.7-beta.apk",
+  "versionCode": 23,
+  "versionName": "0.7.7-beta",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "tJO23iBZxdjlXq8zrZ7MHdIxFxqeaLBnZZZ4V8eDBHpHjSHUmLDJq+d76tvBQxQAnZhmOiBCuvfbrJ9qdUe4DQ=="
+    "sig": "UVqkU3GnzMPkxFKkTYO3hAlGzfkkeNGATHw+Xzn7aN3yrEy+FN7Nn+NgUFgmvIM6IrLAl/xiTlY1gdBwntabCg=="
   }
 }
