@@ -1,7 +1,7 @@
 {
-  "catatan": "GoASN 0.7.19-beta: perbaikan force close dan Cek Formasi tanpa loading.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.19-beta/goasn-0.7.19-beta.apk",
-  "versionCode": 35,
-  "versionName": "0.7.19-beta",
-  "signature": {"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"Armquvw9B7nhkFJe5oi1RBSK1LoMyNA5j7j/z9aNNT4xIDyzZfS21QaSir8uNcDPGZOmyLY3D3UdhpCiynvkDg=="}
+  "catatan": "GoASN 0.7.21-beta: Cek Formasi dan Cek Pendaftar lebih rapi dan cepat, dropdown melayang, Waktu per Topik bisa diringkas.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.21-beta/goasn-0.7.21-beta.apk",
+  "versionCode": 37,
+  "versionName": "0.7.21-beta",
+  "signature": {"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"nr/6gWVOu+u27u44skRG5DrcrLIudN8ij27IYvSpk6ERVYnb8x00nwPFoptXMjaoBUgkn/D5nqGBvxFwOTe7BA=="}
 }
