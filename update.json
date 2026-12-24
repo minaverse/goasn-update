@@ -1,7 +1,7 @@
 {
-  "catatan": "GoASN 0.7.24-beta: dropdown dan saran autocomplete tepat di bawah kolom saat keyboard muncul, tanpa blank space, saran tertutup saat Detail Formasi dibuka.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.24-beta/goasn-0.7.24-beta.apk",
-  "versionCode": 40,
-  "versionName": "0.7.24-beta",
-  "signature": {"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"vwJ+t5JpAYvn+KtUaRqH2WaFVWLy/jGyEo58o6HRzSyCwfRC4anwzfGFtmuLaOexTK+fhrpLJdOWzci5QE6QBQ=="}
+  "catatan": "GoASN 1.0.0: rilis stable pertama, siap launch publik.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.0.0/goasn-1.0.0.apk",
+  "versionCode": 42,
+  "versionName": "1.0.0",
+  "signature": {"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"GE1aBFsaChvlQ2vMToD4haDwjzqUTqXIBphvbvN+ByWQyO8Qbybk7x3SPEn1H3FCgL+UdPfsLYJ8iKpRCY0GDQ=="}
 }
