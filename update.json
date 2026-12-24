@@ -1,12 +1,1 @@
-{
-  "catatan": "GoASN 0.7.16-beta: animasi tile Home lebih smooth dan sinkron.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.16-beta/goasn-0.7.16-beta.apk",
-  "versionCode": 32,
-  "versionName": "0.7.16-beta",
-  "signature": {
-    "v": 1,
-    "alg": "Ed25519",
-    "kid": "ed25519-67bdd21c63af",
-    "sig": "zQLuZ8sAnimXqwSFUcmG/aGAmN0lWX0ka/t21FeJhXQ+Z6f+sWC6dIo+zTZqF6eUziZUAd7gfzHG1H/0+KDKAg=="
-  }
-}
+{"catatan":"GoASN 0.7.17-beta: Pusat Belajar SKD/SKB, landing statistik dan progres, filter pembahasan, Cek Formasi lebih cepat, dan perbaikan aksesibilitas.","url":"https://github.com/minaverse/goasn-update/releases/download/v0.7.17-beta/goasn-0.7.17-beta.apk","versionCode":33,"versionName":"0.7.17-beta","signature":{"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"Uu/2JbtxeXLKeFKegUPC3t4a+WHzXaHWADpapgB9vA/7E6HMOxrjd4dzul0peY+AUeBd+Yoz5f4P2XjHB/myAA=="}}
