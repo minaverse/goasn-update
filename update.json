@@ -1,1 +1,12 @@
-{"catatan":"GoASN 0.7.17-beta: Pusat Belajar SKD/SKB, landing statistik dan progres, filter pembahasan, Cek Formasi lebih cepat, dan perbaikan aksesibilitas.","url":"https://github.com/minaverse/goasn-update/releases/download/v0.7.17-beta/goasn-0.7.17-beta.apk","versionCode":33,"versionName":"0.7.17-beta","signature":{"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"Uu/2JbtxeXLKeFKegUPC3t4a+WHzXaHWADpapgB9vA/7E6HMOxrjd4dzul0peY+AUeBd+Yoz5f4P2XjHB/myAA=="}}
+{
+  "catatan": "GoASN 0.7.18-beta: detail formasi lengkap, logo instansi, filter lanjutan, dan navigasi materi.",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v0.7.18-beta/goasn-0.7.18-beta.apk",
+  "versionCode": 34,
+  "versionName": "0.7.18-beta",
+  "signature": {
+    "v": 1,
+    "alg": "Ed25519",
+    "kid": "ed25519-67bdd21c63af",
+    "sig": "Yy5ZGHyUSyrm263os2vXU0KA32KRcPb3dzcaH7a9Jv8jbnDxDTz/9AhNbITfCaANlRMXXKNC9xe7dE1jmTdEBw=="
+  }
+}
