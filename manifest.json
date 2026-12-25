@@ -1,12 +1,12 @@
 {
-  "versi": 27,
+  "versi": 28,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
     "tryout1": 8
   },
   "formasi": {
-    "tanggal": "23 Desember 2026",
+    "tanggal": "24 Desember 2026",
     "tanggal_detail": "24 Desember 2026"
   },
   "tautan_beli": {
@@ -74,147 +74,147 @@
     }
   ],
   "pendaftar": {
-    "tanggal": "23 Desember 2026 pukul 17.00 WIB",
+    "tanggal": "24 Desember 2026 pukul 13.15 WIB",
     "sumber": "BKN",
-    "url": "https://www.instagram.com/p/DhScYrgk7pT/",
+    "url": "https://www.instagram.com/p/DhUo0oPE3N9/",
     "items": [
       {
         "instansi": "Kementerian Kehutanan",
         "kuota": 70000,
-        "pelamar": 556099,
-        "submit": 476599
+        "pelamar": 565489,
+        "submit": 485746
       },
       {
         "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
         "kuota": 10629,
-        "pelamar": 457968,
-        "submit": 395703
+        "pelamar": 463989,
+        "submit": 402191
       },
       {
         "instansi": "Badan Pusat Statistik",
         "kuota": 7285,
-        "pelamar": 324543,
-        "submit": 297210
+        "pelamar": 327969,
+        "submit": 301268
       },
       {
         "instansi": "Kementerian Hukum",
         "kuota": 1297,
-        "pelamar": 318644,
-        "submit": 281805
+        "pelamar": 322722,
+        "submit": 286242
       },
       {
         "instansi": "Kementerian Hak Asasi Manusia",
         "kuota": 1000,
-        "pelamar": 227103,
-        "submit": 194924
+        "pelamar": 230740,
+        "submit": 198641
       },
       {
         "instansi": "Kementerian Pertanian",
         "kuota": 2364,
-        "pelamar": 212885,
-        "submit": 189018
+        "pelamar": 215719,
+        "submit": 191936
       },
       {
         "instansi": "Kementerian Pendidikan Dasar dan Menengah",
         "kuota": 3187,
-        "pelamar": 163852,
-        "submit": 135226
+        "pelamar": 165846,
+        "submit": 137333
       },
       {
         "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
         "kuota": 10456,
-        "pelamar": 162436,
-        "submit": 147406
+        "pelamar": 164494,
+        "submit": 149709
       },
       {
         "instansi": "Badan Pengawasan Keuangan dan Pembangunan",
         "kuota": 2007,
-        "pelamar": 145409,
-        "submit": 128333
+        "pelamar": 147180,
+        "submit": 130349
       },
       {
         "instansi": "Badan Gizi Nasional",
         "kuota": 1618,
-        "pelamar": 144614,
-        "submit": 123013
+        "pelamar": 146470,
+        "submit": 125277
       },
       {
         "instansi": "Mahkamah Agung RI",
         "kuota": 4430,
-        "pelamar": 115520,
-        "submit": 93076
+        "pelamar": 116385,
+        "submit": 94542
       },
       {
         "instansi": "Kementerian Kelautan dan Perikanan",
         "kuota": 2132,
-        "pelamar": 106917,
-        "submit": 96116
+        "pelamar": 108118,
+        "submit": 97506
       },
       {
         "instansi": "Kementerian Koperasi",
         "kuota": 986,
-        "pelamar": 106594,
-        "submit": 93060
+        "pelamar": 107892,
+        "submit": 94577
       },
       {
         "instansi": "Kementerian Kesehatan",
         "kuota": 12612,
-        "pelamar": 83353,
-        "submit": 72590
+        "pelamar": 84325,
+        "submit": 73636
       },
       {
         "instansi": "Kementerian Keuangan",
         "kuota": 1915,
-        "pelamar": 82079,
-        "submit": 71794
+        "pelamar": 83158,
+        "submit": 72941
       },
       {
         "instansi": "Badan Pemeriksa Keuangan",
         "kuota": 952,
-        "pelamar": 80918,
-        "submit": 67207
+        "pelamar": 81706,
+        "submit": 68192
       },
       {
         "instansi": "Kementerian Agama",
         "kuota": 5840,
-        "pelamar": 55097,
-        "submit": 51655
+        "pelamar": 55503,
+        "submit": 52142
       },
       {
         "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional",
         "kuota": 1049,
-        "pelamar": 42556,
-        "submit": 37547
+        "pelamar": 42926,
+        "submit": 37973
       },
       {
         "instansi": "Badan Siber dan Sandi Negara",
         "kuota": 200,
-        "pelamar": 27210,
-        "submit": 12950
+        "pelamar": 27446,
+        "submit": 13201
       },
       {
         "instansi": "Kepolisian Negara Republik Indonesia",
         "kuota": 750,
-        "pelamar": 25254,
-        "submit": 19287
+        "pelamar": 25455,
+        "submit": 19635
       },
       {
         "instansi": "Kejaksaan Republik Indonesia",
         "kuota": 1660,
-        "pelamar": 15733,
-        "submit": 13619
+        "pelamar": 15845,
+        "submit": 13790
       },
       {
         "instansi": "Kementerian Luar Negeri",
         "kuota": 285,
-        "pelamar": 14025,
-        "submit": 11806
+        "pelamar": 14145,
+        "submit": 11958
       },
       {
         "instansi": "Badan Intelijen Negara",
         "kuota": 300,
-        "pelamar": 9922,
-        "submit": 5431
+        "pelamar": 10066,
+        "submit": 5563
       }
     ]
   },
@@ -6969,6 +6969,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "tswZehf2msoayQ2KEin2vGR9/ZYDFwx0Hr78EDyj0U4LcMXHIbIf6TPiXZxtmvNZDFOCANvLWoQKDq2N8HQgDg=="
+    "sig": "IjDCiRDlJKy/elDto9lLijq2g2KlIDIuKUENbf+Q1hwDTAjtO0FZhFNjezwrzQMkm9SqfL40FZE1WxPVLYGbAQ=="
   }
 }
