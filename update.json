@@ -1,7 +1,13 @@
 {
-  "catatan": "GoASN 1.0.1: Aktivasi Lisensi paling atas di menu Lisensi.",
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.0.1/goasn-1.0.1.apk",
-  "versionCode": 43,
-  "versionName": "1.0.1",
-  "signature": {"v":1,"alg":"Ed25519","kid":"ed25519-67bdd21c63af","sig":"1Ya55l7qbP0zutM+htVQADcQHdyKS651a0mg5hWBInSu8f9/v78qXOasA0hatJxokBuQH+5B93OAiE5f6UnrCQ=="}
+  "versionCode": 44,
+  "versionName": "1.1.0",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.1.0/goasn-1.1.0.apk",
+  "catatan": "GoASN 1.1.0: Bundle Try Out SKD Mini 2–4, 5–7, dan 8–10 bisa ditumpuk; Premium penuh Paket 2–10 dan lisensi lama tetap sama.",
+  "penting": false,
+  "signature": {
+    "v": 1,
+    "alg": "Ed25519",
+    "kid": "ed25519-67bdd21c63af",
+    "sig": "ZgwdLUiYYYwPY8IpqcvV4syr3MlmIx6Gt41al5FI9lfVD60cBPixBdOq19sXbeFfXz9GKfxGFvCyJDQqGxk/Aw=="
+  }
 }
