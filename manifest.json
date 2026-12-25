@@ -1,5 +1,5 @@
 {
-  "versi": 31,
+  "versi": 32,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
@@ -17,7 +17,8 @@
       "arsiparis": "https://lynk.id/cpnstalk",
       "polisi-kehutanan": "https://lynk.id/cpnstalk",
       "manggala-agni": "https://lynk.id/cpnstalk",
-      "statistisi": "https://lynk.id/cpnstalk"
+      "statistisi": "https://lynk.id/cpnstalk",
+      "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk"
     }
   },
   "katalog_bundle_skd": [
@@ -7270,12 +7271,116 @@
       "jumlah_soal_tryout": 80,
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 400
+    },
+    {
+      "kode": "penelaah-teknis-kebijakan",
+      "nama": "Penelaah Teknis Kebijakan",
+      "ringkas": "Materi dan latihan SKB penelaah teknis kebijakan: kemampuan umum dan khusus analisis kebijakan.",
+      "jumlah_tryout": 3,
+      "topik": [
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Kedudukan dan Peran Penelaah Teknis Kebijakan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Analisis Kebijakan Publik"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Perumusan Masalah dan Pemetaan Pemangku Kepentingan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Penelaahan Opsi Kebijakan dan Rekomendasi"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Pengantar Ilmu Hukum dan Konsensus Kebangsaan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Teori, Filsafat, dan Penafsiran Hukum"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pembentukan Peraturan Perundang-undangan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Telaah dan Evaluasi Regulasi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Administrasi Pemerintahan dan AUPB"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Tata Kelola, Perencanaan, dan Manajemen Risiko"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "ASN, Etika, dan Pengelolaan Kinerja"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Data, Metode Penelitian, dan Literasi Statistik"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Tata Kelola Data dan Pelindungan Data Pribadi"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Monitoring, Evaluasi, dan Pengukuran Hasil"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pelayanan Publik, Keterbukaan Informasi, dan Survei Kepuasan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "SOP, Tata Naskah Dinas, dan Telaahan Staf"
+        }
+      ],
+      "rumpun": [
+        {
+          "label": "Kemampuan Umum",
+          "topik": [
+            "Kedudukan dan Peran Penelaah Teknis Kebijakan",
+            "Pengantar Ilmu Hukum dan Konsensus Kebangsaan",
+            "ASN, Etika, dan Pengelolaan Kinerja"
+          ]
+        },
+        {
+          "label": "Kemampuan Khusus",
+          "topik": [
+            "Analisis Kebijakan Publik",
+            "Perumusan Masalah dan Pemetaan Pemangku Kepentingan",
+            "Penelaahan Opsi Kebijakan dan Rekomendasi",
+            "Teori, Filsafat, dan Penafsiran Hukum",
+            "Pembentukan Peraturan Perundang-undangan",
+            "Telaah dan Evaluasi Regulasi",
+            "Administrasi Pemerintahan dan AUPB",
+            "Tata Kelola, Perencanaan, dan Manajemen Risiko",
+            "Data, Metode Penelitian, dan Literasi Statistik",
+            "Tata Kelola Data dan Pelindungan Data Pribadi",
+            "Monitoring, Evaluasi, dan Pengukuran Hasil",
+            "Pelayanan Publik, Keterbukaan Informasi, dan Survei Kepuasan",
+            "SOP, Tata Naskah Dinas, dan Telaahan Staf"
+          ]
+        }
+      ],
+      "dominan_perhitungan": false,
+      "jumlah_soal_tryout": 100,
+      "durasi_tryout_menit": 90,
+      "skor_maks_tryout": 500
     }
   ],
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "J0EzL4wLKcsIzyCscuxjvjaX6QhMyQfN9Rl//W1UJZLxIRzJguI9W8J0kiBOmDFsqYxRxMhwLQcg4UdKBu6DBg=="
+    "sig": "6zLmLl2R1obNczWU0EMP+D+ljP4hGcFDh5pD+nqq9r/1P9SpjvPVXwDbt7CBiLBtafBB9SNeKw5VppjB6zL/Dg=="
   }
 }
