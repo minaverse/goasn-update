@@ -1,0 +1,13 @@
+{
+  "catatan": "GoASN 1.2.0: Dukungan SKB dominan perhitungan 80 soal skor maks 400, jabatan lain tetap 100 soal skor maks 500.",
+  "penting": false,
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.0/goasn-1.2.0.apk",
+  "versionCode": 45,
+  "versionName": "1.2.0",
+  "signature": {
+    "v": 1,
+    "alg": "Ed25519",
+    "kid": "ed25519-67bdd21c63af",
+    "sig": "Tx+jGS3huuR2QIY5UsV6tK9Pjm9QqrrNP1k1Aikim+K+gWHYlSH6/bhiok0leUninAU9oIR0N5+lQMCXN7oTDg=="
+  }
+}
