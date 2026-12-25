@@ -1,5 +1,5 @@
 {
-  "versi": 25,
+  "versi": 26,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
@@ -17,6 +17,62 @@
       "arsiparis": "https://lynk.id/cpnstalk"
     }
   },
+  "katalog_bundle_skd": [
+    {
+      "id": "skd-full",
+      "label": "SKD Premium",
+      "judul": "Paket Premium SKD",
+      "paket": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "harga": 50000,
+      "tautan_beli": "https://lynk.id/cpnstalk/kmx1wr65mgry/checkout"
+    },
+    {
+      "id": "skd-mini-2-4",
+      "label": "Mini 2–4",
+      "judul": "Paket Mini SKD 2–4",
+      "paket": [
+        2,
+        3,
+        4
+      ],
+      "harga": 20000,
+      "tautan_beli": "https://lynk.id/cpnstalk"
+    },
+    {
+      "id": "skd-mini-5-7",
+      "label": "Mini 5–7",
+      "judul": "Paket Mini SKD 5–7",
+      "paket": [
+        5,
+        6,
+        7
+      ],
+      "harga": 20000,
+      "tautan_beli": "https://lynk.id/cpnstalk"
+    },
+    {
+      "id": "skd-mini-8-10",
+      "label": "Mini 8–10",
+      "judul": "Paket Mini SKD 8–10",
+      "paket": [
+        8,
+        9,
+        10
+      ],
+      "harga": 20000,
+      "tautan_beli": "https://lynk.id/cpnstalk"
+    }
+  ],
   "pendaftar": {
     "tanggal": "23 Desember 2026 pukul 17.00 WIB",
     "sumber": "BKN",
@@ -6913,6 +6969,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "4UPTGFKEH454XeGfdYGMyYayBnZzbwuOgok9++VNQlZ00FE2039PnKj8wTsUZkwuh3khvCrvu6GDp2XH1jeZDw=="
+    "sig": "obSSnAQzA1+xbSjfuw9PcciB4TGCn3T4Ed1wl0fcNJrnozNFUO9UPKeaojcP5wDBMgeNUAqjEujA1gYyysJ0Aw=="
   }
 }
