@@ -1,5 +1,5 @@
 {
-  "versi": 33,
+  "versi": 34,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
@@ -10,15 +10,15 @@
     "tanggal_detail": "24 Desember 2026"
   },
   "tautan_beli": {
-    "skd": "https://lynk.id/cpnstalk",
+    "skd": "https://lynk.id/cpnstalk/kmx1wr65mgry/checkout",
     "umum": "https://lynk.id/cpnstalk",
     "skb": {
-      "pranata-humas-ahli-pertama": "https://lynk.id/cpnstalk",
-      "arsiparis": "https://lynk.id/cpnstalk",
-      "polisi-kehutanan": "https://lynk.id/cpnstalk",
-      "manggala-agni": "https://lynk.id/cpnstalk",
-      "statistisi": "https://lynk.id/cpnstalk",
-      "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk"
+      "pranata-humas-ahli-pertama": "https://lynk.id/cpnstalk/e269geeld14n/checkout",
+      "arsiparis": "https://lynk.id/cpnstalk/jzxpe4d5pzoe/checkout",
+      "polisi-kehutanan": "https://lynk.id/cpnstalk/yjxrkyg4r9kp/checkout",
+      "manggala-agni": "https://lynk.id/cpnstalk/v8xj7qy76ygx/checkout",
+      "statistisi": "https://lynk.id/cpnstalk/7ke98zz5e61q/checkout",
+      "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk/plx3gl2x030z/checkout"
     }
   },
   "katalog_bundle_skd": [
@@ -38,7 +38,7 @@
         10
       ],
       "harga": 50000,
-      "tautan_beli": "https://lynk.id/cpnstalk"
+      "tautan_beli": "https://lynk.id/cpnstalk/kmx1wr65mgry/checkout"
     },
     {
       "id": "skd-mini-2-4",
@@ -50,7 +50,7 @@
         4
       ],
       "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk"
+      "tautan_beli": "https://lynk.id/cpnstalk/xqxdvx04p7v6/checkout"
     },
     {
       "id": "skd-mini-5-7",
@@ -62,7 +62,7 @@
         7
       ],
       "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk"
+      "tautan_beli": "https://lynk.id/cpnstalk/vrxnlx1n3e27/checkout"
     },
     {
       "id": "skd-mini-8-10",
@@ -74,7 +74,7 @@
         10
       ],
       "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk"
+      "tautan_beli": "https://lynk.id/cpnstalk/rvknrkp8r6lm/checkout"
     }
   ],
   "pendaftar": {
@@ -7381,6 +7381,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "0LkZaDimbBW6HtjzNh9XdpH39Bf3GjoAOCa+rT0DuHNMyYvg9CvCz2sSwGWBrm+3Z7LK8YY08Xp7J+0SIPz8Cw=="
+    "sig": "DJzWYoOodHnTO4vHS2gnNlcLrtlq/m+l7I560KM7GZU0kYSlbO6ApOJ3HL3ER9B7wtxKY+GNXiYKIz3VJb+5AQ=="
   }
 }
