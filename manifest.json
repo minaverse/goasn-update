@@ -1,5 +1,5 @@
 {
-  "versi": 34,
+  "versi": 35,
   "konten_versi": {
     "materi": 4,
     "latihan": 2,
@@ -37,8 +37,9 @@
         9,
         10
       ],
-      "harga": 50000,
-      "tautan_beli": "https://lynk.id/cpnstalk/kmx1wr65mgry/checkout"
+      "harga": 30000,
+      "tautan_beli": "https://lynk.id/cpnstalk/kmx1wr65mgry/checkout",
+      "harga_asli": 50000
     },
     {
       "id": "skd-mini-2-4",
@@ -49,8 +50,9 @@
         3,
         4
       ],
-      "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk/xqxdvx04p7v6/checkout"
+      "harga": 12000,
+      "tautan_beli": "https://lynk.id/cpnstalk/xqxdvx04p7v6/checkout",
+      "harga_asli": 20000
     },
     {
       "id": "skd-mini-5-7",
@@ -61,8 +63,9 @@
         6,
         7
       ],
-      "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk/vrxnlx1n3e27/checkout"
+      "harga": 12000,
+      "tautan_beli": "https://lynk.id/cpnstalk/vrxnlx1n3e27/checkout",
+      "harga_asli": 20000
     },
     {
       "id": "skd-mini-8-10",
@@ -73,8 +76,9 @@
         9,
         10
       ],
-      "harga": 20000,
-      "tautan_beli": "https://lynk.id/cpnstalk/rvknrkp8r6lm/checkout"
+      "harga": 12000,
+      "tautan_beli": "https://lynk.id/cpnstalk/rvknrkp8r6lm/checkout",
+      "harga_asli": 20000
     }
   ],
   "pendaftar": {
@@ -6866,7 +6870,9 @@
             "permenpan"
           ]
         }
-      ]
+      ],
+      "harga": 30000,
+      "harga_asli": 50000
     },
     {
       "kode": "arsiparis",
@@ -6966,7 +6972,9 @@
             "Bimbingan Teknis Kearsipan"
           ]
         }
-      ]
+      ],
+      "harga": 30000,
+      "harga_asli": 50000
     },
     {
       "kode": "polisi-kehutanan",
@@ -7066,7 +7074,9 @@
             "Keterampilan Teknis Lapangan, Dokumentasi, GIS, dan Pelaporan"
           ]
         }
-      ]
+      ],
+      "harga": 30000,
+      "harga_asli": 50000
     },
     {
       "kode": "manggala-agni",
@@ -7166,7 +7176,9 @@
             "Inovasi pengendalian kebakaran hutan dan lahan"
           ]
         }
-      ]
+      ],
+      "harga": 30000,
+      "harga_asli": 50000
     },
     {
       "kode": "statistisi",
@@ -7270,7 +7282,9 @@
       "dominan_perhitungan": true,
       "jumlah_soal_tryout": 80,
       "durasi_tryout_menit": 90,
-      "skor_maks_tryout": 400
+      "skor_maks_tryout": 400,
+      "harga": 30000,
+      "harga_asli": 50000
     },
     {
       "kode": "penelaah-teknis-kebijakan",
@@ -7374,13 +7388,15 @@
       "dominan_perhitungan": false,
       "jumlah_soal_tryout": 100,
       "durasi_tryout_menit": 90,
-      "skor_maks_tryout": 500
+      "skor_maks_tryout": 500,
+      "harga": 30000,
+      "harga_asli": 50000
     }
   ],
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "DJzWYoOodHnTO4vHS2gnNlcLrtlq/m+l7I560KM7GZU0kYSlbO6ApOJ3HL3ER9B7wtxKY+GNXiYKIz3VJb+5AQ=="
+    "sig": "pWmxWXAqUoMOgwT5yivSLqypvzXmjKnrN356SfgfUm0nHt3B70R9FNKG25+vB4iZfLi5ZqEBMvLlh4mnXRL2Bw=="
   }
 }
