@@ -1,5 +1,5 @@
 {
-  "versi": 39,
+  "versi": 40,
   "konten_versi": {
     "materi": 5,
     "latihan": 3,
@@ -84,7 +84,16 @@
   "pendaftar": {
     "tanggal": "27 Desember 2026 pukul 08.30 WIB",
     "sumber": "BKN",
-    "url": "https://www.instagram.com/p/DhcNdrmE4hz/",
+    "url": "https://www.instagram.com/p/Dhfa5E5zc4T/",
+    "total_final": {
+      "tanggal": "28 Desember 2026",
+      "sumber": "BKN",
+      "pelamar": 3900143,
+      "submit": 3635414,
+      "belum_submit": 264729,
+      "persen_submit_x10": 932
+    },
+    "catatan": "Total final BKN 28 Desember 2026. Rincian final per instansi belum dirilis BKN; items masih data per instansi 27 Desember 2026 pukul 08.30 WIB.",
     "items": [
       {
         "instansi": "Kementerian Kehutanan",
@@ -7656,6 +7665,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "BUnzsftEvP3pKC5l1Dd50uelHYPO49/kdD3VrYcOYlR6vpuMBi7EnXJjrqz2/UKpy03LqcWlax+1gO58lTE2Cg=="
+    "sig": "oeGH59pJw2SyncsQitjF63vi9xD6lTLjd5P8T0FsuXzilS3MGc5l+MdHoh0vmVVmlyMn675pFyi3FHNL+MMIAw=="
   }
 }
