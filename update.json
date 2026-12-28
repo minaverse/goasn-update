@@ -1,13 +1,13 @@
 {
-  "catatan": "GoASN 1.2.2: Soal Try Out premium versi terbaru terunduh otomatis dan status unduhannya terlihat jelas.",
+  "catatan": "GoASN 1.2.4: Materi 16 bab versi modul penuh dan latihan terbaru, plus perbaikan aktivasi lisensi.",
   "penting": false,
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.2/goasn-1.2.2.apk",
-  "versionCode": 47,
-  "versionName": "1.2.2",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.4/goasn-1.2.4.apk",
+  "versionCode": 49,
+  "versionName": "1.2.4",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "3pSOQCrAOB2woujIQ+zEFtegQSPNgLmfGIfSmlsK7QWTuLz7xVyvzdGw4zbdiCMNevPHNsPI0Ig5os9fQya8Ag=="
+    "sig": "6qKHJZLPrQuk/O2mjQYBevjXNtPXekIhuKemzkYw4fG0gq7EPDQGwhUY4yp+OUeIseH3ZCfFuQZhkDxGqiN6Ag=="
   }
 }
