@@ -1,13 +1,13 @@
 {
-  "catatan": "GoASN 1.2.4: Materi 16 bab versi modul penuh dan latihan terbaru, plus perbaikan aktivasi lisensi.",
+  "catatan": "GoASN 1.2.5: keamanan Try Out ditingkatkan, pembahasan tersedia setelah jawaban dikirim.",
   "penting": false,
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.4/goasn-1.2.4.apk",
-  "versionCode": 49,
-  "versionName": "1.2.4",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.5/goasn-1.2.5.apk",
+  "versionCode": 50,
+  "versionName": "1.2.5",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "6qKHJZLPrQuk/O2mjQYBevjXNtPXekIhuKemzkYw4fG0gq7EPDQGwhUY4yp+OUeIseH3ZCfFuQZhkDxGqiN6Ag=="
+    "sig": "KJNbhYW5FF2wLoGHGQsA2lgcpeg1JvIspztjIJE3jzdRGhk0EvEnWgZQs/c6fWP3f1RUrwIqVe1INAYE21pwAg=="
   }
 }
