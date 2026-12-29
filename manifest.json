@@ -1,5 +1,5 @@
 {
-  "versi": 40,
+  "versi": 41,
   "konten_versi": {
     "materi": 5,
     "latihan": 3,
@@ -18,7 +18,8 @@
       "polisi-kehutanan": "https://lynk.id/cpnstalk/yjxrkyg4r9kp/checkout",
       "manggala-agni": "https://lynk.id/cpnstalk/v8xj7qy76ygx/checkout",
       "statistisi": "https://lynk.id/cpnstalk/7ke98zz5e61q/checkout",
-      "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk/plx3gl2x030z/checkout"
+      "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk/plx3gl2x030z/checkout",
+      "pengaman-pemasyarakatan": "https://lynk.id/cpnstalk"
     }
   },
   "katalog_bundle_skd": [
@@ -7659,12 +7660,118 @@
       "skor_maks_tryout": 500,
       "harga": 30000,
       "harga_asli": 50000
+    },
+    {
+      "kode": "pengaman-pemasyarakatan",
+      "nama": "Pengaman Pemasyarakatan",
+      "ringkas": "Materi dan latihan SKB pengamanan pemasyarakatan: kemampuan umum dan khusus Pengaman Pemasyarakatan.",
+      "jumlah_tryout": 3,
+      "topik": [
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "UUD 1945 dan Negara Hukum dalam Tugas Pemasyarakatan"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Hak Asasi Manusia dan Perlindungan Kelompok Rentan"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "ASN, Nilai BerAKHLAK, dan Integritas Petugas"
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Disiplin, Etika, dan Pencegahan Korupsi ASN"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Sistem Pemasyarakatan dan Tujuan Pembinaan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Hak, Kewajiban, dan Layanan Warga Binaan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pembinaan, Pembimbingan, dan Reintegrasi Sosial"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Tata Tertib, Pelanggaran, dan Sanksi Disiplin"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pencegahan Gangguan Keamanan dan Ketertiban"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Penindakan, Penggunaan Kekuatan, dan Pemulihan Keamanan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Penggeledahan, Barang Terlarang, dan Pengendalian Akses"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pengawalan, Patroli, Intelijen, dan Pelaporan Keamanan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Jabatan Fungsional Pengaman Pemasyarakatan Pemula"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "KUHP dan Tujuan Pemidanaan"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "KUHAP dan Proses Peradilan Pidana"
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Narkotika, Rehabilitasi, dan P4GN di Pemasyarakatan"
+        }
+      ],
+      "rumpun": [
+        {
+          "label": "Kemampuan Umum",
+          "topik": [
+            "UUD 1945 dan Negara Hukum dalam Tugas Pemasyarakatan",
+            "Hak Asasi Manusia dan Perlindungan Kelompok Rentan",
+            "ASN, Nilai BerAKHLAK, dan Integritas Petugas",
+            "Disiplin, Etika, dan Pencegahan Korupsi ASN"
+          ]
+        },
+        {
+          "label": "Kemampuan Khusus",
+          "topik": [
+            "Sistem Pemasyarakatan dan Tujuan Pembinaan",
+            "Hak, Kewajiban, dan Layanan Warga Binaan",
+            "Pembinaan, Pembimbingan, dan Reintegrasi Sosial",
+            "Tata Tertib, Pelanggaran, dan Sanksi Disiplin",
+            "Pencegahan Gangguan Keamanan dan Ketertiban",
+            "Penindakan, Penggunaan Kekuatan, dan Pemulihan Keamanan",
+            "Penggeledahan, Barang Terlarang, dan Pengendalian Akses",
+            "Pengawalan, Patroli, Intelijen, dan Pelaporan Keamanan",
+            "Jabatan Fungsional Pengaman Pemasyarakatan Pemula",
+            "KUHP dan Tujuan Pemidanaan",
+            "KUHAP dan Proses Peradilan Pidana",
+            "Narkotika, Rehabilitasi, dan P4GN di Pemasyarakatan"
+          ]
+        }
+      ],
+      "dominan_perhitungan": false,
+      "jumlah_soal_tryout": 100,
+      "durasi_tryout_menit": 90,
+      "skor_maks_tryout": 500,
+      "harga": 30000,
+      "harga_asli": 50000
     }
   ],
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "oeGH59pJw2SyncsQitjF63vi9xD6lTLjd5P8T0FsuXzilS3MGc5l+MdHoh0vmVVmlyMn675pFyi3FHNL+MMIAw=="
+    "sig": "YRSrvqEdbAza3yFwUkDEGbYP+IdHrQoZrhSZdSCIMc75UnmQ/+KpTLUfPYWfzVdSDJrx+0Mub6OwXtyG41gmBg=="
   }
 }
