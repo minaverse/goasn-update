@@ -1,5 +1,5 @@
 {
-  "versi": 41,
+  "versi": 42,
   "konten_versi": {
     "materi": 5,
     "latihan": 3,
@@ -19,7 +19,7 @@
       "manggala-agni": "https://lynk.id/cpnstalk/v8xj7qy76ygx/checkout",
       "statistisi": "https://lynk.id/cpnstalk/7ke98zz5e61q/checkout",
       "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk/plx3gl2x030z/checkout",
-      "pengaman-pemasyarakatan": "https://lynk.id/cpnstalk"
+      "pengaman-pemasyarakatan": "http://lynk.id/cpnstalk/pqx5lgd373l8/checkout"
     }
   },
   "katalog_bundle_skd": [
@@ -7772,6 +7772,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "YRSrvqEdbAza3yFwUkDEGbYP+IdHrQoZrhSZdSCIMc75UnmQ/+KpTLUfPYWfzVdSDJrx+0Mub6OwXtyG41gmBg=="
+    "sig": "kPAskUYpwDwXzaAb3zDe6ns+AItGirDqdXlZEsmAhKgtdE99PL0iW3Du4KAf/EEttetESro3XqB6MuP4RxBxBA=="
   }
 }
