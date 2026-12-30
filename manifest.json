@@ -1,5 +1,5 @@
 {
-  "versi": 44,
+  "versi": 45,
   "konten_versi": {
     "materi": 5,
     "latihan": 3,
@@ -20,8 +20,8 @@
       "statistisi": "https://lynk.id/cpnstalk/7ke98zz5e61q/checkout",
       "penelaah-teknis-kebijakan": "https://lynk.id/cpnstalk/plx3gl2x030z/checkout",
       "pengaman-pemasyarakatan": "http://lynk.id/cpnstalk/pqx5lgd373l8/checkout",
-      "pengadministrasi-perkantoran": "https://lynk.id/cpnstalk",
-      "pengolah-data-dan-informasi": "https://lynk.id/cpnstalk"
+      "pengadministrasi-perkantoran": "http://lynk.id/cpnstalk/1mkv5enr7l34/checkout",
+      "pengolah-data-dan-informasi": "http://lynk.id/cpnstalk/pj6o2w55leow/checkout"
     }
   },
   "katalog_bundle_skd": [
@@ -8001,6 +8001,6 @@
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "J71s4AYBVaDTahIbYt6CvPZYcvT/tRuZbxLcZe9um0Un/OEVcw0CJcYd+hg+iadnJtpOklDwyJW+fPpb7ollCg=="
+    "sig": "AFSF6TjYxrMKnchRBMiFmKzLB53QmvQpzOM1nrfhDpJVXwtUUR98d0HwYfgARFPENKZIFVKgRL6UQEjGY/uUAw=="
   }
 }
