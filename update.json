@@ -1,13 +1,13 @@
 {
-  "catatan": "GoASN 1.2.5: keamanan Try Out ditingkatkan, pembahasan tersedia setelah jawaban dikirim.",
+  "catatan": "GoASN 1.2.6: SKB fleksibel per jabatan, SKD 21 topik resmi, Paket 1 dan Latihan hard, submit lebih cepat.",
   "penting": false,
-  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.5/goasn-1.2.5.apk",
-  "versionCode": 50,
-  "versionName": "1.2.5",
+  "url": "https://github.com/minaverse/goasn-update/releases/download/v1.2.6/goasn-1.2.6.apk",
+  "versionCode": 51,
+  "versionName": "1.2.6",
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "KJNbhYW5FF2wLoGHGQsA2lgcpeg1JvIspztjIJE3jzdRGhk0EvEnWgZQs/c6fWP3f1RUrwIqVe1INAYE21pwAg=="
+    "sig": "zx82LMNAAwXudlRy9IgVXNTMaS87BHg7tfqu8KLDRa6fzzLPB4MCvTjQFc3M5X1V6sqxPLB8fDVR9J+gk/caDg=="
   }
 }
