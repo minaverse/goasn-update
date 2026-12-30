@@ -1,5 +1,5 @@
 {
-  "versi": 46,
+  "versi": 47,
   "konten_versi": {
     "materi": 5,
     "latihan": 3,
@@ -7030,67 +7030,88 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Ruang Lingkup Humas"
+          "judul": "Ruang Lingkup dan Regulasi Jabatan Pranata Humas",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Etika Kehumasan"
+          "judul": "Etika Kehumasan",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Keterbukaan Informasi Publik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Manajemen Isu"
+          "judul": "Manajemen Isu",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Manajemen Komunikasi"
+          "judul": "Manajemen Komunikasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Karakteristik Media"
+          "judul": "Karakteristik Media",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Media Baru"
+          "judul": "Media Baru",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Komunikasi Massa"
+          "judul": "Komunikasi Massa",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Publisitas"
+          "judul": "Publisitas",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penulisan Kehumasan"
+          "judul": "Penulisan Kehumasan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Kegiatan-Kegiatan Humas"
+          "judul": "Kegiatan-Kegiatan Humas",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Komunikasi Organisasi"
+          "judul": "Komunikasi Visual dan Fotografi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Komunikasi Interpersonal"
+          "judul": "Komunikasi Organisasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Teori Komunikasi"
+          "judul": "Komunikasi Interpersonal",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Model Komunikasi"
+          "judul": "Teori dan Model Komunikasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Metode Penelitian Komunikasi"
+          "judul": "Metode Penelitian Komunikasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Audit Komunikasi"
+          "judul": "Audit Komunikasi",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7143,7 +7164,9 @@
         }
       ],
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 17,
+      "jumlah_latihan": 170
     },
     {
       "kode": "arsiparis",
@@ -7153,67 +7176,93 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Sejarah, Konsep, dan Teori Dasar Kearsipan"
+          "judul": "Sejarah, Konsep, dan Teori Dasar Kearsipan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Undang-Undang dan Peraturan Pemerintah Bidang Kearsipan"
+          "judul": "Undang-Undang dan Peraturan Pemerintah Bidang Kearsipan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Undang-Undang ASN dan Keterbukaan Informasi Publik"
+          "judul": "Undang-Undang ASN dalam Tugas Arsiparis",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Keterbukaan Informasi Publik dalam Kearsipan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Konsep dan Peraturan Pengelolaan Arsip Dinamis"
+          "judul": "Konsep dan Peraturan Pengelolaan Arsip Dinamis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penciptaan dan Pemberkasan Arsip Aktif"
+          "judul": "Penciptaan Arsip",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penataan Arsip Inaktif"
+          "judul": "Pemberkasan Arsip Aktif",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Konsep Penyusutan Arsip"
+          "judul": "Penataan Arsip Inaktif",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pemusnahan Arsip Dinamis dan Penyerahan Arsip Statis"
+          "judul": "Konsep Penyusutan Arsip",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Konsep, Teori, dan Peraturan Arsip Statis"
+          "judul": "Pemusnahan Arsip Dinamis dan Penyerahan Arsip Statis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Preservasi dan Restorasi Arsip Statis"
+          "judul": "Konsep, Teori, dan Peraturan Arsip Statis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Layanan, Pemanfaatan, dan Pameran Arsip Statis"
+          "judul": "Preservasi dan Restorasi Arsip Statis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Standar Operasional Prosedur Kearsipan"
+          "judul": "Layanan dan Pemanfaatan Arsip Statis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penilaian Kinerja Arsiparis"
+          "judul": "Pameran Arsip",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Identifikasi dan Pengolahan Data Arsip untuk SIKN"
+          "judul": "Standar Operasional Prosedur Kearsipan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pembinaan Kearsipan dan Regulasi Pembinaan"
+          "judul": "Penilaian Kinerja Arsiparis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Bimbingan Teknis Kearsipan"
+          "judul": "Identifikasi dan Pengolahan Data Arsip untuk SIKN",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pembinaan dan Bimbingan Teknis Kearsipan",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7245,7 +7294,9 @@
         }
       ],
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 18,
+      "jumlah_latihan": 180
     },
     {
       "kode": "polisi-kehutanan",
@@ -7255,67 +7306,88 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "UU 20/2023 tentang ASN dan Etika Polisi Kehutanan"
+          "judul": "UU ASN dan Etika Polisi Kehutanan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "UU 41/1999 tentang Kehutanan jo. UU 6/2023 dan PP 23/2021"
+          "judul": "UU Kehutanan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "UU 5/1990 tentang KSDAE jo. UU 32/2024"
+          "judul": "PP Penyelenggaraan Kehutanan",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "UU KSDAE dan Konservasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "UU 18/2013 tentang Pencegahan dan Pemberantasan Perusakan Hutan"
+          "judul": "Pencegahan dan Pemberantasan Perusakan Hutan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Permenhut P.75/Menhut-II/2014 tentang Polisi Kehutanan dan Status Keberlakuannya"
+          "judul": "Regulasi Polisi Kehutanan dan Kepolisian Khusus",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Peraturan Kepolisian Nomor 9 Tahun 2021 tentang Kepolisian Khusus"
+          "judul": "Tugas, Fungsi, dan Yustisi Polisi Kehutanan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Tugas Pokok, Fungsi, dan Peran Polisi Kehutanan serta PPNS dalam Kegiatan Yustisi"
+          "judul": "Perencanaan Perlindungan dan Pengamanan Hutan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Perencanaan Perlindungan dan Pengamanan Hutan, Kawasan Hutan, dan Hasil Hutan"
+          "judul": "Operasi Fungsional dan Peredaran Hasil Hutan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Operasi Fungsional Pengamanan Hutan dan Peredaran Hasil Hutan"
+          "judul": "Penjagaan dan Patroli",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penjagaan, Patroli, Kesamaptaan, dan Keselamatan Polhut"
+          "judul": "Kesamaptaan dan Keselamatan Polhut",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pengendalian Kebakaran Hutan dan Lahan"
+          "judul": "Pencegahan Kebakaran Hutan dan Lahan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Sosialisasi Perlindungan Hutan dan Pemberdayaan Masyarakat"
+          "judul": "Penanganan Kebakaran Hutan dan Lahan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Tindak Pidana Kehutanan dan Pembuktian Barang Bukti"
+          "judul": "Sosialisasi Perlindungan Hutan dan Pemberdayaan Masyarakat",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Yustisi, Penyidikan, dan Koordinasi Penegakan Hukum"
+          "judul": "Tindak Pidana Kehutanan dan Pembuktian Barang Bukti",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Wawasan Teknis Kawasan Hutan, Hasil Hutan, dan Konservasi Satwa"
+          "judul": "Wawasan Teknis Kawasan Hutan, Hasil Hutan, dan Konservasi Satwa",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Keterampilan Teknis Lapangan, Dokumentasi, GIS, dan Pelaporan"
+          "judul": "Keterampilan Teknis Lapangan, Dokumentasi, GIS, dan Pelaporan",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7347,7 +7419,9 @@
         }
       ],
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 17,
+      "jumlah_latihan": 170
     },
     {
       "kode": "manggala-agni",
@@ -7357,67 +7431,63 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Wawasan umum terkait lingkungan hidup dan kehutanan"
+          "judul": "Lingkungan Hidup dan Kehutanan: Wawasan dan Regulasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Wawasan regulasi terkait lingkungan hidup dan kehutanan"
-        },
-        {
-          "kelompok": "Kemampuan Umum",
-          "judul": "Wawasan umum terkait pengendalian kebakaran hutan dan lahan"
+          "judul": "Pengendalian Karhutla: Wawasan dan Regulasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Wawasan regulasi terkait pengendalian kebakaran hutan dan lahan"
+          "judul": "Regulasi Jabatan Fungsional Manggala Agni",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Wawasan regulasi terkait peraturan perundangan jabatan fungsional Manggala Agni"
+          "judul": "Peringatan Dini, Deteksi Dini, dan Groundcheck Hotspot",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pengelolaan sistem peringatan dan deteksi dini"
+          "judul": "Patroli Pencegahan Karhutla",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pengecekan lapangan informasi kebakaran hutan dan lahan (groundcheck hotspot)"
+          "judul": "Penyadartahuan dan Pendampingan Pencegahan Karhutla",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penatalaksanaan patroli pencegahan kebakaran hutan dan lahan"
+          "judul": "Pemeliharaan Sekat Bakar dan Bangunan Air",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penyadartahuan pencegahan kebakaran hutan dan lahan"
+          "judul": "Penatalaksanaan Pemadaman Darat",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pendampingan pencegahan kebakaran hutan dan lahan"
+          "judul": "Dukungan Pemadaman Udara",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pemeliharaan sekat bakar, sekat kanal, embung, kantong air, atau bangunan air lainnya"
+          "judul": "Evakuasi dan Penyelamatan Korban Karhutla",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penatalaksanaan pemadaman darat"
+          "judul": "Inventarisasi Areal Bekas Kebakaran",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Dukungan pemadaman udara"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "Evakuasi dan penyelamatan korban kebakaran hutan dan lahan"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "Inventarisasi areal bekas kebakaran hutan dan lahan"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "Inovasi pengendalian kebakaran hutan dan lahan"
+          "judul": "Inovasi Pengendalian Karhutla",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7449,7 +7519,9 @@
         }
       ],
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 12,
+      "jumlah_latihan": 120
     },
     {
       "kode": "statistisi",
@@ -7459,67 +7531,78 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Statistik Deskriptif dan Penyajian Data"
+          "judul": "Statistik Deskriptif dan Penyajian Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Peluang dan Distribusi Peluang"
+          "judul": "Peluang dan Distribusi Peluang",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Inferensi Statistik Dasar"
+          "judul": "Pendugaan Parameter dan Interval Kepercayaan",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Kemampuan Umum",
+          "judul": "Pengujian Hipotesis",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Sistem Statistik Nasional dan Regulasi Statistik"
+          "judul": "Sistem Statistik Nasional, Regulasi, dan Jabatan Fungsional Statistisi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Persiapan Kegiatan Statistik dan GSBPM"
+          "judul": "Persiapan Kegiatan Statistik dan GSBPM",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Rancangan Sampel dan Penarikan Sampel"
+          "judul": "Rancangan Sampel dan Penarikan Sampel",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Instrumen dan Pengumpulan Data"
+          "judul": "Instrumen dan Pengumpulan Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pengolahan, Validasi, dan Imputasi Data"
+          "judul": "Pengolahan, Validasi, dan Imputasi Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Analisis Data dan Pemodelan Statistik"
+          "judul": "Analisis Data Statistik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Deret Waktu, Indeks, dan Indikator Statistik"
+          "judul": "Pemodelan Statistik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Statistik Sosial, Ekonomi, dan Kependudukan"
+          "judul": "Deret Waktu, Indeks, dan Statistik Sosial Ekonomi Kependudukan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Kualitas Data, Metadata, dan Standar Data"
+          "judul": "Kualitas Data, Metadata, Standar Data, dan Evaluasi Kegiatan Statistik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Satu Data Indonesia dan Tata Kelola Data"
+          "judul": "Satu Data Indonesia dan Tata Kelola Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Diseminasi dan Visualisasi Hasil Statistik"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "Jabatan Fungsional Statistisi dan Etika Profesi"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "Evaluasi Kegiatan Statistik dan Penjaminan Kualitas"
+          "judul": "Diseminasi dan Visualisasi Hasil Statistik",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7555,7 +7638,9 @@
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 400,
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 15,
+      "jumlah_latihan": 150
     },
     {
       "kode": "penelaah-teknis-kebijakan",
@@ -7565,67 +7650,73 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Kedudukan dan Peran Penelaah Teknis Kebijakan"
+          "judul": "Kedudukan, Peran, Etika, dan Kinerja Penelaah Teknis Kebijakan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Analisis Kebijakan Publik"
+          "judul": "Analisis Kebijakan Publik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Perumusan Masalah dan Pemetaan Pemangku Kepentingan"
+          "judul": "Perumusan Masalah dan Pemetaan Pemangku Kepentingan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penelaahan Opsi Kebijakan dan Rekomendasi"
+          "judul": "Penelaahan Opsi Kebijakan dan Rekomendasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Pengantar Ilmu Hukum dan Konsensus Kebangsaan"
+          "judul": "Dasar Ilmu Hukum, Konsensus Kebangsaan, Teori, dan Penafsiran Hukum",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Teori, Filsafat, dan Penafsiran Hukum"
+          "judul": "Pembentukan Peraturan Perundang-undangan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pembentukan Peraturan Perundang-undangan"
+          "judul": "Telaah dan Evaluasi Regulasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Telaah dan Evaluasi Regulasi"
+          "judul": "Administrasi Pemerintahan dan AUPB",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Administrasi Pemerintahan dan AUPB"
+          "judul": "Tata Kelola, Perencanaan, dan Manajemen Risiko",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Tata Kelola, Perencanaan, dan Manajemen Risiko"
-        },
-        {
-          "kelompok": "Kemampuan Umum",
-          "judul": "ASN, Etika, dan Pengelolaan Kinerja"
+          "judul": "Data, Metode Penelitian, Literasi Statistik, dan Tata Kelola Data Pribadi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Data, Metode Penelitian, dan Literasi Statistik"
+          "judul": "Monitoring, Evaluasi, dan Pengukuran Hasil",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Tata Kelola Data dan Pelindungan Data Pribadi"
+          "judul": "Pelayanan Publik dan Survei Kepuasan Masyarakat",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Monitoring, Evaluasi, dan Pengukuran Hasil"
+          "judul": "Keterbukaan Informasi Publik",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pelayanan Publik, Keterbukaan Informasi, dan Survei Kepuasan"
-        },
-        {
-          "kelompok": "Kemampuan Khusus",
-          "judul": "SOP, Tata Naskah Dinas, dan Telaahan Staf"
+          "judul": "SOP, Tata Naskah Dinas, dan Telaahan Staf",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7661,7 +7752,9 @@
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 500,
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 14,
+      "jumlah_latihan": 140
     },
     {
       "kode": "pengaman-pemasyarakatan",
@@ -7671,67 +7764,73 @@
       "topik": [
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "UUD 1945 dan Negara Hukum dalam Tugas Pemasyarakatan"
+          "judul": "UUD 1945, Negara Hukum, dan Hak Asasi Manusia",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Umum",
-          "judul": "Hak Asasi Manusia dan Perlindungan Kelompok Rentan"
-        },
-        {
-          "kelompok": "Kemampuan Umum",
-          "judul": "ASN, Nilai BerAKHLAK, dan Integritas Petugas"
-        },
-        {
-          "kelompok": "Kemampuan Umum",
-          "judul": "Disiplin, Etika, dan Pencegahan Korupsi ASN"
+          "judul": "ASN, BerAKHLAK, Disiplin, Etika, dan Pencegahan Korupsi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Sistem Pemasyarakatan dan Tujuan Pembinaan"
+          "judul": "Sistem Pemasyarakatan, Pembinaan, dan Reintegrasi Sosial",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Hak, Kewajiban, dan Layanan Warga Binaan"
+          "judul": "Hak, Kewajiban, dan Layanan Dasar Warga Binaan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pembinaan, Pembimbingan, dan Reintegrasi Sosial"
+          "judul": "Hak Bersyarat: Remisi, Asimilasi, Cuti, dan Pembebasan Bersyarat",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Tata Tertib, Pelanggaran, dan Sanksi Disiplin"
+          "judul": "Tata Tertib, Pelanggaran, dan Sanksi Disiplin",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pencegahan Gangguan Keamanan dan Ketertiban"
+          "judul": "Pencegahan Gangguan Keamanan dan Ketertiban",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penindakan, Penggunaan Kekuatan, dan Pemulihan Keamanan"
+          "judul": "Penindakan, Penggunaan Kekuatan, dan Pemulihan Keamanan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Penggeledahan, Barang Terlarang, dan Pengendalian Akses"
+          "judul": "Penggeledahan, Barang Terlarang, dan Pengendalian Akses",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Pengawalan, Patroli, Intelijen, dan Pelaporan Keamanan"
+          "judul": "Pengawalan, Patroli, Intelijen, dan Pelaporan Keamanan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Jabatan Fungsional Pengaman Pemasyarakatan Pemula"
+          "judul": "Jabatan Fungsional Pengaman Pemasyarakatan Pemula",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "KUHP dan Tujuan Pemidanaan"
+          "judul": "KUHP dan Tujuan Pemidanaan",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "KUHAP dan Proses Peradilan Pidana"
+          "judul": "KUHAP dan Proses Peradilan Pidana",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Kemampuan Khusus",
-          "judul": "Narkotika, Rehabilitasi, dan P4GN di Pemasyarakatan"
+          "judul": "Narkotika, Rehabilitasi, dan P4GN di Pemasyarakatan",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7767,7 +7866,9 @@
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 500,
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 14,
+      "jumlah_latihan": 140
     },
     {
       "kode": "pengadministrasi-perkantoran",
@@ -7776,68 +7877,64 @@
       "jumlah_tryout": 3,
       "topik": [
         {
-          "judul": "Kedudukan Jabatan Pelaksana dan Tugas Pengadministrasi Perkantoran",
-          "kelompok": "Kemampuan Umum"
+          "kelompok": "Kemampuan Umum",
+          "judul": "Kedudukan Jabatan Pelaksana, ASN, BerAKHLAK, dan Etika Kerja",
+          "jumlah_latihan": 10
         },
         {
-          "judul": "ASN, Nilai BerAKHLAK, dan Etika Kerja Perkantoran",
-          "kelompok": "Kemampuan Umum"
+          "kelompok": "Kemampuan Umum",
+          "judul": "Pelayanan Publik, Keterbukaan Informasi, dan Akuntabilitas Layanan",
+          "jumlah_latihan": 10
         },
         {
-          "judul": "Pelayanan Publik, Standar Layanan, dan Penanganan Pengaduan",
-          "kelompok": "Kemampuan Umum"
-        },
-        {
+          "kelompok": "Kemampuan Umum",
           "judul": "Disiplin, Integritas, dan Pengendalian Administrasi",
-          "kelompok": "Kemampuan Umum"
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Pemrosesan Dokumen dan Pengendalian Naskah Dinas",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
-          "judul": "Pemilahan Dokumen Berdasarkan Jenis, Sifat, dan Kelengkapan",
-          "kelompok": "Kemampuan Khusus"
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Pemilahan, Pengelompokan, Klasifikasi, dan Indeks Dokumen",
+          "jumlah_latihan": 10
         },
         {
-          "judul": "Pengelompokan, Klasifikasi, dan Indeks Dokumen",
-          "kelompok": "Kemampuan Khusus"
-        },
-        {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Distribusi Dokumen, Ekspedisi, dan Bukti Serah Terima",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Penyimpanan, Pemberkasan, dan Pemeliharaan Arsip Aktif",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Penataan Arsip Inaktif, JRA, dan Penyusutan Arsip",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Peminjaman Dokumen, Hak Akses, dan Klasifikasi Keamanan",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Tata Naskah Dinas, Korespondensi, dan Pengesahan Naskah",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         },
         {
-          "judul": "Arsip Elektronik, Metadata, Alih Media, dan Keamanan Informasi",
-          "kelompok": "Kemampuan Khusus"
+          "kelompok": "Kemampuan Khusus",
+          "judul": "Arsip Elektronik, Metadata, Alih Media, Keamanan Informasi, dan Pengolahan Data Perkantoran",
+          "jumlah_latihan": 10
         },
         {
+          "kelompok": "Kemampuan Khusus",
           "judul": "Administrasi Rapat, Agenda, dan Dukungan Layanan Perkantoran",
-          "kelompok": "Kemampuan Khusus"
-        },
-        {
-          "judul": "Pengolahan Data Perkantoran dan Aplikasi Spreadsheet",
-          "kelompok": "Kemampuan Khusus"
-        },
-        {
-          "judul": "Keterbukaan Informasi, Data Pribadi, dan Akuntabilitas Layanan",
-          "kelompok": "Kemampuan Khusus"
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7873,7 +7970,9 @@
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 500,
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 12,
+      "jumlah_latihan": 120
     },
     {
       "kode": "pengolah-data-dan-informasi",
@@ -7883,67 +7982,68 @@
       "topik": [
         {
           "kelompok": "Pengumpulan dan Kualitas Data",
-          "judul": "Pengumpulan dan Persiapan Data"
+          "judul": "Pengumpulan dan Persiapan Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengumpulan dan Kualitas Data",
-          "judul": "Verifikasi dan Kualitas Data"
+          "judul": "Verifikasi dan Kualitas Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengumpulan dan Kualitas Data",
-          "judul": "Pembersihan dan Standardisasi Data"
-        },
-        {
-          "kelompok": "Pengumpulan dan Kualitas Data",
-          "judul": "Rekonsiliasi dan Audit Data"
+          "judul": "Pembersihan, Standardisasi, Rekonsiliasi, dan Audit Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengolahan dan Analisis",
-          "judul": "Spreadsheet dan Pengolahan Data"
+          "judul": "Spreadsheet dan Pengolahan Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengolahan dan Analisis",
-          "judul": "Rumus dan Fungsi Pengolahan Data"
+          "judul": "Rumus Dasar dan Rujukan Sel",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengolahan dan Analisis",
-          "judul": "Statistik Dasar dan Analisis"
+          "judul": "Fungsi Logika, Pencarian, Agregasi, Teks, dan Tanggal",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Pengolahan dan Analisis",
-          "judul": "Interpretasi Data dan Indikator"
+          "judul": "Statistik Dasar dan Analisis",
+          "jumlah_latihan": 10
+        },
+        {
+          "kelompok": "Pengolahan dan Analisis",
+          "judul": "Interpretasi Data dan Indikator",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Basis Data dan Integrasi",
-          "judul": "Basis Data dan Integrasi"
+          "judul": "Basis Data, Integrasi, Satu Data Indonesia, dan Interoperabilitas",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Basis Data dan Integrasi",
-          "judul": "SQL dan Kueri Data"
-        },
-        {
-          "kelompok": "Basis Data dan Integrasi",
-          "judul": "Satu Data Indonesia dan Interoperabilitas"
+          "judul": "SQL dan Kueri Data",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Penyajian dan Pelaporan",
-          "judul": "Penyajian dan Pelaporan"
-        },
-        {
-          "kelompok": "Penyajian dan Pelaporan",
-          "judul": "Visualisasi Data Pemerintah"
+          "judul": "Penyajian, Pelaporan, dan Visualisasi Data Pemerintah",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Tata Kelola dan Keamanan",
-          "judul": "Tata Kelola dan Keamanan Informasi"
+          "judul": "Tata Kelola Keamanan Informasi, Pelindungan Data Pribadi, dan Keterbukaan Informasi",
+          "jumlah_latihan": 10
         },
         {
           "kelompok": "Tata Kelola dan Keamanan",
-          "judul": "Pelindungan Data Pribadi dan Keterbukaan Informasi"
-        },
-        {
-          "kelompok": "Tata Kelola dan Keamanan",
-          "judul": "Kearsipan Digital dan Layanan TI"
+          "judul": "Kearsipan Digital dan Layanan TI",
+          "jumlah_latihan": 10
         }
       ],
       "rumpun": [
@@ -7994,13 +8094,15 @@
       "durasi_tryout_menit": 90,
       "skor_maks_tryout": 500,
       "harga": 30000,
-      "harga_asli": 50000
+      "harga_asli": 50000,
+      "jumlah_topik": 13,
+      "jumlah_latihan": 130
     }
   ],
   "signature": {
     "v": 1,
     "alg": "Ed25519",
     "kid": "ed25519-67bdd21c63af",
-    "sig": "YmHIlhYRcuh0HYmhiq4OV0l2Um+4ky14rbVSKmaxLFfQR6UlXDxn7yB6BSC/ECbyVCs9/1FQ7eHlMZMUFw85Bw=="
+    "sig": "r/j8u7Z7a8dQlqrDpnAVLGu/PY9dt1BdIWqN3JoI3uhlL00dgN1l61F01Sq98Y/qHBQyzqLWMXlFwaLsoLs4Bg=="
   }
 }
